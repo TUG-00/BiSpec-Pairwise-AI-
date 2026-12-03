@@ -1,0 +1,9 @@
+{
+    "label_file_found": false,
+    "valid_label_structure": false,
+    "training_ready": false,
+    "reason": "No clinical training label file found. Current biological evidence is not a substitute for verified clinical relevance labels.",
+    "label_rows": 0,
+    "training_status": "BLOCKED",
+    "training_block_reason": "No independently verified clinical pairwise labels and evaluation design have been established."
+}

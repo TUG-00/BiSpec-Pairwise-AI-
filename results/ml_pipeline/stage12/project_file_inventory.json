@@ -1,0 +1,235 @@
+{
+    "Stage 8": {
+        "directory_exists": true,
+        "files": [
+            {
+                "file": "feature_audit.csv",
+                "size_bytes": 894
+            },
+            {
+                "file": "feature_audit.json",
+                "size_bytes": 3632
+            },
+            {
+                "file": "label_provenance.csv",
+                "size_bytes": 3367670
+            },
+            {
+                "file": "model_features.csv",
+                "size_bytes": 131736
+            },
+            {
+                "file": "pairwise_preferences.csv",
+                "size_bytes": 2513952
+            },
+            {
+                "file": "ranking_groups.csv",
+                "size_bytes": 60
+            },
+            {
+                "file": "relevance_labels.csv",
+                "size_bytes": 24260
+            },
+            {
+                "file": "report.json",
+                "size_bytes": 1832
+            }
+        ]
+    },
+    "Stage 9": {
+        "directory_exists": true,
+        "files": [
+            {
+                "file": "cancer_specific_pair_rankings.csv",
+                "size_bytes": 94427
+            },
+            {
+                "file": "complete_ranking_evidence.csv",
+                "size_bytes": 214196
+            },
+            {
+                "file": "feature_importance.csv",
+                "size_bytes": 553
+            },
+            {
+                "file": "pairwise_preferences_audit.csv",
+                "size_bytes": 2513952
+            },
+            {
+                "file": "ranking_summary.csv",
+                "size_bytes": 186
+            },
+            {
+                "file": "report.json",
+                "size_bytes": 1975
+            },
+            {
+                "file": "top20_pairs_per_cancer.csv",
+                "size_bytes": 33196
+            },
+            {
+                "file": "training_data.csv",
+                "size_bytes": 60473
+            },
+            {
+                "file": "training_metrics.json",
+                "size_bytes": 502
+            },
+            {
+                "file": "xgboost_pairwise_model.json",
+                "size_bytes": 149474
+            },
+            {
+                "file": "xgboost_pairwise_predictions.csv",
+                "size_bytes": 17154
+            },
+            {
+                "file": "xgboost_pairwise_rankings.csv",
+                "size_bytes": 18467
+            }
+        ]
+    },
+    "Stage 10": {
+        "directory_exists": true,
+        "files": [
+            {
+                "file": "duplicate_pairs.csv",
+                "size_bytes": 29
+            },
+            {
+                "file": "evaluated_rankings.csv",
+                "size_bytes": 16024
+            },
+            {
+                "file": "evaluation_records.csv",
+                "size_bytes": 75288
+            },
+            {
+                "file": "evaluation_report.json",
+                "size_bytes": 2693
+            },
+            {
+                "file": "feature_mapping_audit.json",
+                "size_bytes": 356
+            },
+            {
+                "file": "group_metrics.csv",
+                "size_bytes": 445
+            },
+            {
+                "file": "pair_coverage_validation.csv",
+                "size_bytes": 161
+            },
+            {
+                "file": "pair_ranking_stability.csv",
+                "size_bytes": 17174
+            },
+            {
+                "file": "scenario_pair_rankings.csv",
+                "size_bytes": 96966
+            },
+            {
+                "file": "sensitivity_analysis.csv",
+                "size_bytes": 1257
+            },
+            {
+                "file": "stage9_ranking_comparison.csv",
+                "size_bytes": 22794
+            },
+            {
+                "file": "validation_report.json",
+                "size_bytes": 2028
+            }
+        ]
+    },
+    "Stage 11": {
+        "directory_exists": true,
+        "files": [
+            {
+                "file": "biological_pair_validation.csv",
+                "size_bytes": 260166
+            },
+            {
+                "file": "biological_validation_summary.csv",
+                "size_bytes": 196
+            },
+            {
+                "file": "breast_xgboost_rankings.csv",
+                "size_bytes": 34015
+            },
+            {
+                "file": "cancer_ranking_summary.csv",
+                "size_bytes": 278
+            },
+            {
+                "file": "colorectal_xgboost_rankings.csv",
+                "size_bytes": 35653
+            },
+            {
+                "file": "final_xgboost_rankings.csv",
+                "size_bytes": 100670
+            },
+            {
+                "file": "liver_xgboost_rankings.csv",
+                "size_bytes": 33612
+            },
+            {
+                "file": "report.json",
+                "size_bytes": 1635
+            },
+            {
+                "file": "stage11_report.json",
+                "size_bytes": 1842
+            },
+            {
+                "file": "target_evidence_gaps.csv",
+                "size_bytes": 443
+            },
+            {
+                "file": "top20_biological_candidates.csv",
+                "size_bytes": 38762
+            },
+            {
+                "file": "top20_pairs_per_cancer.csv",
+                "size_bytes": 15915
+            }
+        ]
+    },
+    "Stage 12": {
+        "directory_exists": true,
+        "files": [
+            {
+                "file": "cross_cancer_comparison.csv",
+                "size_bytes": 6279
+            },
+            {
+                "file": "evidence_gaps.csv",
+                "size_bytes": 37798
+            },
+            {
+                "file": "final_cancer_summary.csv",
+                "size_bytes": 167
+            },
+            {
+                "file": "final_pair_rankings.csv",
+                "size_bytes": 309277
+            },
+            {
+                "file": "final_pipeline_report.json",
+                "size_bytes": 1885
+            },
+            {
+                "file": "final_ranking_summary.csv",
+                "size_bytes": 241
+            },
+            {
+                "file": "scientific_limitations.csv",
+                "size_bytes": 1423
+            },
+            {
+                "file": "top20_pairs_per_cancer.csv",
+                "size_bytes": 46030
+            }
+        ]
+    }
+}

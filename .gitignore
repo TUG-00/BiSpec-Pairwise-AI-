@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+.pytest_cache/
+data/raw/
+data/processed/
+backup_supplementary/
+*.h5ad
+*.h5
+*.loom

@@ -1,0 +1,35 @@
+dataset,group_column,group,gene,n_cells,mean_log1p_expression,pct_cells_expressing,protein_or_alias,literature_context,cancer_relevance_tag
+Colorectal,Sample Type,Metastasis,CD276,1027,0.1511612012764727,38.16942551119767,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,CEACAM6,1027,0.199136275279371,25.413826679649464,CD66c,colorectal / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,EGFR,1027,0.0499801858606682,16.26095423563778,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,EPCAM,1027,2.248636901320594,88.1207400194742,EpCAM,adenocarcinomas / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,ERBB2,1027,0.2711830324880568,51.70399221032133,HER2,breast / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,ERBB3,1027,0.6418245458556475,66.99123661148978,HER3,breast / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,FAP,1027,0.0181859006203834,6.621226874391431,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,GPC3,1027,0.204339284627556,30.37974683544304,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Colorectal,Sample Type,Metastasis,GPNMB,1027,0.0018742971318141,0.1947419668938656,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,MET,1027,0.220710613247018,45.95910418695229,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,MSLN,1027,0.2164227003712268,31.1587147030185,Mesothelin,solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,MUC1,1027,0.0152873528618891,3.700097370983447,MUC1,GI / multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,PTK7,1027,0.3095713228190421,53.06718597857839,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,ROR1,1027,0.0012882166735269,0.486854917234664,ROR1,solid tumors,cross_cancer_or_exploratory_candidate
+Colorectal,Sample Type,Metastasis,SLC39A6,1027,0.0994475828057487,32.716650438169424,LIV-1,breast / solid tumors,cross_cancer_or_exploratory_candidate
+Colorectal,Sample Type,Metastasis,TACSTD2,1027,0.071395331719834,15.481986368062318,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Metastasis,TFRC,1027,0.4321712802192368,59.20155793573515,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,CD276,176,0.0671790838241577,18.75,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,CEACAM6,176,0.8369038321755149,39.77272727272727,CD66c,colorectal / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,EGFR,176,0.0376397913152521,15.909090909090908,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,EPCAM,176,1.1984122016213157,47.72727272727273,EpCAM,adenocarcinomas / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,ERBB2,176,0.1798308437520807,24.431818181818183,HER2,breast / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,ERBB3,176,0.2710296023975719,24.431818181818183,HER3,breast / GI,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,FAP,176,0.00050316657871,0.5681818181818182,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,GPC3,176,0.0035456717014312,2.840909090909091,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Colorectal,Sample Type,Primary,GPNMB,176,0.0022557619959115,0.5681818181818182,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,MET,176,0.0665272420102899,17.613636363636363,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,MSLN,176,0.0152321241118691,1.7045454545454546,Mesothelin,solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,MUC1,176,0.0395067090337926,11.931818181818182,MUC1,GI / multiple solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,PTK7,176,0.0248007178306579,11.363636363636363,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,ROR1,176,0.00170917741277,1.1363636363636365,ROR1,solid tumors,cross_cancer_or_exploratory_candidate
+Colorectal,Sample Type,Primary,SLC39A6,176,0.046436304395849,15.909090909090908,LIV-1,breast / solid tumors,cross_cancer_or_exploratory_candidate
+Colorectal,Sample Type,Primary,TACSTD2,176,0.0379207269711927,6.25,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Colorectal,Sample Type,Primary,TFRC,176,0.1460330486297607,22.727272727272727,CD71,multiple solid tumors,literature_relevant_for_this_cancer

@@ -1,0 +1,14 @@
+limitation
+"The model uses weak evidence-derived relevance labels, not clinically validated pairwise preference labels."
+The evaluation is in-sample descriptive evaluation. Independent validation has not been performed.
+The three cancer ranking groups contain only 136 candidate pairs each.
+The high NDCG and pairwise concordance values measure agreement with the training labels on the same records. They do not establish clinical prediction accuracy.
+Stage 11 reported zero matched prediction records during integrated biological evidence enrichment. The final rankings therefore rely on XGBoost scores without successfully attached evidence records.
+"Single-cell RNA expression does not establish surface protein abundance, accessibility, or protein-level co-localization."
+STRING functional associations do not establish direct protein binding or bispecific antibody compatibility.
+Normal-tissue RNA and IHC evidence are screening evidence and do not independently prove target safety.
+The colorectal dataset is small and represents one patient.
+The breast cancer dataset lacks a normal control group and is metastatic-heavy.
+Liver tumor-versus-normal metadata coding remains provisional pending source verification.
+Individual-cell ranking for bispecific target expression has not been implemented as a separate validated task.
+No experimental validation of the proposed target pairs has been performed.

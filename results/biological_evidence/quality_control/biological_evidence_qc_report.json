@@ -1,0 +1,293 @@
+{
+  "status": "COMPLETED",
+  "input_file": "D:\\bspai\\results\\biological_evidence\\integrated_pair_evidence\\cancer_specific_integrated_pair_evidence.csv",
+  "total_rows": 5440,
+  "columns": [
+    "dataset",
+    "group_column",
+    "group",
+    "target_A",
+    "target_B",
+    "n_cells",
+    "target_A_positive_cells",
+    "target_B_positive_cells",
+    "double_positive_cells",
+    "A_only_cells",
+    "B_only_cells",
+    "neither_cells",
+    "double_positive_pct",
+    "A_only_pct",
+    "B_only_pct",
+    "neither_pct",
+    "jaccard_coexpression",
+    "gene_a",
+    "gene_b",
+    "cancer",
+    "pairwise_coexpression_evidence",
+    "a_mean_log1p_expression",
+    "a_mean_pct_cells_expressing",
+    "a_expression_group_rows",
+    "a_normal_tissues_with_rna_data",
+    "a_normal_max_normal_tissue_nTPM",
+    "a_normal_median_normal_tissue_nTPM",
+    "a_normal_tissues_at_nTPM_ge_1",
+    "a_normal_tissues_with_ihc_data",
+    "a_normal_ihc_records",
+    "a_normal_observed_staining_levels",
+    "a_normal_reliability_annotations",
+    "a_normal_interpretation",
+    "a_enrichment_term_count",
+    "a_enrichment_sources",
+    "a_enrichment_terms",
+    "b_mean_log1p_expression",
+    "b_mean_pct_cells_expressing",
+    "b_expression_group_rows",
+    "b_normal_tissues_with_rna_data",
+    "b_normal_max_normal_tissue_nTPM",
+    "b_normal_median_normal_tissue_nTPM",
+    "b_normal_tissues_at_nTPM_ge_1",
+    "b_normal_tissues_with_ihc_data",
+    "b_normal_ihc_records",
+    "b_normal_observed_staining_levels",
+    "b_normal_reliability_annotations",
+    "b_normal_interpretation",
+    "b_enrichment_term_count",
+    "b_enrichment_sources",
+    "b_enrichment_terms",
+    "string_score",
+    "string_evidence_present",
+    "evidence_scope_note",
+    "training_label_status"
+  ],
+  "checks": {
+    "candidate_gene_count": {
+      "observed": 17,
+      "expected": 17,
+      "passed": true,
+      "genes": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ]
+    },
+    "self_pairs": {
+      "count": 0,
+      "passed": true
+    },
+    "duplicate_pair_context_records": {
+      "count": 0,
+      "key_columns": [
+        "cancer",
+        "gene_a",
+        "gene_b",
+        "group_column",
+        "group"
+      ],
+      "passed": true
+    },
+    "string_evidence": {
+      "records_with_association": 2040,
+      "records_without_association": 3400,
+      "score_column_available": true,
+      "missing_scores": 3400
+    },
+    "pathway_evidence": {
+      "columns_found": [
+        "a_enrichment_term_count",
+        "b_enrichment_term_count"
+      ],
+      "a_enrichment_term_count": {
+        "non_missing": 0,
+        "missing": 5440
+      },
+      "b_enrichment_term_count": {
+        "non_missing": 0,
+        "missing": 5440
+      }
+    },
+    "normal_tissue_evidence": {
+      "a_normal_tissues_with_rna_data": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "a_normal_max_normal_tissue_nTPM": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "a_normal_median_normal_tissue_nTPM": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "a_normal_tissues_at_nTPM_ge_1": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "a_normal_tissues_with_ihc_data": {
+        "non_missing": 4640,
+        "missing": 800
+      },
+      "a_normal_ihc_records": {
+        "non_missing": 4640,
+        "missing": 800
+      },
+      "a_normal_observed_staining_levels": {
+        "non_missing": 4640,
+        "missing": 800
+      },
+      "a_normal_reliability_annotations": {
+        "non_missing": 4640,
+        "missing": 800
+      },
+      "a_normal_interpretation": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "b_normal_tissues_with_rna_data": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "b_normal_max_normal_tissue_nTPM": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "b_normal_median_normal_tissue_nTPM": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "b_normal_tissues_at_nTPM_ge_1": {
+        "non_missing": 5440,
+        "missing": 0
+      },
+      "b_normal_tissues_with_ihc_data": {
+        "non_missing": 4320,
+        "missing": 1120
+      },
+      "b_normal_ihc_records": {
+        "non_missing": 4320,
+        "missing": 1120
+      },
+      "b_normal_observed_staining_levels": {
+        "non_missing": 4320,
+        "missing": 1120
+      },
+      "b_normal_reliability_annotations": {
+        "non_missing": 4320,
+        "missing": 1120
+      },
+      "b_normal_interpretation": {
+        "non_missing": 5440,
+        "missing": 0
+      }
+    },
+    "missing_values": {
+      "a_normal_tissues_with_ihc_data": {
+        "missing_values": 800,
+        "missing_percentage": 14.71
+      },
+      "a_normal_ihc_records": {
+        "missing_values": 800,
+        "missing_percentage": 14.71
+      },
+      "a_normal_observed_staining_levels": {
+        "missing_values": 800,
+        "missing_percentage": 14.71
+      },
+      "a_normal_reliability_annotations": {
+        "missing_values": 800,
+        "missing_percentage": 14.71
+      },
+      "a_enrichment_term_count": {
+        "missing_values": 5440,
+        "missing_percentage": 100.0
+      },
+      "a_enrichment_sources": {
+        "missing_values": 5440,
+        "missing_percentage": 100.0
+      },
+      "a_enrichment_terms": {
+        "missing_values": 5440,
+        "missing_percentage": 100.0
+      },
+      "b_normal_tissues_with_ihc_data": {
+        "missing_values": 1120,
+        "missing_percentage": 20.59
+      },
+      "b_normal_ihc_records": {
+        "missing_values": 1120,
+        "missing_percentage": 20.59
+      },
+      "b_normal_observed_staining_levels": {
+        "missing_values": 1120,
+        "missing_percentage": 20.59
+      },
+      "b_normal_reliability_annotations": {
+        "missing_values": 1120,
+        "missing_percentage": 20.59
+      },
+      "b_enrichment_term_count": {
+        "missing_values": 5440,
+        "missing_percentage": 100.0
+      },
+      "b_enrichment_sources": {
+        "missing_values": 5440,
+        "missing_percentage": 100.0
+      },
+      "b_enrichment_terms": {
+        "missing_values": 5440,
+        "missing_percentage": 100.0
+      },
+      "string_score": {
+        "missing_values": 3400,
+        "missing_percentage": 62.5
+      }
+    },
+    "training_labels": {
+      "status_counts": {
+        "NO_VALIDATED_PAIRWISE_TRAINING_LABEL": 5440
+      },
+      "validated_labels_available": false
+    }
+  },
+  "cancer_results": {
+    "liver": {
+      "total_rows": 2312,
+      "unique_pairs": 136,
+      "expected_pairs": 136,
+      "pair_count_passed": true,
+      "missing_pairs": [],
+      "unexpected_pairs": []
+    },
+    "breast": {
+      "total_rows": 2856,
+      "unique_pairs": 136,
+      "expected_pairs": 136,
+      "pair_count_passed": true,
+      "missing_pairs": [],
+      "unexpected_pairs": []
+    },
+    "colorectal": {
+      "total_rows": 272,
+      "unique_pairs": 136,
+      "expected_pairs": 136,
+      "pair_count_passed": true,
+      "missing_pairs": [],
+      "unexpected_pairs": []
+    }
+  },
+  "warnings": [],
+  "overall_structural_pass": true
+}

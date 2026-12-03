@@ -1,0 +1,217 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "purpose": "Compare existing inspection reports. No .h5ad datasets are opened or modified by this program.",
+    "datasets": [
+        {
+            "dataset": "breast",
+            "cells": 157531,
+            "features_in_X": 26843,
+            "features_in_raw_X": 26843,
+            "raw_available": true,
+            "gene_names_unique": true,
+            "duplicate_gene_identifiers": 0,
+            "empty_gene_identifiers": 0,
+            "potential_qc_columns": [
+                "percent.mito",
+                "min_genes",
+                "percent_mito",
+                "filt_median_genes",
+                "n_genes_by_counts",
+                "total_counts",
+                "total_counts_mt",
+                "pct_counts_mt",
+                "n_counts"
+            ],
+            "normalization_performed": false,
+            "filtering_performed": false,
+            "X": {
+                "shape": [
+                    157531,
+                    26843
+                ],
+                "sample_shape": [
+                    203,
+                    503
+                ],
+                "minimum": 0.0,
+                "maximum": 4.6294684410095215,
+                "mean": 0.09235340405948121,
+                "negative_values": 0,
+                "zero_fraction": 0.917304057428826,
+                "nonzero_fraction": 0.08269594257117394,
+                "integer_like_fraction": 0.917304057428826,
+                "finite_values": 102109,
+                "non_finite_values": 0
+            },
+            "raw.X": {
+                "shape": [
+                    157531,
+                    26843
+                ],
+                "sample_shape": [
+                    203,
+                    503
+                ],
+                "minimum": 0.0,
+                "maximum": 104.0,
+                "mean": 0.15689116532333094,
+                "negative_values": 0,
+                "zero_fraction": 0.917304057428826,
+                "nonzero_fraction": 0.08269594257117394,
+                "integer_like_fraction": 1.0,
+                "finite_values": 102109,
+                "non_finite_values": 0
+            },
+            "stages_completed": [
+                "Dataset validation",
+                "Expression matrix verification",
+                "Gene identifier inspection",
+                "Cell quality-control inspection",
+                "Gene quality-control inspection",
+                "Metadata inspection",
+                "Normalization readiness assessment",
+                "Output validation"
+            ]
+        },
+        {
+            "dataset": "liver",
+            "cells": 73589,
+            "features_in_X": 2608,
+            "features_in_raw_X": 19852,
+            "raw_available": true,
+            "gene_names_unique": true,
+            "duplicate_gene_identifiers": 0,
+            "empty_gene_identifiers": 0,
+            "potential_qc_columns": [
+                "n_genes",
+                "percent_mito",
+                "n_counts"
+            ],
+            "normalization_performed": false,
+            "filtering_performed": false,
+            "X": {
+                "shape": [
+                    73589,
+                    2608
+                ],
+                "sample_shape": [
+                    200,
+                    500
+                ],
+                "minimum": -2.112653970718384,
+                "maximum": 10.0,
+                "mean": -0.036980562609961874,
+                "negative_values": 97403,
+                "zero_fraction": 0.0,
+                "nonzero_fraction": 1.0,
+                "integer_like_fraction": 0.00163,
+                "finite_values": 100000,
+                "non_finite_values": 0
+            },
+            "raw.X": {
+                "shape": [
+                    73589,
+                    19852
+                ],
+                "sample_shape": [
+                    200,
+                    500
+                ],
+                "minimum": 0.0,
+                "maximum": 6.228510856628418,
+                "mean": 0.032634282994270326,
+                "negative_values": 0,
+                "zero_fraction": 0.9687,
+                "nonzero_fraction": 0.0313,
+                "integer_like_fraction": 0.9687,
+                "finite_values": 100000,
+                "non_finite_values": 0
+            },
+            "stages_completed": [
+                "Dataset validation",
+                "Expression matrix verification",
+                "Gene identifier inspection",
+                "Cell quality-control inspection",
+                "Gene quality-control inspection",
+                "Metadata inspection",
+                "Normalization readiness assessment",
+                "Output validation"
+            ]
+        },
+        {
+            "dataset": "colorectal",
+            "cells": 1203,
+            "features_in_X": 25344,
+            "features_in_raw_X": 25344,
+            "raw_available": true,
+            "gene_names_unique": true,
+            "duplicate_gene_identifiers": 0,
+            "empty_gene_identifiers": 0,
+            "potential_qc_columns": [
+                "total_counts",
+                "log1p_total_counts"
+            ],
+            "normalization_performed": false,
+            "filtering_performed": false,
+            "X": {
+                "shape": [
+                    1203,
+                    25344
+                ],
+                "sample_shape": [
+                    203,
+                    503
+                ],
+                "minimum": 0.0,
+                "maximum": 8.58735466003418,
+                "mean": 0.14682396272113582,
+                "negative_values": 0,
+                "zero_fraction": 0.8497683847652998,
+                "nonzero_fraction": 0.15023161523470016,
+                "integer_like_fraction": 0.8497683847652998,
+                "finite_values": 102109,
+                "non_finite_values": 0
+            },
+            "raw.X": {
+                "shape": [
+                    1203,
+                    25344
+                ],
+                "sample_shape": [
+                    203,
+                    503
+                ],
+                "minimum": 0.0,
+                "maximum": 3017.0,
+                "mean": 2.0894534272199317,
+                "negative_values": 0,
+                "zero_fraction": 0.8497683847652998,
+                "nonzero_fraction": 0.15023161523470016,
+                "integer_like_fraction": 1.0,
+                "finite_values": 102109,
+                "non_finite_values": 0
+            },
+            "stages_completed": [
+                "Dataset validation",
+                "Expression matrix verification",
+                "Gene identifier inspection",
+                "Cell quality-control inspection",
+                "Gene quality-control inspection",
+                "Metadata inspection",
+                "Normalization readiness assessment",
+                "Output validation"
+            ]
+        }
+    ],
+    "interpretation_notes": [
+        "Matrix statistics are based on representative samples, not a full scan of every expression value.",
+        "Integer-like values do not prove that a matrix contains original raw counts.",
+        "The presence of raw.X does not prove that it contains unprocessed raw counts.",
+        "No filtering or normalization was performed in the underlying inspection programs."
+    ],
+    "next_steps": [
+        "Review the source publication and dataset processing history.",
+        "Establish the provenance and scale of X and raw.X.",
+        "Choose QC and normalization methods based on that evidence."
+    ]
+}

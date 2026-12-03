@@ -1,0 +1,4 @@
+dataset,normal_tissue_safety_evidence_from_current_dataset,reason,required_next_evidence
+liver,NOT_ESTABLISHED,"Contains a source-labeled N group, but T/N coding and tissue composition require validation; this is not a comprehensive normal-organ atlas.",Independent normal-tissue RNA/protein reference and cell-surface localization evidence
+breast,NOT_ESTABLISHED,No normal-control group identified; non-malignant compartments are from a cancer cohort.,Independent normal-tissue RNA/protein reference and cell-surface localization evidence
+colorectal,NOT_ESTABLISHED,All cells are tumor cells; no healthy control group and only one patient.,Independent normal-tissue RNA/protein reference and cell-surface localization evidence

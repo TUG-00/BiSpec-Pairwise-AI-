@@ -1,0 +1,67 @@
+{
+  "status": "COMPLETED",
+  "measured_candidate_genes": [
+    "CD276",
+    "CEACAM6",
+    "EGFR",
+    "EPCAM",
+    "ERBB2",
+    "ERBB3",
+    "FAP",
+    "GPC3",
+    "GPNMB",
+    "MET",
+    "MSLN",
+    "MUC1",
+    "PTK7",
+    "ROR1",
+    "SLC39A6",
+    "TACSTD2",
+    "TFRC"
+  ],
+  "number_of_measured_candidate_genes": 17,
+  "sources": {
+    "gtex_rna": {
+      "resource": "GTEx v10 gene-level tissue RNA expression distributed through HPA",
+      "hpa_version": "26.0",
+      "ensembl_version": "109",
+      "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_gtex.tsv.zip",
+      "fields_used": [
+        "Gene",
+        "Gene name",
+        "Tissue",
+        "nTPM"
+      ]
+    },
+    "normal_tissue_ihc": {
+      "resource": "Human Protein Atlas normal-tissue immunohistochemistry",
+      "hpa_version": "26.0",
+      "ensembl_version": "109",
+      "url": "https://www.proteinatlas.org/download/tsv/normal_ihc_data.tsv.zip",
+      "fields_used": [
+        "Gene",
+        "Gene name",
+        "Tissue",
+        "Cell type",
+        "Level",
+        "Reliability"
+      ]
+    }
+  },
+  "rows_returned": {
+    "gtex_rna": 476,
+    "normal_tissue_ihc": 1442
+  },
+  "limitations": [
+    "GTEx/HPA normal-tissue data are bulk tissue-level evidence and can conceal cell-type-specific expression.",
+    "IHC staining levels and reliability depend on antibody and tissue annotation; not all targets/tissues have data.",
+    "IHC staining does not prove cell-surface localization, extracellular epitope accessibility, or bispecific-antibody binding.",
+    "Missing data must not be interpreted as absence of expression.",
+    "RNA or protein expression alone cannot establish clinical safety; this output is a triage resource, not a safety verdict."
+  ],
+  "outputs": [
+    "D:\\bspai\\results\\biological_evidence\\normal_tissue_safety\\gtex_normal_tissue_rna_expression.csv",
+    "D:\\bspai\\results\\biological_evidence\\normal_tissue_safety\\hpa_normal_tissue_protein_ihc.csv",
+    "D:\\bspai\\results\\biological_evidence\\normal_tissue_safety\\normal_tissue_target_evidence_summary.csv"
+  ]
+}

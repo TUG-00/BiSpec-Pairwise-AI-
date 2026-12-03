@@ -1,0 +1,477 @@
+ensembl_gene_id,gene,tissue,TPM,pTPM,nTPM,data_source
+ENSG00000065361,ERBB3,adipose tissue,1.8,2.2,1.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,adrenal gland,1.0,1.2,1.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,blood vessel,5.0,6.3,4.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,brain,42.7,53.8,61.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,breast,22.1,27.9,19.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,cervix,24.7,30.5,24.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,endometrium,2.5,3.3,2.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,esophagus,51.6,61.9,68.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,fallopian tube,6.2,7.9,5.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,heart muscle,3.8,4.5,7.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,intestine,39.4,47.4,48.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,kidney,18.9,22.6,29.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,liver,32.2,37.8,83.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,lung,17.9,22.6,15.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,lymphoid tissue,0.2,0.2,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,ovary,1.1,1.4,1.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,pancreas,17.8,20.5,44.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,pituitary gland,2.1,2.6,1.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,prostate,34.4,44.4,32.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,retina,0.9,1.3,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,salivary gland,50.9,60.5,57.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,skeletal muscle,0.9,1.0,1.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,skin,60.2,73.1,63.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,stomach,35.4,41.0,55.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,testis,2.1,2.9,1.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,thyroid gland,9.0,11.9,7.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,urinary bladder,19.8,24.6,17.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000065361,ERBB3,vagina,34.2,42.6,35.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,adipose tissue,34.0,41.1,37.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,adrenal gland,20.8,25.3,26.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,blood vessel,25.8,31.8,24.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,brain,18.0,24.1,23.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,breast,14.7,18.1,15.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,cervix,15.3,18.9,14.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,endometrium,23.5,29.3,18.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,esophagus,27.5,32.7,34.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,fallopian tube,24.1,30.4,19.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,heart muscle,14.9,17.3,29.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,intestine,31.1,37.0,37.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,kidney,11.3,14.1,15.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,liver,10.5,12.4,26.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,lung,57.9,73.4,52.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,lymphoid tissue,14.1,17.9,14.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,ovary,88.3,113.0,87.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,pancreas,5.9,6.8,14.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,pituitary gland,13.5,17.1,12.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,prostate,13.1,16.9,12.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,retina,39.6,57.8,27.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,salivary gland,13.4,16.0,14.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,skeletal muscle,14.4,16.5,32.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,skin,18.8,23.0,20.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,stomach,13.6,16.0,18.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,testis,13.5,18.4,9.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,thyroid gland,13.5,17.6,11.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,urinary bladder,16.4,20.4,15.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000072274,TFRC,vagina,16.5,20.4,16.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,adipose tissue,5.7,7.1,5.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,adrenal gland,0.1,0.1,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,blood vessel,16.4,20.2,15.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,brain,0.3,0.4,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,breast,6.3,7.9,6.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,cervix,14.4,18.3,11.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,endometrium,26.0,32.4,20.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,esophagus,1.3,1.6,1.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,fallopian tube,5.1,6.5,4.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,heart muscle,0.9,1.0,2.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,intestine,3.2,4.1,3.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,kidney,0.8,1.1,0.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,liver,0.1,0.2,0.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,lung,4.2,5.4,3.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,lymphoid tissue,0.2,0.3,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,ovary,1.2,1.6,1.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,pancreas,0.7,0.8,1.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,pituitary gland,0.5,0.6,0.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,prostate,1.2,1.6,1.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,retina,8.6,12.5,5.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,salivary gland,4.1,4.9,4.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,skeletal muscle,1.0,1.1,2.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,skin,2.2,2.7,2.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,stomach,0.9,1.1,1.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,testis,0.8,1.1,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,thyroid gland,3.3,4.4,2.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,urinary bladder,1.1,1.4,1.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000078098,FAP,vagina,3.8,4.9,3.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,adipose tissue,0.2,0.3,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,adrenal gland,0.0,0.1,0.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,blood vessel,0.1,0.1,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,brain,0.2,0.2,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,breast,0.4,0.5,0.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,cervix,71.8,87.4,74.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,endometrium,0.1,0.1,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,esophagus,151.0,178.2,194.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,fallopian tube,0.8,1.0,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,heart muscle,0.0,0.0,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,intestine,50.7,60.1,62.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,kidney,0.0,0.0,0.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,liver,0.2,0.2,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,lung,176.6,222.5,152.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,lymphoid tissue,2.0,2.6,2.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,ovary,0.4,0.6,0.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,pancreas,2.0,2.3,4.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,pituitary gland,0.3,0.4,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,prostate,2.2,2.8,1.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,retina,0.1,0.1,0.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,salivary gland,159.8,189.8,177.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,skeletal muscle,0.0,0.0,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,skin,6.8,8.3,6.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,stomach,0.8,1.0,1.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,testis,0.1,0.2,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,thyroid gland,0.3,0.4,0.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,urinary bladder,0.3,0.5,0.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000086548,CEACAM6,vagina,79.7,97.2,83.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,adipose tissue,88.5,108.6,89.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,adrenal gland,0.0,0.1,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,blood vessel,1.6,2.0,1.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,brain,1.2,1.5,1.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,breast,0.5,0.6,0.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,cervix,6.7,8.5,5.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,endometrium,8.6,10.9,7.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,esophagus,5.6,6.7,6.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,fallopian tube,63.5,81.7,51.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,heart muscle,4.9,5.7,8.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,intestine,2.9,3.5,3.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,kidney,4.1,4.9,6.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,liver,0.0,0.1,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,lung,66.3,83.5,58.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,lymphoid tissue,0.4,0.6,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,ovary,3.7,4.7,3.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,pancreas,0.3,0.3,0.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,pituitary gland,0.8,1.0,0.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,prostate,4.4,5.7,4.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,retina,0.9,1.3,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,salivary gland,36.6,43.4,41.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,skeletal muscle,0.0,0.0,0.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,skin,1.3,1.6,1.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,stomach,2.3,2.7,3.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,testis,1.4,1.9,1.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,thyroid gland,0.3,0.3,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,urinary bladder,0.4,0.5,0.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000102854,MSLN,vagina,2.9,3.6,2.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,adipose tissue,27.6,33.9,26.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,adrenal gland,18.7,22.4,21.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,blood vessel,25.4,31.1,25.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,brain,4.4,5.4,5.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,breast,17.4,21.5,17.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,cervix,27.3,34.6,21.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,endometrium,23.8,29.8,18.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,esophagus,5.3,6.4,6.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,fallopian tube,13.9,17.7,11.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,heart muscle,9.5,11.1,16.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,intestine,12.5,15.4,12.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,kidney,5.0,6.3,6.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,liver,5.1,6.0,12.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,lung,14.4,18.3,12.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,lymphoid tissue,5.9,7.6,6.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,ovary,15.4,19.7,14.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,pancreas,4.5,5.1,11.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,pituitary gland,7.5,9.5,6.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,prostate,15.3,19.6,13.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,retina,6.3,9.1,4.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,salivary gland,15.5,18.5,16.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,skeletal muscle,2.6,3.0,5.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,skin,17.2,20.9,17.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,stomach,8.2,9.6,11.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,testis,7.5,10.1,5.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,thyroid gland,11.7,15.4,9.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,urinary bladder,15.7,19.5,14.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000103855,CD276,vagina,15.8,19.9,14.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,adipose tissue,9.0,11.0,9.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,adrenal gland,0.3,0.3,0.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,blood vessel,3.5,4.3,3.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,brain,2.3,2.8,3.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,breast,8.2,10.1,8.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,cervix,3.2,4.1,3.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,endometrium,3.3,4.2,2.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,esophagus,2.6,3.1,3.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,fallopian tube,3.4,4.4,2.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,heart muscle,1.8,2.1,4.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,intestine,3.5,4.2,4.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,kidney,8.1,9.8,11.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,liver,6.7,7.9,16.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,lung,6.3,7.9,5.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,lymphoid tissue,2.5,3.2,2.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,ovary,0.7,0.9,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,pancreas,2.4,2.8,6.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,pituitary gland,3.8,4.8,3.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,prostate,4.2,5.4,3.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,retina,5.3,7.8,3.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,salivary gland,7.6,9.1,8.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,skeletal muscle,4.4,5.1,9.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,skin,5.0,6.1,5.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,stomach,2.9,3.3,4.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,testis,0.3,0.4,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,thyroid gland,8.9,11.6,7.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,urinary bladder,5.7,7.1,5.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000105976,MET,vagina,4.5,5.6,4.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,adipose tissue,14.1,17.3,14.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,adrenal gland,3.1,3.8,3.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,blood vessel,5.5,6.9,5.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,brain,6.9,9.4,9.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,breast,18.8,23.7,16.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,cervix,95.5,123.4,76.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,endometrium,110.2,139.1,87.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,esophagus,23.7,28.6,29.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,fallopian tube,50.5,64.5,41.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,heart muscle,5.0,5.8,8.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,intestine,9.4,11.7,9.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,kidney,27.7,35.0,30.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,liver,0.7,0.9,1.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,lung,37.9,48.2,33.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,lymphoid tissue,26.8,34.6,27.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,ovary,86.3,111.1,85.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,pancreas,6.7,7.7,16.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,pituitary gland,23.4,29.9,21.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,prostate,41.2,53.2,38.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,retina,8.1,11.8,5.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,salivary gland,26.0,31.0,28.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,skeletal muscle,0.3,0.3,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,skin,29.9,36.6,32.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,stomach,8.1,9.5,12.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,testis,53.5,73.3,40.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,thyroid gland,27.3,36.0,22.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,urinary bladder,25.3,31.5,22.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000112655,PTK7,vagina,46.1,58.3,43.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,adipose tissue,0.5,0.6,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,adrenal gland,7.2,8.6,8.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,blood vessel,0.2,0.2,0.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,brain,8.6,10.6,11.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,breast,16.4,20.7,14.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,cervix,14.3,18.3,10.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,endometrium,4.2,5.3,3.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,esophagus,9.5,11.4,11.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,fallopian tube,21.7,28.0,17.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,heart muscle,0.1,0.2,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,intestine,338.7,401.0,431.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,kidney,122.9,153.4,143.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,liver,1.4,1.7,3.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,lung,50.5,63.5,43.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,lymphoid tissue,1.4,1.8,1.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,ovary,1.3,1.7,1.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,pancreas,53.9,61.9,136.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,pituitary gland,99.3,125.2,92.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,prostate,26.8,34.5,24.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,retina,0.8,1.1,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,salivary gland,99.8,118.4,111.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,skeletal muscle,0.0,0.1,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,skin,9.8,11.9,9.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,stomach,43.7,50.3,70.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,testis,20.4,27.7,14.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,thyroid gland,191.8,251.4,158.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,urinary bladder,14.3,17.8,12.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000119888,EPCAM,vagina,4.8,6.0,4.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,adipose tissue,162.1,199.1,156.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,adrenal gland,12.1,14.6,14.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,blood vessel,188.7,232.6,182.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,brain,37.1,46.6,49.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,breast,133.1,164.6,127.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,cervix,241.2,303.8,221.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,endometrium,189.0,236.4,148.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,esophagus,62.4,74.8,76.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,fallopian tube,75.7,96.3,62.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,heart muscle,57.9,67.4,138.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,intestine,79.2,98.5,79.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,kidney,13.6,16.4,19.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,liver,3.3,4.0,7.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,lung,87.9,110.6,77.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,lymphoid tissue,13.6,17.1,13.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,ovary,43.4,55.5,41.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,pancreas,5.9,6.8,14.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,pituitary gland,14.2,18.1,12.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,prostate,29.5,37.8,26.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,retina,3.8,5.5,2.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,salivary gland,59.6,71.0,64.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,skeletal muscle,8.0,9.3,16.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,skin,315.9,385.8,345.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,stomach,33.7,40.8,38.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,testis,15.1,20.3,10.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,thyroid gland,64.2,84.4,52.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,urinary bladder,92.0,113.9,84.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000136235,GPNMB,vagina,169.7,214.1,155.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,adipose tissue,15.3,18.7,16.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,adrenal gland,14.0,16.8,16.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,blood vessel,26.1,32.1,25.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,brain,27.4,36.7,27.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,breast,33.8,42.1,30.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,cervix,21.6,27.6,17.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,endometrium,22.0,27.5,17.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,esophagus,10.9,13.0,13.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,fallopian tube,27.0,34.4,21.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,heart muscle,6.2,7.2,10.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,intestine,13.0,16.1,13.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,kidney,10.3,12.9,12.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,liver,2.9,3.4,7.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,lung,11.7,14.9,10.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,lymphoid tissue,7.5,9.5,7.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,ovary,29.3,37.6,28.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,pancreas,6.5,7.4,16.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,pituitary gland,24.4,30.8,22.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,prostate,39.6,50.7,36.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,retina,67.9,98.8,46.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,salivary gland,20.3,24.1,22.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,skeletal muscle,5.5,6.4,11.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,skin,33.2,40.3,35.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,stomach,8.5,10.1,11.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,testis,13.3,18.0,9.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,thyroid gland,14.2,18.6,11.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,urinary bladder,29.8,36.9,26.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141424,SLC39A6,vagina,16.3,20.3,15.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,adipose tissue,11.7,14.4,12.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,adrenal gland,4.3,5.2,5.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,blood vessel,56.2,69.3,53.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,brain,8.9,11.0,14.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,breast,32.1,40.4,28.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,cervix,46.5,58.0,45.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,endometrium,30.7,38.6,24.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,esophagus,75.5,90.3,98.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,fallopian tube,37.8,48.6,30.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,heart muscle,30.3,35.2,53.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,intestine,40.7,48.7,48.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,kidney,73.1,91.2,83.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,liver,11.8,13.8,30.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,lung,32.5,41.2,28.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,lymphoid tissue,6.5,8.4,6.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,ovary,23.2,29.8,22.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,pancreas,14.6,16.8,36.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,pituitary gland,19.4,24.8,17.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,prostate,57.2,73.8,53.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,retina,11.0,15.9,7.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,salivary gland,58.2,69.1,65.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,skeletal muscle,9.2,10.6,19.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,skin,82.3,99.8,87.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,stomach,24.3,28.4,35.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,testis,15.4,21.0,11.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,thyroid gland,64.8,85.1,53.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,urinary bladder,39.8,49.3,35.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000141736,ERBB2,vagina,51.4,64.1,50.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,adipose tissue,23.3,28.5,22.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,adrenal gland,9.1,10.9,10.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,blood vessel,18.4,22.5,18.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,brain,5.3,6.6,8.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,breast,19.5,24.0,19.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,cervix,19.8,24.6,18.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,endometrium,13.1,16.4,10.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,esophagus,16.9,20.1,20.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,fallopian tube,13.6,17.3,11.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,heart muscle,3.4,4.0,6.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,intestine,11.1,13.8,11.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,kidney,6.5,8.2,7.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,liver,11.3,13.2,27.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,lung,13.3,16.8,11.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,lymphoid tissue,4.0,5.2,4.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,ovary,10.3,13.2,9.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,pancreas,4.5,5.2,11.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,pituitary gland,2.9,3.7,2.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,prostate,16.2,20.9,14.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,retina,13.7,20.0,9.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,salivary gland,18.8,22.4,20.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,skeletal muscle,5.0,5.8,10.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,skin,46.4,56.5,48.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,stomach,7.9,9.3,10.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,testis,4.1,5.5,2.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,thyroid gland,14.1,18.6,11.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,urinary bladder,13.6,16.8,12.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000146648,EGFR,vagina,23.6,29.4,22.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,adipose tissue,115.2,141.4,111.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,adrenal gland,9.8,11.8,11.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,blood vessel,30.7,37.9,29.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,brain,2.5,3.1,2.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,breast,69.0,85.1,68.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,cervix,10.3,13.0,9.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,endometrium,9.2,11.6,7.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,esophagus,1.5,1.8,1.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,fallopian tube,16.4,20.9,13.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,heart muscle,15.5,18.1,26.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,intestine,7.1,8.9,7.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,kidney,46.6,58.6,51.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,liver,1.2,1.5,2.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,lung,159.0,203.2,141.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,lymphoid tissue,3.6,4.6,3.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,ovary,16.9,21.6,16.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,pancreas,3.5,4.0,8.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,pituitary gland,53.0,67.2,46.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,prostate,6.3,8.2,5.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,retina,9.9,14.5,6.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,salivary gland,13.2,15.6,14.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,skeletal muscle,2.3,2.6,4.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,skin,19.4,23.6,19.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,stomach,10.1,11.9,14.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,testis,2.2,3.0,1.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,thyroid gland,30.0,39.5,24.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,urinary bladder,19.3,23.9,17.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000147257,GPC3,vagina,10.9,13.8,9.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,adipose tissue,6.0,7.3,5.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,adrenal gland,0.8,1.0,1.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,blood vessel,4.5,5.5,4.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,brain,0.4,0.6,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,breast,117.0,147.2,102.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,cervix,352.3,428.7,365.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,endometrium,8.0,9.9,6.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,esophagus,948.3,1128.6,1245.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,fallopian tube,13.0,16.6,10.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,heart muscle,0.4,0.5,0.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,intestine,1.5,1.9,1.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,kidney,168.7,210.7,185.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,liver,1.8,2.2,4.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,lung,85.0,107.2,74.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,lymphoid tissue,1.2,1.5,1.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,ovary,2.0,2.5,1.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,pancreas,45.3,52.2,106.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,pituitary gland,3.3,4.2,2.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,prostate,132.1,169.9,120.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,retina,0.1,0.1,0.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,salivary gland,533.9,635.3,585.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,skeletal muscle,0.7,0.8,1.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,skin,493.9,601.9,554.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,stomach,11.9,13.8,18.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,testis,0.8,1.1,0.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,thyroid gland,7.5,9.8,6.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,urinary bladder,140.5,174.1,119.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000184292,TACSTD2,vagina,463.5,567.7,487.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,adipose tissue,2.5,3.1,2.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,adrenal gland,0.4,0.5,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,blood vessel,10.1,12.4,10.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,brain,1.1,1.5,1.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,breast,1.4,1.8,1.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,cervix,5.9,7.5,4.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,endometrium,4.1,5.2,3.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,esophagus,1.5,1.8,1.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,fallopian tube,2.3,2.9,1.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,heart muscle,1.6,1.8,3.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,intestine,3.9,4.8,3.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,kidney,0.3,0.4,0.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,liver,0.0,0.0,0.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,lung,3.1,3.9,2.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,lymphoid tissue,0.8,1.0,0.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,ovary,3.4,4.3,3.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,pancreas,1.3,1.5,3.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,pituitary gland,0.5,0.6,0.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,prostate,1.8,2.3,1.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,retina,1.9,2.8,1.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,salivary gland,0.9,1.0,1.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,skeletal muscle,0.4,0.4,0.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,skin,2.0,2.4,2.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,stomach,3.0,3.5,4.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,testis,0.6,0.8,0.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,thyroid gland,0.5,0.7,0.4,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,urinary bladder,2.7,3.3,2.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185483,ROR1,vagina,2.2,2.7,1.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,adipose tissue,13.1,15.9,13.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,adrenal gland,4.9,6.0,6.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,blood vessel,23.2,28.6,22.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,brain,3.4,4.1,5.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,breast,67.3,84.2,61.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,cervix,94.0,120.4,75.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,endometrium,43.9,55.0,35.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,esophagus,152.9,181.9,205.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,fallopian tube,147.2,189.2,118.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,heart muscle,3.5,4.1,6.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,intestine,133.1,158.1,164.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,kidney,339.9,422.6,416.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,liver,1.5,1.8,3.8,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,lung,351.0,438.3,309.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,lymphoid tissue,4.9,6.3,5.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,ovary,9.2,11.8,8.9,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,pancreas,124.8,143.0,342.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,pituitary gland,15.5,19.8,14.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,prostate,46.8,60.5,42.0,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,retina,1.9,2.7,1.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,salivary gland,118.1,141.0,127.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,skeletal muscle,0.8,1.0,1.7,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,skin,17.4,21.1,19.3,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,stomach,625.5,720.4,998.2,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,testis,59.5,81.7,45.1,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,thyroid gland,60.7,79.5,51.5,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,urinary bladder,45.4,57.2,40.6,GTEx v10 via Human Protein Atlas v26.0
+ENSG00000185499,MUC1,vagina,45.7,56.2,46.3,GTEx v10 via Human Protein Atlas v26.0

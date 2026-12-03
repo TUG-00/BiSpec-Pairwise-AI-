@@ -1,0 +1,19 @@
+{
+  "status": "NORMALIZED_FROM_RECOVERED_COUNTS",
+  "output": "D:\\bspai\\data\\processed\\normalized\\liver_normalized.h5ad",
+  "shape": [
+    73589,
+    19852
+  ],
+  "checks": {
+    "recovered_from": "expm1(.raw.X)",
+    "max_deviation_from_nearest_integer_before_rounding": 0.008927512375521474,
+    "p99_deviation_from_nearest_integer": 1.5651894500479102e-06,
+    "fraction_values_over_0.25_deviation": 0.0,
+    "cells_compared": 73589,
+    "correlation_rounded_count_sums_vs_n_counts": 0.9999999999999999,
+    "median_relative_sum_error_after_rounding": 0.0,
+    "p95_relative_sum_error_after_rounding": 0.0,
+    "fraction_cells_with_exact_sum_match": 1.0
+  }
+}

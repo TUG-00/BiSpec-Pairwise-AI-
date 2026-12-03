@@ -1,0 +1,170 @@
+{
+  "status": "COMPLETED",
+  "purpose": "Summarize measured candidate-target expression in available cancer-context groups.",
+  "datasets": {
+    "liver": {
+      "status": "COMPLETED",
+      "grouping_used": "NormalvsTumor",
+      "group_counts": [
+        {
+          "group": "N",
+          "n_cells": 16335
+        },
+        {
+          "group": "T",
+          "n_cells": 57254
+        }
+      ],
+      "interpretation": "T/N labels are retained verbatim. Any T-minus-N contrast is provisional until the original dataset documentation confirms the coding.",
+      "files": [
+        "D:\\bspai\\results\\biological_evidence\\cancer_context\\liver_candidate_expression_by_T_N_label.csv",
+        "D:\\bspai\\results\\biological_evidence\\cancer_context\\liver_provisional_T_minus_N_contrasts.csv"
+      ]
+    },
+    "breast": {
+      "status": "COMPLETED",
+      "groupings_used": [
+        "author_cell_type",
+        "compartments"
+      ],
+      "group_counts": [
+        {
+          "group_column": "author_cell_type",
+          "group": "MBC",
+          "n_cells": 82965
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Endothelial",
+          "n_cells": 5617
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Macrophage",
+          "n_cells": 18744
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Fibroblast",
+          "n_cells": 7777
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Monocyte",
+          "n_cells": 3314
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "T",
+          "n_cells": 25759
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Chondrocyte",
+          "n_cells": 253
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Erythrocyte",
+          "n_cells": 742
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Hepatocyte",
+          "n_cells": 1298
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "NK",
+          "n_cells": 3496
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "B",
+          "n_cells": 1988
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "B_plasma",
+          "n_cells": 2945
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Mast",
+          "n_cells": 238
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Keratinocyte",
+          "n_cells": 297
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "MBC_stem-like",
+          "n_cells": 1680
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "Neutrophil",
+          "n_cells": 30
+        },
+        {
+          "group_column": "author_cell_type",
+          "group": "MBC_chondroid",
+          "n_cells": 388
+        },
+        {
+          "group_column": "compartments",
+          "group": "Malignant",
+          "n_cells": 85033
+        },
+        {
+          "group_column": "compartments",
+          "group": "Stromal",
+          "n_cells": 15242
+        },
+        {
+          "group_column": "compartments",
+          "group": "Myeloid",
+          "n_cells": 23068
+        },
+        {
+          "group_column": "compartments",
+          "group": "Lymphoid",
+          "n_cells": 34188
+        }
+      ],
+      "interpretation": "Cell-type and compartment expression within a cancer cohort; no tumor-versus-normal contrast.",
+      "file": "D:\\bspai\\results\\biological_evidence\\cancer_context\\breast_candidate_expression_by_cell_context.csv"
+    },
+    "colorectal": {
+      "status": "COMPLETED",
+      "grouping_used": "Sample Type",
+      "group_counts": [
+        {
+          "group": "Metastasis",
+          "n_cells": 1027
+        },
+        {
+          "group": "Primary",
+          "n_cells": 176
+        }
+      ],
+      "interpretation": "Descriptive primary/metastasis expression comparison in a single-patient dataset.",
+      "file": "D:\\bspai\\results\\biological_evidence\\cancer_context\\colorectal_candidate_expression_primary_metastasis.csv"
+    }
+  },
+  "critical_limits": [
+    "This stage reuses descriptive RNA expression summaries; it does not perform statistical differential-expression testing.",
+    "RNA expression does not prove cell-surface protein abundance, extracellular accessibility, or therapeutic suitability.",
+    "The breast dataset has no identified normal-control group; its compartments and cell types are not normal controls.",
+    "The colorectal dataset contains one patient; primary/metastatic comparisons are descriptive and not generalizable.",
+    "Liver T/N labels are not interpreted as tumor/normal until verified against the source study documentation.",
+    "Normal-tissue safety cannot be established from these three datasets. External normal-tissue reference data and protein-level evidence are required.",
+    "Do not treat these summaries as pairwise efficacy labels or model-training labels."
+  ],
+  "normal_tissue_safety": {
+    "status": "NOT_ESTABLISHED_FROM_CURRENT_DATASETS",
+    "file": "D:\\bspai\\results\\biological_evidence\\cancer_context\\normal_tissue_safety_evidence_gaps.csv"
+  }
+}

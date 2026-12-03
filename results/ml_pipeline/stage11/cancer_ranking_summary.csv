@@ -1,0 +1,4 @@
+cancer,candidate_pairs,top_ranked_pair,top_xgboost_score,ranking_method
+breast,136,CD276__EPCAM,3.4875834,XGBoost XGBRanker rank:pairwise
+colorectal,136,CD276__CEACAM6,3.4875834,XGBoost XGBRanker rank:pairwise
+liver,136,ERBB3__GPC3,3.4552486,XGBoost XGBRanker rank:pairwise

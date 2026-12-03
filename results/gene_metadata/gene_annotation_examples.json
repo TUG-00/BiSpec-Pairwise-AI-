@@ -1,0 +1,233 @@
+{
+    "Liver": {
+        "gene_ids": [
+            "nan"
+        ],
+        "n_cells": [
+            "5074",
+            "302",
+            "337",
+            "4148",
+            "7262",
+            "372",
+            "1578",
+            "1550",
+            "7612",
+            "3179",
+            "1362",
+            "1481"
+        ]
+    },
+    "Breast": {
+        "n_cells": [
+            "26",
+            "135",
+            "21",
+            "25",
+            "4573",
+            "86",
+            "1650",
+            "1743",
+            "11",
+            "1330",
+            "7749",
+            "44128"
+        ],
+        "mt": [
+            "False",
+            "True"
+        ],
+        "n_cells_by_counts": [
+            "26",
+            "135",
+            "21",
+            "25",
+            "4573",
+            "86",
+            "1650",
+            "1743",
+            "11",
+            "1330",
+            "7749",
+            "44128"
+        ],
+        "mean_counts": [
+            "0.00017363086",
+            "0.0008082816",
+            "0.0001257327",
+            "0.0001676436",
+            "0.027715078",
+            "0.00052089256",
+            "0.010154412",
+            "0.0104777245",
+            "6.585998e-05",
+            "0.007963071",
+            "0.053352572",
+            "0.28425768"
+        ],
+        "pct_dropout_by_counts": [
+            "99.98443309523952",
+            "99.91917184066675",
+            "99.98742673077038",
+            "99.98503182234569",
+            "97.26202094347417",
+            "99.94850946886919",
+            "99.01210027481574",
+            "98.95641865394172",
+            "99.99341400183211",
+            "99.20369294879087",
+            "95.36046365427102",
+            "73.57937025882973"
+        ],
+        "total_counts": [
+            "29.0",
+            "135.0",
+            "21.0",
+            "28.0",
+            "4629.0",
+            "87.0",
+            "1696.0",
+            "1750.0",
+            "11.0",
+            "1330.0",
+            "8911.0",
+            "47477.0"
+        ],
+        "feature_is_filtered": [
+            "False"
+        ],
+        "feature_name": [
+            "ENSG00000239945",
+            "ENSG00000236601",
+            "ENSG00000235146",
+            "ENSG00000229905",
+            "LINC01409",
+            "FAM87B",
+            "LINC00115",
+            "FAM41C",
+            "ENSG00000272438",
+            "LINC02593",
+            "SAMD11",
+            "NOC2L"
+        ],
+        "feature_reference": [
+            "NCBITaxon:9606"
+        ],
+        "feature_biotype": [
+            "gene"
+        ],
+        "feature_length": [
+            "1319",
+            "620",
+            "675",
+            "456",
+            "1089",
+            "1960",
+            "874",
+            "919",
+            "821",
+            "1017",
+            "1731",
+            "1244"
+        ],
+        "feature_type": [
+            "lncRNA",
+            "protein_coding",
+            "transcribed_unprocessed_pseudogene",
+            "processed_pseudogene",
+            "IG_C_gene",
+            "IG_V_gene",
+            "IG_V_pseudogene",
+            "transcribed_processed_pseudogene",
+            "transcribed_unitary_pseudogene",
+            "TR_C_gene",
+            "TR_V_gene",
+            "TR_V_pseudogene"
+        ]
+    },
+    "Colorectal": {
+        "total_counts": [
+            "114148.0",
+            "587.0",
+            "104084.0",
+            "21853.0",
+            "9196.0",
+            "53165.0",
+            "41377.0",
+            "100545.0",
+            "56233.0",
+            "21509.0",
+            "11715.0",
+            "39702.0"
+        ],
+        "highly_variable": [
+            "False",
+            "True"
+        ],
+        "gene": [
+            "TSPAN6",
+            "TNMD",
+            "DPM1",
+            "SCYL3",
+            "C1ORF112",
+            "FGR",
+            "CFH",
+            "FUCA2",
+            "GCLC",
+            "NFYA",
+            "STPG1",
+            "NIPAL3"
+        ],
+        "feature_is_filtered": [
+            "False"
+        ],
+        "feature_name": [
+            "TSPAN6",
+            "TNMD",
+            "DPM1",
+            "SCYL3",
+            "FIRRM",
+            "FGR",
+            "CFH",
+            "FUCA2",
+            "GCLC",
+            "NFYA",
+            "STPG1",
+            "NIPAL3"
+        ],
+        "feature_reference": [
+            "NCBITaxon:9606"
+        ],
+        "feature_biotype": [
+            "gene"
+        ],
+        "feature_length": [
+            "2396",
+            "873",
+            "1262",
+            "2916",
+            "2661",
+            "2021",
+            "3057",
+            "737",
+            "1405",
+            "3934",
+            "791",
+            "1757"
+        ],
+        "feature_type": [
+            "protein_coding",
+            "transcribed_unitary_pseudogene",
+            "transcribed_unprocessed_pseudogene",
+            "lncRNA",
+            "processed_pseudogene",
+            "transcribed_processed_pseudogene",
+            "IG_C_gene",
+            "IG_J_gene",
+            "IG_V_gene",
+            "TR_J_gene",
+            "TR_C_gene",
+            "TR_V_gene"
+        ]
+    }
+}

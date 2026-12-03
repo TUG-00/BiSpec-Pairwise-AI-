@@ -1,0 +1,50 @@
+{
+  "dataset": "Liver / GSE156625",
+  "source": "D:\\bspai\\data\\raw\\GSE156625_HCCscanpyobj.h5ad",
+  "matrix_checks": [
+    {
+      "matrix": "X",
+      "shape": [
+        73589,
+        2608
+      ],
+      "stored_values_checked": 191920112,
+      "minimum": -5.053430080413818,
+      "maximum": 10.0,
+      "negative_values": 186653504,
+      "integer_like": false
+    },
+    {
+      "matrix": ".raw.X",
+      "shape": [
+        73589,
+        19852
+      ],
+      "stored_values_checked": 49756428,
+      "minimum": 0.6931471824645996,
+      "maximum": 9.875654220581055,
+      "negative_values": 0,
+      "integer_like": false
+    },
+    {
+      "matrix": "layers[None]",
+      "shape": [
+        73589,
+        2608
+      ],
+      "stored_values_checked": 191920112,
+      "minimum": -5.053430080413818,
+      "maximum": 10.0,
+      "negative_values": 186653504,
+      "integer_like": false
+    }
+  ],
+  "count_layers_detected": [],
+  "status": "PROCESSED_EXPRESSION_PRESERVED_NOT_RENORMALIZED",
+  "method": "existing .raw.X preserved; count normalization not applied because matrix is already transformed",
+  "output": "D:\\bspai\\data\\processed\\normalized\\liver_processed_expression.h5ad",
+  "shape": [
+    73589,
+    19852
+  ]
+}

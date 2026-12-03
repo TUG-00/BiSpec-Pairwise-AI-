@@ -1,0 +1,4 @@
+cancer,total_pairs,top_ranked_pair,top_rank,integrated_evidence_records,high_priority_pairs
+breast,136,EPCAM__MUC1,1,136,20
+colorectal,136,EPCAM__ERBB2,1,136,20
+liver,136,EPCAM__MUC1,1,136,20

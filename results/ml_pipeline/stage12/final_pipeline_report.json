@@ -1,0 +1,55 @@
+{
+    "project": "BSPAI",
+    "stage": 12,
+    "stage_name": "Final ML Pipeline Integration",
+    "status": "COMPLETED",
+    "ranking_source": "Stage 10 balanced evidence ranking",
+    "total_cancer_pair_records": 408,
+    "unique_target_pairs_across_contexts": 136,
+    "cancer_contexts": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "records_per_cancer": {
+        "breast": 136,
+        "colorectal": 136,
+        "liver": 136
+    },
+    "xgboost": {
+        "installed_or_used_in_this_stage": false,
+        "model_trained": false,
+        "reason": "Verified pairwise training labels are unavailable."
+    },
+    "ranking": {
+        "ranking_generated": true,
+        "ranking_type": "Evidence-based",
+        "xgboost_predictions": false
+    },
+    "cell_level_ranking": {
+        "dedicated_cell_ranking_implemented": false,
+        "status": "Pending"
+    },
+    "normal_tissue_evidence": {
+        "gtex_file_available": false,
+        "hpa_file_available": false,
+        "interpretation": "Reference record presence only; not a normal-tissue safety verdict."
+    },
+    "experimental_validation": "Pending",
+    "outputs": [
+        "final_pair_rankings.csv",
+        "top20_pairs_per_cancer.csv",
+        "cross_cancer_comparison.csv",
+        "final_ranking_summary.csv",
+        "evidence_gaps.csv"
+    ],
+    "scientific_limitations": [
+        "Evidence-based rankings are not trained ML predictions.",
+        "RNA co-expression does not prove surface protein abundance.",
+        "STRING associations do not prove bispecific compatibility.",
+        "Normal-tissue reference records do not establish safety.",
+        "Verified pairwise training labels are unavailable.",
+        "Dedicated cancer-cell ranking remains pending.",
+        "Experimental validation remains pending."
+    ]
+}

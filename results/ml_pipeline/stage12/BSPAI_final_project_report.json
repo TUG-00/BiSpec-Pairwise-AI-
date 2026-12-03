@@ -1,0 +1,132 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "abbreviation": "BSPAI",
+    "report_generated": "2026-12-03T12:37:36",
+    "project_status": "ML pipeline executed; scientific validation and evidence integration remain incomplete.",
+    "ranking_algorithm": {
+        "algorithm": "XGBoost XGBRanker",
+        "objective": "rank:pairwise",
+        "model_file": "D:\\bspai\\results\\ml_pipeline\\stage9\\xgboost_pairwise_model.json",
+        "model_file_exists": true
+    },
+    "training": {
+        "training_records": 408,
+        "ranking_groups": 3,
+        "features_used": [
+            "pair_min_expression",
+            "pair_max_expression",
+            "pair_expression_difference",
+            "pair_expression_product",
+            "pair_mean_detection",
+            "pair_min_detection",
+            "pair_detection_difference",
+            "pair_single_positive_difference",
+            "string_score_available",
+            "pair_normal_max_expression",
+            "pair_normal_mean_expression",
+            "pair_normal_expression_difference",
+            "pair_normal_ihc_record_count",
+            "weak_preference_wins",
+            "weak_preference_losses"
+        ],
+        "clinical_ground_truth_available": false
+    },
+    "evaluation": {
+        "evaluation_type": "in-sample descriptive evaluation",
+        "independent_validation_performed": false,
+        "clinical_ground_truth_available": false,
+        "group_metrics": [
+            {
+                "ranking_group": "breast",
+                "records": 136,
+                "unique_relevance_grades": 2,
+                "ndcg_at_5": 0.9999999999999999,
+                "ndcg_at_10": 1.0,
+                "spearman_correlation": 0.8727962206295257,
+                "kendall_correlation": 0.7507576403264865,
+                "pairwise_concordance": 0.9963179553822828,
+                "evaluable_pairs": 4617
+            },
+            {
+                "ranking_group": "colorectal",
+                "records": 136,
+                "unique_relevance_grades": 3,
+                "ndcg_at_5": 0.9999999999999999,
+                "ndcg_at_10": 1.0,
+                "spearman_correlation": 0.8821163106231635,
+                "kendall_correlation": 0.7732565879954153,
+                "pairwise_concordance": 0.9914657563473437,
+                "evaluable_pairs": 4687
+            },
+            {
+                "ranking_group": "liver",
+                "records": 136,
+                "unique_relevance_grades": 3,
+                "ndcg_at_5": 0.9999999999999999,
+                "ndcg_at_10": 1.0,
+                "spearman_correlation": 0.8775175553996618,
+                "kendall_correlation": 0.7632889409214031,
+                "pairwise_concordance": 0.990175585284281,
+                "evaluable_pairs": 4784
+            }
+        ]
+    },
+    "final_rankings": {
+        "total_records": 408,
+        "cancer_groups": [
+            {
+                "cancer": "breast",
+                "candidate_pairs": 136,
+                "top_ranked_pair": "CD276__EPCAM",
+                "top_xgboost_score": 3.4875834
+            },
+            {
+                "cancer": "colorectal",
+                "candidate_pairs": 136,
+                "top_ranked_pair": "CD276__CEACAM6",
+                "top_xgboost_score": 3.4875834
+            },
+            {
+                "cancer": "liver",
+                "candidate_pairs": 136,
+                "top_ranked_pair": "ERBB3__GPC3",
+                "top_xgboost_score": 3.4552486
+            }
+        ]
+    },
+    "biological_evidence_integration": {
+        "evidence_file_available": true,
+        "matching_status": "matched_by_cancer_and_pair",
+        "matched_prediction_records": 0,
+        "interpretation": "Evidence matching was not successful in Stage 11. The final ranking outputs should not be described as successfully integrated with biological evidence until this is resolved."
+    },
+    "stage_status": {
+        "stage8": "report_available",
+        "stage9": "report_available",
+        "stage10": "report_available",
+        "stage11": "report_available"
+    },
+    "scientific_limitations": [
+        "The model uses weak evidence-derived relevance labels, not clinically validated pairwise preference labels.",
+        "The evaluation is in-sample descriptive evaluation. Independent validation has not been performed.",
+        "The three cancer ranking groups contain only 136 candidate pairs each.",
+        "The high NDCG and pairwise concordance values measure agreement with the training labels on the same records. They do not establish clinical prediction accuracy.",
+        "Stage 11 reported zero matched prediction records during integrated biological evidence enrichment. The final rankings therefore rely on XGBoost scores without successfully attached evidence records.",
+        "Single-cell RNA expression does not establish surface protein abundance, accessibility, or protein-level co-localization.",
+        "STRING functional associations do not establish direct protein binding or bispecific antibody compatibility.",
+        "Normal-tissue RNA and IHC evidence are screening evidence and do not independently prove target safety.",
+        "The colorectal dataset is small and represents one patient.",
+        "The breast cancer dataset lacks a normal control group and is metastatic-heavy.",
+        "Liver tumor-versus-normal metadata coding remains provisional pending source verification.",
+        "Individual-cell ranking for bispecific target expression has not been implemented as a separate validated task.",
+        "No experimental validation of the proposed target pairs has been performed."
+    ],
+    "claims_not_established": [
+        "Clinical efficacy",
+        "Clinical safety",
+        "Experimental bispecific antibody compatibility",
+        "Independent model generalization",
+        "Validated individual-cell ranking"
+    ],
+    "output_directory": "D:\\bspai\\results\\ml_pipeline\\stage12"
+}

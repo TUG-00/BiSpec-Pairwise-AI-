@@ -1,0 +1,637 @@
+﻿
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed\breast_cancer_processed.h5
+                    ad
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed
+PSChildName       : breast_cancer_processed.h5ad
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\data\processed\br
+                    east_cancer_processed.h5ad
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : breast_cancer_processed
+Target            : {}
+LinkType          : 
+Name              : breast_cancer_processed.h5ad
+Length            : 689641084
+DirectoryName     : D:\bspai\data\processed
+Directory         : D:\bspai\data\processed
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\data\processed\breast_cancer_proces
+                    sed.h5ad
+Extension         : .h5ad
+CreationTime      : 21-10-2026 22:34:35
+CreationTimeUtc   : 21-10-2026 17:04:35
+LastAccessTime    : 21-10-2026 22:35:40
+LastAccessTimeUtc : 21-10-2026 17:05:40
+LastWriteTime     : 21-10-2026 22:35:40
+LastWriteTimeUtc  : 21-10-2026 17:05:40
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed\colorectal_cancer_processe
+                    d.h5ad
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed
+PSChildName       : colorectal_cancer_processed.h5ad
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\data\processed\co
+                    lorectal_cancer_processed.h5ad
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : colorectal_cancer_processed
+Target            : {}
+LinkType          : 
+Name              : colorectal_cancer_processed.h5ad
+Length            : 14194916
+DirectoryName     : D:\bspai\data\processed
+Directory         : D:\bspai\data\processed
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\data\processed\colorectal_cancer_pr
+                    ocessed.h5ad
+Extension         : .h5ad
+CreationTime      : 21-10-2026 22:35:50
+CreationTimeUtc   : 21-10-2026 17:05:50
+LastAccessTime    : 21-10-2026 22:35:51
+LastAccessTimeUtc : 21-10-2026 17:05:51
+LastWriteTime     : 21-10-2026 22:35:51
+LastWriteTimeUtc  : 21-10-2026 17:05:51
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed\hcc_cell_metadata.csv
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed
+PSChildName       : hcc_cell_metadata.csv
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\data\processed\hc
+                    c_cell_metadata.csv
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : hcc_cell_metadata
+Target            : {}
+LinkType          : 
+Name              : hcc_cell_metadata.csv
+Length            : 5358966
+DirectoryName     : D:\bspai\data\processed
+Directory         : D:\bspai\data\processed
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\data\processed\hcc_cell_metadata.cs
+                    v
+Extension         : .csv
+CreationTime      : 15-10-2026 22:13:55
+CreationTimeUtc   : 15-10-2026 16:43:55
+LastAccessTime    : 15-10-2026 22:13:55
+LastAccessTimeUtc : 15-10-2026 16:43:55
+LastWriteTime     : 15-10-2026 22:13:55
+LastWriteTimeUtc  : 15-10-2026 16:43:55
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed\liver_cancer_processed.h5a
+                    d
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\data\processed
+PSChildName       : liver_cancer_processed.h5ad
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\data\processed\li
+                    ver_cancer_processed.h5ad
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : liver_cancer_processed
+Target            : {}
+LinkType          : 
+Name              : liver_cancer_processed.h5ad
+Length            : 3838629
+DirectoryName     : D:\bspai\data\processed
+Directory         : D:\bspai\data\processed
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\data\processed\liver_cancer_process
+                    ed.h5ad
+Extension         : .h5ad
+CreationTime      : 21-10-2026 22:35:48
+CreationTimeUtc   : 21-10-2026 17:05:48
+LastAccessTime    : 21-10-2026 22:35:48
+LastAccessTimeUtc : 21-10-2026 17:05:48
+LastWriteTime     : 21-10-2026 22:35:48
+LastWriteTimeUtc  : 21-10-2026 17:05:48
+Attributes        : Archive
+
+
+
+
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\compare_cancer_reports.
+                    py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : compare_cancer_reports.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \compare_cancer_reports.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : compare_cancer_reports
+Target            : {}
+LinkType          : 
+Name              : compare_cancer_reports.py
+Length            : 7741
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\compare_cancer_re
+                    ports.py
+Extension         : .py
+CreationTime      : 21-10-2026 21:06:21
+CreationTimeUtc   : 21-10-2026 15:36:21
+LastAccessTime    : 21-10-2026 21:06:33
+LastAccessTimeUtc : 21-10-2026 15:36:33
+LastWriteTime     : 21-10-2026 21:06:33
+LastWriteTimeUtc  : 21-10-2026 15:36:33
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\matrix_provenance_revie
+                    w.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : matrix_provenance_review.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \matrix_provenance_review.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : matrix_provenance_review
+Target            : {}
+LinkType          : 
+Name              : matrix_provenance_review.py
+Length            : 4978
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\matrix_provenance
+                    _review.py
+Extension         : .py
+CreationTime      : 21-10-2026 21:11:14
+CreationTimeUtc   : 21-10-2026 15:41:14
+LastAccessTime    : 21-10-2026 21:11:19
+LastAccessTimeUtc : 21-10-2026 15:41:19
+LastWriteTime     : 21-10-2026 21:11:19
+LastWriteTimeUtc  : 21-10-2026 15:41:19
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_all_datasets
+                    .py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_all_datasets.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_all_datasets.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_all_datasets
+Target            : {}
+LinkType          : 
+Name              : preprocess_all_datasets.py
+Length            : 17243
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_all_da
+                    tasets.py
+Extension         : .py
+CreationTime      : 21-10-2026 22:32:19
+CreationTimeUtc   : 21-10-2026 17:02:19
+LastAccessTime    : 21-10-2026 22:32:22
+LastAccessTimeUtc : 21-10-2026 17:02:22
+LastWriteTime     : 21-10-2026 22:32:22
+LastWriteTimeUtc  : 21-10-2026 17:02:22
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_breast_cance
+                    r.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_breast_cancer.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_breast_cancer.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_breast_cancer
+Target            : {}
+LinkType          : 
+Name              : preprocess_breast_cancer.py
+Length            : 6287
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_breast
+                    _cancer.py
+Extension         : .py
+CreationTime      : 21-10-2026 14:19:28
+CreationTimeUtc   : 21-10-2026 08:49:28
+LastAccessTime    : 21-10-2026 20:15:34
+LastAccessTimeUtc : 21-10-2026 14:45:34
+LastWriteTime     : 21-10-2026 20:15:34
+LastWriteTimeUtc  : 21-10-2026 14:45:34
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_breast_cance
+                    r_all.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_breast_cancer_all.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_breast_cancer_all.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_breast_cancer_all
+Target            : {}
+LinkType          : 
+Name              : preprocess_breast_cancer_all.py
+Length            : 14594
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_breast
+                    _cancer_all.py
+Extension         : .py
+CreationTime      : 21-10-2026 20:57:48
+CreationTimeUtc   : 21-10-2026 15:27:48
+LastAccessTime    : 21-10-2026 20:59:38
+LastAccessTimeUtc : 21-10-2026 15:29:38
+LastWriteTime     : 21-10-2026 20:59:38
+LastWriteTimeUtc  : 21-10-2026 15:29:38
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_colorectal_c
+                    ancer.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_colorectal_cancer.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_colorectal_cancer.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_colorectal_cancer
+Target            : {}
+LinkType          : 
+Name              : preprocess_colorectal_cancer.py
+Length            : 6071
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_colore
+                    ctal_cancer.py
+Extension         : .py
+CreationTime      : 21-10-2026 20:36:30
+CreationTimeUtc   : 21-10-2026 15:06:30
+LastAccessTime    : 21-10-2026 20:36:38
+LastAccessTimeUtc : 21-10-2026 15:06:38
+LastWriteTime     : 21-10-2026 20:36:38
+LastWriteTimeUtc  : 21-10-2026 15:06:38
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_colorectal_c
+                    ancer_all.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_colorectal_cancer_all.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_colorectal_cancer_all.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_colorectal_cancer_all
+Target            : {}
+LinkType          : 
+Name              : preprocess_colorectal_cancer_all.py
+Length            : 14758
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_colore
+                    ctal_cancer_all.py
+Extension         : .py
+CreationTime      : 21-10-2026 21:00:58
+CreationTimeUtc   : 21-10-2026 15:30:58
+LastAccessTime    : 21-10-2026 21:02:41
+LastAccessTimeUtc : 21-10-2026 15:32:41
+LastWriteTime     : 21-10-2026 21:02:41
+LastWriteTimeUtc  : 21-10-2026 15:32:41
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_liver_cancer
+                    .py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_liver_cancer.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_liver_cancer.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_liver_cancer
+Target            : {}
+LinkType          : 
+Name              : preprocess_liver_cancer.py
+Length            : 4877
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_liver_
+                    cancer.py
+Extension         : .py
+CreationTime      : 21-10-2026 20:34:49
+CreationTimeUtc   : 21-10-2026 15:04:49
+LastAccessTime    : 21-10-2026 20:34:58
+LastAccessTimeUtc : 21-10-2026 15:04:58
+LastWriteTime     : 21-10-2026 20:34:58
+LastWriteTimeUtc  : 21-10-2026 15:04:58
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\preprocess_liver_cancer
+                    _all.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : preprocess_liver_cancer_all.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \preprocess_liver_cancer_all.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : preprocess_liver_cancer_all
+Target            : {}
+LinkType          : 
+Name              : preprocess_liver_cancer_all.py
+Length            : 19797
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\preprocess_liver_
+                    cancer_all.py
+Extension         : .py
+CreationTime      : 21-10-2026 20:53:23
+CreationTimeUtc   : 21-10-2026 15:23:23
+LastAccessTime    : 21-10-2026 20:53:44
+LastAccessTimeUtc : 21-10-2026 15:23:44
+LastWriteTime     : 21-10-2026 20:53:44
+LastWriteTimeUtc  : 21-10-2026 15:23:44
+Attributes        : Archive
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing\validate_expression_mat
+                    rices.py
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::D:\bsp
+                    ai\src\preprocessing
+PSChildName       : validate_expression_matrices.py
+PSDrive           : D
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : False
+Mode              : -a----
+VersionInfo       : File:             D:\bspai\src\preprocessing
+                    \validate_expression_matrices.py
+                    InternalName:     
+                    OriginalFilename: 
+                    FileVersion:      
+                    FileDescription:  
+                    Product:          
+                    ProductVersion:   
+                    Debug:            False
+                    Patched:          False
+                    PreRelease:       False
+                    PrivateBuild:     False
+                    SpecialBuild:     False
+                    Language:         
+                    
+BaseName          : validate_expression_matrices
+Target            : {}
+LinkType          : 
+Name              : validate_expression_matrices.py
+Length            : 0
+DirectoryName     : D:\bspai\src\preprocessing
+Directory         : D:\bspai\src\preprocessing
+IsReadOnly        : False
+Exists            : True
+FullName          : D:\bspai\src\preprocessing\validate_expressi
+                    on_matrices.py
+Extension         : .py
+CreationTime      : 21-10-2026 14:16:01
+CreationTimeUtc   : 21-10-2026 08:46:01
+LastAccessTime    : 21-10-2026 14:16:01
+LastAccessTimeUtc : 21-10-2026 08:46:01
+LastWriteTime     : 21-10-2026 14:16:01
+LastWriteTimeUtc  : 21-10-2026 08:46:01
+Attributes        : Archive
+
+
+

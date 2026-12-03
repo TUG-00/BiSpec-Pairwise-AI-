@@ -1,0 +1,50 @@
+{
+  "status": "COMPLETED",
+  "database": "STRING",
+  "database_version": "STRING API endpoint v12",
+  "organism": "Homo sapiens",
+  "species_taxonomy_id": 9606,
+  "candidate_genes_submitted": [
+    "CD276",
+    "CEACAM5",
+    "CEACAM6",
+    "CLDN6",
+    "EGFR",
+    "EPCAM",
+    "ERBB2",
+    "ERBB3",
+    "FAP",
+    "GPC3",
+    "GPNMB",
+    "MET",
+    "MSLN",
+    "MUC1",
+    "NECTIN4",
+    "PTK7",
+    "ROR1",
+    "SLC39A6",
+    "TACSTD2",
+    "TFRC"
+  ],
+  "candidate_gene_count": 20,
+  "network_type": "functional",
+  "minimum_combined_score": 400,
+  "interaction_rows_returned": 63,
+  "files": {
+    "interactions_csv": "D:\\bspai\\results\\biological_evidence\\protein_interactions.csv",
+    "raw_response_tsv": "D:\\bspai\\results\\biological_evidence\\string_candidate_panel_raw.tsv"
+  },
+  "source": {
+    "api_endpoint": "https://string-db.org/api/tsv/network",
+    "website": "https://string-db.org/",
+    "retrieved_utc": "2026-12-02T10:36:18Z"
+  },
+  "interpretation_limits": [
+    "STRING functional associations include direct and indirect evidence; they are not proof of direct physical binding.",
+    "A STRING edge does not establish that two proteins are co-expressed in the same cell.",
+    "A STRING edge does not establish extracellular accessibility, bispecific feasibility, safety, or efficacy.",
+    "Absence of an edge at this threshold is not proof that no biological relationship exists.",
+    "This query uses the full 20-gene literature panel. The earlier dataset intersection found 17 panel genes in each harmonized dataset; three genes were not measured and must not be treated as observed in the scRNA-seq data.",
+    "STRING results are general human protein associations, not cancer-specific evidence."
+  ]
+}

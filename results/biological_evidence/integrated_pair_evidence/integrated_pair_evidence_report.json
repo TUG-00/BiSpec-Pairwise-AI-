@@ -1,0 +1,62 @@
+{
+  "status": "COMPLETED",
+  "measured_candidate_genes_common_to_all_three_cancers": [
+    "CD276",
+    "CEACAM6",
+    "EGFR",
+    "EPCAM",
+    "ERBB2",
+    "ERBB3",
+    "FAP",
+    "GPC3",
+    "GPNMB",
+    "MET",
+    "MSLN",
+    "MUC1",
+    "PTK7",
+    "ROR1",
+    "SLC39A6",
+    "TACSTD2",
+    "TFRC"
+  ],
+  "number_of_measured_candidate_genes": 17,
+  "number_of_unique_unordered_pairs": 136,
+  "cancer_context_rows": 5440,
+  "inputs": {
+    "liver": {
+      "pairwise_rows": 2312,
+      "pairwise_file": "D:\\bspai\\results\\biological_features\\pairwise_coexpression\\liver_pairwise_coexpression.csv",
+      "expression_rows": 289
+    },
+    "breast": {
+      "pairwise_rows": 2856,
+      "pairwise_file": "D:\\bspai\\results\\biological_features\\pairwise_coexpression\\breast_pairwise_coexpression.csv",
+      "expression_rows": 357
+    },
+    "colorectal": {
+      "pairwise_rows": 272,
+      "pairwise_file": "D:\\bspai\\results\\biological_features\\pairwise_coexpression\\colorectal_pairwise_coexpression.csv",
+      "expression_rows": 34
+    }
+  },
+  "evidence_sources": {
+    "cancer_expression": "Candidate-target expression summaries from each cancer dataset",
+    "same_cell_coexpression": "Pairwise co-expression tables from each cancer dataset",
+    "kegg_go": "Existing g:Profiler enrichment outputs; candidate panel enrichment is gene-level context, not pair-specific validation",
+    "string": "Existing STRING functional protein association table; association is not necessarily physical interaction",
+    "normal_tissue": "GTEx/HPA target-level normal tissue summary; no pairwise safety label inferred"
+  },
+  "limitations": [
+    "No validated pairwise efficacy or clinical outcome labels are available; no model training labels are created.",
+    "This is evidence integration, not a calibrated target-pair score or final ranking.",
+    "Cancer expression summary averages across grouping strata and is a compact overview; the full pairwise file retains group-specific co-expression rows.",
+    "KEGG/GO enrichment was run on the original 20-gene candidate panel, including three genes not measured in the harmonized scRNA-seq intersection. Enrichment terms are attached at gene level only where the gene is in the measured intersection; do not interpret them as cancer-specific pathway activation.",
+    "STRING functional associations do not prove direct physical binding or bispecific feasibility.",
+    "GTEx/HPA normal tissue expression/staining does not establish safety, and missing evidence is not absence of expression.",
+    "Breast lacks a normal control; colorectal is single-patient descriptive; liver T/N coding requires source validation."
+  ],
+  "outputs": [
+    "D:\\bspai\\results\\biological_evidence\\integrated_pair_evidence\\cancer_specific_integrated_pair_evidence.csv",
+    "D:\\bspai\\results\\biological_evidence\\integrated_pair_evidence\\integrated_pair_evidence_overview.csv"
+  ]
+}

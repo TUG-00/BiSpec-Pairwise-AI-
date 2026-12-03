@@ -1,0 +1,296 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "dataset": "Colorectal cancer",
+    "input_file": "D:\\bspai\\data\\raw\\colorectal_cancer.h5ad",
+    "input_modified": false,
+    "stages_completed": [
+        "Dataset validation",
+        "Expression matrix verification",
+        "Gene identifier inspection",
+        "Cell quality-control inspection",
+        "Gene quality-control inspection",
+        "Metadata inspection",
+        "Normalization readiness assessment",
+        "Output validation"
+    ],
+    "warnings": [
+        "This program performs inspection and validation only.",
+        "It does not normalize, filter, or rewrite expression data.",
+        "This dataset has a small number of cells and should not alone be treated as generalizable biological validation."
+    ],
+    "dataset_validation": {
+        "cells": 1203,
+        "features_in_X": 25344,
+        "raw_available": true,
+        "observation_metadata_columns": 43,
+        "gene_metadata_columns": 9,
+        "observation_names_unique": true,
+        "gene_names_unique": true,
+        "observation_names_missing": 0,
+        "gene_names_missing": 0,
+        "features_in_raw_X": 25344
+    },
+    "matrix_verification": {
+        "X": {
+            "shape": [
+                1203,
+                25344
+            ],
+            "sample_shape": [
+                203,
+                503
+            ],
+            "sample_size": 102109,
+            "finite_values": 102109,
+            "non_finite_values": 0,
+            "sampling_method": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions",
+            "minimum": 0.0,
+            "maximum": 8.58735466003418,
+            "mean": 0.14682396272113582,
+            "negative_values": 0,
+            "zero_fraction": 0.8497683847652998,
+            "nonzero_fraction": 0.15023161523470016,
+            "integer_like_fraction": 0.8497683847652998
+        },
+        "raw.X": {
+            "shape": [
+                1203,
+                25344
+            ],
+            "sample_shape": [
+                203,
+                503
+            ],
+            "sample_size": 102109,
+            "finite_values": 102109,
+            "non_finite_values": 0,
+            "sampling_method": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions",
+            "minimum": 0.0,
+            "maximum": 3017.0,
+            "mean": 2.0894534272199317,
+            "negative_values": 0,
+            "zero_fraction": 0.8497683847652998,
+            "nonzero_fraction": 0.15023161523470016,
+            "integer_like_fraction": 1.0
+        }
+    },
+    "gene_identifier_inspection": {
+        "identifier_source": "var_names",
+        "number_of_features": 25344,
+        "unique_identifiers": 25344,
+        "duplicate_identifiers": 0,
+        "empty_identifiers": 0,
+        "example_identifiers": [
+            "ENSG00000000003",
+            "ENSG00000000005",
+            "ENSG00000000419",
+            "ENSG00000000457",
+            "ENSG00000000460",
+            "ENSG00000000938",
+            "ENSG00000000971",
+            "ENSG00000001036",
+            "ENSG00000001084",
+            "ENSG00000001167",
+            "ENSG00000001460",
+            "ENSG00000001461",
+            "ENSG00000001497",
+            "ENSG00000001561",
+            "ENSG00000001617"
+        ],
+        "variable_metadata_columns": [
+            "total_counts",
+            "highly_variable",
+            "gene",
+            "feature_is_filtered",
+            "feature_name",
+            "feature_reference",
+            "feature_biotype",
+            "feature_length",
+            "feature_type"
+        ],
+        "candidate_identifier_columns": [
+            {
+                "column": "feature_name",
+                "dtype": "category",
+                "missing_values": 0,
+                "examples": [
+                    "TSPAN6",
+                    "TNMD",
+                    "DPM1",
+                    "SCYL3",
+                    "FIRRM",
+                    "FGR",
+                    "CFH",
+                    "FUCA2",
+                    "GCLC",
+                    "NFYA"
+                ]
+            }
+        ]
+    },
+    "cell_quality_control": {
+        "available_qc_columns": [
+            "total_counts",
+            "log1p_total_counts"
+        ],
+        "column_statistics": {
+            "total_counts": {
+                "non_missing": 1203,
+                "missing": 0,
+                "minimum": 804.0,
+                "median": 16515.0,
+                "maximum": 180517.0
+            },
+            "log1p_total_counts": {
+                "non_missing": 1203,
+                "missing": 0,
+                "minimum": 6.690842151641846,
+                "median": 9.712084770202637,
+                "maximum": 12.103586196899414
+            }
+        }
+    },
+    "gene_quality_control": {
+        "method": "Representative sample of X",
+        "sampled_cells": 202,
+        "sampled_genes": 503,
+        "genes_detected_in_at_least_one_sampled_cell": 306,
+        "genes_not_detected_in_sample": 197,
+        "mean_detection_fraction": 0.15440033068913256,
+        "median_detection_fraction": 0.019801980198019802,
+        "note": "Sample-based estimates only; no genes were removed. Full gene-level QC should follow matrix provenance checks."
+    },
+    "metadata_inspection": {
+        "observation_columns": [
+            "total_counts",
+            "log1p_total_counts",
+            "Sample ID",
+            "PhenoGraph_clusters",
+            "Patient",
+            "Primary Site",
+            "Sample Type",
+            "Site",
+            "DC 1",
+            "DC 2",
+            "DC 3",
+            "DC 4",
+            "Module Absorptive Intestine Score",
+            "Module EMT Score",
+            "Module Injury Repair Score",
+            "Module Squamous Score",
+            "Module Neuroendocrine Score",
+            "Module Endoderm Development Score",
+            "Module Tumor ISC-like Score",
+            "Module Secretory Intestine Score",
+            "Module Intestine Score",
+            "Fetal, Conserved",
+            "Treatment",
+            "donor_id",
+            "development_stage_ontology_term_id",
+            "sex_ontology_term_id",
+            "self_reported_ethnicity_ontology_term_id",
+            "disease_ontology_term_id",
+            "tissue_type",
+            "tissue_ontology_term_id",
+            "cell_type_ontology_term_id",
+            "assay_ontology_term_id",
+            "suspension_type",
+            "Tumor Status",
+            "is_primary_data",
+            "cell_type",
+            "assay",
+            "disease",
+            "sex",
+            "tissue",
+            "self_reported_ethnicity",
+            "development_stage",
+            "observation_joinid"
+        ],
+        "variable_columns": [
+            "total_counts",
+            "highly_variable",
+            "gene",
+            "feature_is_filtered",
+            "feature_name",
+            "feature_reference",
+            "feature_biotype",
+            "feature_length",
+            "feature_type"
+        ],
+        "unstructured_keys": [
+            "citation",
+            "default_embedding",
+            "is_pre_analysis",
+            "neighbors",
+            "organism",
+            "organism_ontology_term_id",
+            "schema_reference",
+            "schema_version",
+            "title"
+        ],
+        "selected_metadata_summaries": {
+            "Site": {
+                "unique_values": 1,
+                "missing_values": 176,
+                "value_counts": {
+                    "Liver": 1027,
+                    "nan": 176
+                }
+            },
+            "cell_type": {
+                "unique_values": 1,
+                "missing_values": 0,
+                "value_counts": {
+                    "malignant cell": 1203
+                }
+            },
+            "tissue": {
+                "unique_values": 2,
+                "missing_values": 0,
+                "value_counts": {
+                    "liver": 1027,
+                    "sigmoid colon": 176
+                }
+            },
+            "disease": {
+                "unique_values": 1,
+                "missing_values": 0,
+                "value_counts": {
+                    "colorectal cancer": 1203
+                }
+            }
+        }
+    },
+    "normalization_readiness": {
+        "normalization_performed": false,
+        "filtering_performed": false,
+        "decision": "Further investigation required",
+        "checks": [
+            {
+                "matrix": "X",
+                "integer_like_fraction": 0.8497683847652998,
+                "negative_values_in_sample": 0,
+                "interpretation": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+            },
+            {
+                "matrix": "raw.X",
+                "integer_like_fraction": 1.0,
+                "negative_values_in_sample": 0,
+                "interpretation": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+            }
+        ],
+        "reason": "Numerical samples alone cannot prove whether a matrix contains raw counts, normalized expression, or transformed expression.",
+        "recommended_next_steps": [
+            "Review the original study's data-processing methods.",
+            "Establish the provenance of X and raw.X.",
+            "Determine whether original raw counts are available.",
+            "Choose normalization only after provenance is known."
+        ]
+    },
+    "output_validation": {
+        "required_sections_present": true,
+        "missing_sections": [],
+        "original_dataset_modified": false,
+        "output_report": "D:\\bspai\\results\\preprocessing\\colorectal_cancer_complete_preprocessing_report.json"
+    }
+}

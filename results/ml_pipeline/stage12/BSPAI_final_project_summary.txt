@@ -1,0 +1,43 @@
+BiSpec Pairwise AI (BSPAI)
+FINAL PROJECT SUMMARY
+============================================================
+
+PROJECT OBJECTIVE
+Prioritize candidate bispecific antibody target pairs using biological evidence and an XGBoost pairwise ranking model.
+
+MACHINE LEARNING MODEL
+Algorithm: XGBoost XGBRanker
+Objective: rank:pairwise
+Training records: 408
+Ranking groups: 3
+Model features: 15
+Independent validation: Not performed
+Clinical ground-truth labels: Not available
+
+FINAL CANCER-SPECIFIC RANKINGS
+breast: 136 pairs; top pair: CD276__EPCAM
+colorectal: 136 pairs; top pair: CD276__CEACAM6
+liver: 136 pairs; top pair: ERBB3__GPC3
+
+BIOLOGICAL EVIDENCE INTEGRATION
+Evidence file available: True
+Matching status: matched_by_cancer_and_pair
+Matched records: 0
+
+SCIENTIFIC LIMITATIONS
+1. The model uses weak evidence-derived relevance labels, not clinically validated pairwise preference labels.
+2. The evaluation is in-sample descriptive evaluation. Independent validation has not been performed.
+3. The three cancer ranking groups contain only 136 candidate pairs each.
+4. The high NDCG and pairwise concordance values measure agreement with the training labels on the same records. They do not establish clinical prediction accuracy.
+5. Stage 11 reported zero matched prediction records during integrated biological evidence enrichment. The final rankings therefore rely on XGBoost scores without successfully attached evidence records.
+6. Single-cell RNA expression does not establish surface protein abundance, accessibility, or protein-level co-localization.
+7. STRING functional associations do not establish direct protein binding or bispecific antibody compatibility.
+8. Normal-tissue RNA and IHC evidence are screening evidence and do not independently prove target safety.
+9. The colorectal dataset is small and represents one patient.
+10. The breast cancer dataset lacks a normal control group and is metastatic-heavy.
+11. Liver tumor-versus-normal metadata coding remains provisional pending source verification.
+12. Individual-cell ranking for bispecific target expression has not been implemented as a separate validated task.
+13. No experimental validation of the proposed target pairs has been performed.
+
+FINAL INTERPRETATION
+The XGBoost pairwise ranking model was trained successfully and generated cancer-specific target-pair rankings. The results are research prioritization outputs based on weak evidence-derived labels. They are not clinically validated or experimentally confirmed bispecific antibody candidates.

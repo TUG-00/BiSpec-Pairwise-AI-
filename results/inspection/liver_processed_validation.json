@@ -1,0 +1,16 @@
+{
+    "dataset": "Liver Cancer",
+    "cells": 73589,
+    "genes": 1,
+    "matrix_shape": [
+        73589,
+        1
+    ],
+    "matrix_type": "<class 'scipy.sparse._csr.csr_matrix'>",
+    "unique_gene_names": true,
+    "unique_cell_names": true,
+    "finite_values": true,
+    "sampled_minimum": 0.6931471824645996,
+    "sampled_maximum": 0.6931471824645996,
+    "valid_for_further_review": false
+}

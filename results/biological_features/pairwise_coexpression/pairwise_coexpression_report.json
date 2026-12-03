@@ -1,0 +1,145 @@
+{
+  "status": "COMPLETED_WITH_DATASET_RESULTS",
+  "candidate_panel_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\literature_candidate_panel.csv",
+  "candidate_panel_size": 20,
+  "method": {
+    "expression_matrix": "adata.X normalized log1p expression",
+    "positive_definition": "Expression > 0",
+    "processing": "Read-only, row-chunked calculation",
+    "pairs": "All unordered pairs among candidate genes present in each dataset",
+    "interpretation": "Descriptive RNA co-detection only. Does not prove protein co-localization, surface accessibility, binding, safety, efficacy, or clinical suitability."
+  },
+  "datasets": {
+    "liver": {
+      "status": "COMPLETED",
+      "n_cells": 73589,
+      "candidate_genes_present": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ],
+      "candidate_genes_missing": [
+        "CEACAM5",
+        "CLDN6",
+        "NECTIN4"
+      ],
+      "n_candidate_genes_present": 17,
+      "n_pairs": 136,
+      "group_columns": [
+        "NormalvsTumor",
+        "patientno"
+      ],
+      "n_group_definitions": 17,
+      "output_file": "D:\\bspai\\results\\biological_features\\pairwise_coexpression\\liver_pairwise_coexpression.csv",
+      "rows": 2312,
+      "metric_definitions": {
+        "double_positive_pct": "Percentage of cells expressing both genes (normalized log1p X > 0).",
+        "A_only_pct": "Percentage expressing A but not B.",
+        "B_only_pct": "Percentage expressing B but not A.",
+        "neither_pct": "Percentage expressing neither gene.",
+        "jaccard_coexpression": "Double-positive cells divided by cells expressing at least one of the pair."
+      }
+    },
+    "breast": {
+      "status": "COMPLETED",
+      "n_cells": 157531,
+      "candidate_genes_present": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ],
+      "candidate_genes_missing": [
+        "CEACAM5",
+        "CLDN6",
+        "NECTIN4"
+      ],
+      "n_candidate_genes_present": 17,
+      "n_pairs": 136,
+      "group_columns": [
+        "author_cell_type",
+        "compartments"
+      ],
+      "n_group_definitions": 21,
+      "output_file": "D:\\bspai\\results\\biological_features\\pairwise_coexpression\\breast_pairwise_coexpression.csv",
+      "rows": 2856,
+      "metric_definitions": {
+        "double_positive_pct": "Percentage of cells expressing both genes (normalized log1p X > 0).",
+        "A_only_pct": "Percentage expressing A but not B.",
+        "B_only_pct": "Percentage expressing B but not A.",
+        "neither_pct": "Percentage expressing neither gene.",
+        "jaccard_coexpression": "Double-positive cells divided by cells expressing at least one of the pair."
+      }
+    },
+    "colorectal": {
+      "status": "COMPLETED",
+      "n_cells": 1203,
+      "candidate_genes_present": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ],
+      "candidate_genes_missing": [
+        "CEACAM5",
+        "CLDN6",
+        "NECTIN4"
+      ],
+      "n_candidate_genes_present": 17,
+      "n_pairs": 136,
+      "group_columns": [
+        "Sample Type"
+      ],
+      "n_group_definitions": 2,
+      "output_file": "D:\\bspai\\results\\biological_features\\pairwise_coexpression\\colorectal_pairwise_coexpression.csv",
+      "rows": 272,
+      "metric_definitions": {
+        "double_positive_pct": "Percentage of cells expressing both genes (normalized log1p X > 0).",
+        "A_only_pct": "Percentage expressing A but not B.",
+        "B_only_pct": "Percentage expressing B but not A.",
+        "neither_pct": "Percentage expressing neither gene.",
+        "jaccard_coexpression": "Double-positive cells divided by cells expressing at least one of the pair."
+      }
+    }
+  }
+}

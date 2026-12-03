@@ -1,0 +1,62 @@
+{
+  "status": "HARMONIZATION_COMPLETED",
+  "common_gene_count": 15323,
+  "common_gene_list": "D:\\bspai\\results\\harmonization\\common_gene_symbols_all_three.csv",
+  "method": {
+    "symbol_normalization": "trim whitespace and uppercase",
+    "unmapped_ensembl_ids": "excluded from symbol-based common-gene analysis",
+    "duplicate_features": "normalized X averaged; counts summed",
+    "cancer_contexts": "kept in separate files; not concatenated across cancers"
+  },
+  "datasets": {
+    "Liver": {
+      "input_shape": [
+        73589,
+        19852
+      ],
+      "symbol_source_column": "var_names",
+      "input_genes": 19852,
+      "usable_unique_symbols": 19852,
+      "genes_without_usable_symbol": 0,
+      "duplicate_symbol_features": 0,
+      "output_shape": [
+        73589,
+        15323
+      ],
+      "output_file": "D:\\bspai\\data\\processed\\harmonized\\liver_common_genes.h5ad"
+    },
+    "Breast": {
+      "input_shape": [
+        157531,
+        26843
+      ],
+      "symbol_source_column": "feature_name",
+      "input_genes": 26843,
+      "usable_unique_symbols": 22094,
+      "genes_without_usable_symbol": 4740,
+      "duplicate_symbol_features": 9,
+      "output_shape": [
+        157531,
+        15323
+      ],
+      "output_file": "D:\\bspai\\data\\processed\\harmonized\\breast_common_genes.h5ad"
+    },
+    "Colorectal": {
+      "input_shape": [
+        1203,
+        25344
+      ],
+      "symbol_source_column": "feature_name",
+      "input_genes": 25344,
+      "usable_unique_symbols": 21780,
+      "genes_without_usable_symbol": 3559,
+      "duplicate_symbol_features": 5,
+      "output_shape": [
+        1203,
+        15323
+      ],
+      "output_file": "D:\\bspai\\data\\processed\\harmonized\\colorectal_common_genes.h5ad"
+    }
+  },
+  "caution": "Gene-symbol matching is a first-pass harmonization. Review annotation provenance, species/build consistency, and symbol aliases before biological interpretation."
+}

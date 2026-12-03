@@ -1,0 +1,57 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "stage": 6,
+    "stage_name": "Feature Engineering",
+    "execution_time": "2026-12-03T11:14:57.835468",
+    "input_file": "D:\\bspai\\results\\ml_pipeline\\stage5\\pair_features.csv",
+    "total_records": 408,
+    "cancer_contexts": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "engineered_feature_count": 23,
+    "engineered_features": [
+        "pair_mean_expression",
+        "pair_min_expression",
+        "pair_max_expression",
+        "pair_expression_difference",
+        "pair_expression_product",
+        "pair_mean_detection",
+        "pair_min_detection",
+        "pair_detection_difference",
+        "pair_coexpression_mean",
+        "pair_single_positive_difference",
+        "pair_coexpression_product",
+        "string_score",
+        "string_score_available",
+        "string_score_normalized",
+        "pair_pathway_term_count",
+        "pair_pathway_mean",
+        "pair_pathway_difference",
+        "pathway_evidence_available",
+        "pair_normal_max_expression",
+        "pair_normal_mean_expression",
+        "pair_normal_expression_difference",
+        "normal_expression_evidence_available",
+        "pair_normal_ihc_record_count"
+    ],
+    "duplicate_pair_records": 0,
+    "constant_features": [
+        "pair_pathway_term_count",
+        "pair_pathway_mean",
+        "pair_pathway_difference",
+        "pathway_evidence_available",
+        "normal_expression_evidence_available"
+    ],
+    "missing_value_policy": "Unknown evidence values are retained as missing. No unsupported zero imputation is performed.",
+    "correlation_file": "feature_correlations.csv",
+    "training_labels_created": false,
+    "limitations": [
+        "Engineered features are not clinical relevance labels.",
+        "Expression features are based on RNA-level measurements.",
+        "STRING scores represent functional associations, not necessarily direct physical interactions.",
+        "Normal tissue expression is not a validated safety score.",
+        "Feature correlations do not establish biological causation."
+    ]
+}

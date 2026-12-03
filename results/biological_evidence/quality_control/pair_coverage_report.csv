@@ -1,0 +1,4 @@
+cancer,unique_pairs,expected_pairs,passed
+liver,136,136,True
+breast,136,136,True
+colorectal,136,136,True

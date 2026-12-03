@@ -1,0 +1,4 @@
+cancer,pair_records,unique_pairs,top_pair,top_pair_rank,pairs_with_integrated_evidence,pairs_with_normal_tissue_records
+breast,136,136,EPCAM__TACSTD2,1.0,136,0
+colorectal,136,136,EPCAM__PTK7,1.0,136,0
+liver,136,136,GPNMB__TFRC,1.0,136,0

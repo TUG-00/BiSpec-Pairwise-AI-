@@ -1,0 +1,117 @@
+{
+    "input_records": 408,
+    "total_features": 18,
+    "usable_features": [
+        "pair_mean_expression",
+        "pair_min_expression",
+        "pair_max_expression",
+        "pair_expression_difference",
+        "pair_expression_product",
+        "pair_mean_detection",
+        "pair_min_detection",
+        "pair_detection_difference",
+        "pair_coexpression_mean",
+        "pair_single_positive_difference",
+        "pair_coexpression_product",
+        "string_score",
+        "string_score_available",
+        "string_score_normalized",
+        "pair_normal_max_expression",
+        "pair_normal_mean_expression",
+        "pair_normal_expression_difference",
+        "pair_normal_ihc_record_count"
+    ],
+    "unusable_features": [],
+    "feature_quality": {
+        "pair_mean_expression": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 408
+        },
+        "pair_min_expression": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "pair_max_expression": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "pair_expression_difference": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 408
+        },
+        "pair_expression_product": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 408
+        },
+        "pair_mean_detection": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 408
+        },
+        "pair_min_detection": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "pair_detection_difference": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 408
+        },
+        "pair_coexpression_mean": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 395
+        },
+        "pair_single_positive_difference": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 408
+        },
+        "pair_coexpression_product": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 395
+        },
+        "string_score": {
+            "missing_count": 255,
+            "missing_percentage": 62.5,
+            "unique_values": 48
+        },
+        "string_score_available": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2
+        },
+        "string_score_normalized": {
+            "missing_count": 255,
+            "missing_percentage": 62.5,
+            "unique_values": 48
+        },
+        "pair_normal_max_expression": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 18
+        },
+        "pair_normal_mean_expression": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 142
+        },
+        "pair_normal_expression_difference": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 157
+        },
+        "pair_normal_ihc_record_count": {
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 78
+        }
+    }
+}

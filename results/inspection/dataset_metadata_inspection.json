@@ -1,0 +1,734 @@
+[
+  {
+    "dataset": "breast_cancer",
+    "file": "D:\\bspai\\data\\raw\\breast_cancer.h5ad",
+    "inspection_mode": "backed read-only",
+    "shape": [
+      157531,
+      26843
+    ],
+    "X_shape": [
+      157531,
+      26843
+    ],
+    "X_dtype": "float32",
+    "layers": {
+      "null": {
+        "shape": [
+          157531,
+          26843
+        ],
+        "dtype": "float32"
+      }
+    },
+    "obs_columns": [
+      "condition",
+      "replicate",
+      "nCount_RNA",
+      "nFeature_RNA",
+      "percent.mito",
+      "RNA_snn_res.0.8",
+      "seurat_clusters",
+      "labels_score",
+      "Order",
+      "Lane",
+      "Index",
+      "cancer",
+      "reference",
+      "flowcell",
+      "min_umis",
+      "min_genes",
+      "percent_mito",
+      "expected_cells",
+      "total_droplets",
+      "z_dim",
+      "z_layers",
+      "channel_id",
+      "labels_cl_unif_per_channel",
+      "filt_median_genes",
+      "filt_median_umi",
+      "pass",
+      "ccpm_id",
+      "htapp",
+      "sequenced",
+      "stage_at_diagnosis",
+      "metastatic_presentation",
+      "biopsy_days_after_metastasis",
+      "ER_primary",
+      "ER_biopsy",
+      "PR_primary",
+      "PR_biopsy",
+      "HER2_primary",
+      "HER2_biopsy",
+      "receptors_primary",
+      "receptors_biopsy",
+      "site_biopsy",
+      "histology_breast",
+      "histology_biopsy",
+      "sampleid",
+      "cnv_cors",
+      "cnv_cors_max",
+      "cnv_score",
+      "cnv_ref_score",
+      "cnv_score_norm",
+      "cnv_score_norm_norm",
+      "cnv_condition",
+      "cnv_score_norm_norm2",
+      "pam50_Basal_single",
+      "pam50_Her2_single",
+      "pam50_LumA_single",
+      "pam50_LumB_single",
+      "pam50_Normal_single",
+      "pam50_mode_single",
+      "pam50_subtype_prob_single",
+      "pam50_Basal_cluster",
+      "pam50_Her2_cluster",
+      "pam50_LumA_cluster",
+      "pam50_LumB_cluster",
+      "pam50_Normal_cluster",
+      "pam50_mode_cluster",
+      "pam50_subtype_prob_cluster",
+      "S.Score",
+      "G2M.Score",
+      "Phase",
+      "n_genes_by_counts",
+      "total_counts",
+      "total_counts_mt",
+      "pct_counts_mt",
+      "n_counts",
+      "leiden",
+      "compartments",
+      "select_cell",
+      "author_cell_type",
+      "cell_type_ontology_term_id",
+      "development_stage_ontology_term_id",
+      "sex_ontology_term_id",
+      "self_reported_ethnicity_ontology_term_id",
+      "disease_ontology_term_id",
+      "tissue_ontology_term_id",
+      "is_primary_data",
+      "assay_ontology_term_id",
+      "suspension_type",
+      "donor_id",
+      "tissue_type",
+      "cell_type",
+      "assay",
+      "disease",
+      "sex",
+      "tissue",
+      "self_reported_ethnicity",
+      "development_stage",
+      "observation_joinid"
+    ],
+    "var_columns": [
+      "n_cells",
+      "mt",
+      "n_cells_by_counts",
+      "mean_counts",
+      "pct_dropout_by_counts",
+      "total_counts",
+      "feature_is_filtered",
+      "feature_name",
+      "feature_reference",
+      "feature_biotype",
+      "feature_length",
+      "feature_type"
+    ],
+    "uns_metadata": {
+      "citation": "Publication: https://doi.org/10.1038/s41591-024-03215-z Dataset Version: https://datasets.cellxgene.cziscience.com/173f9d7a-d6db-4b59-9041-ef8342fb5404.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/a96133de-e951-4e2d-ace6-59db8b3bfb1d",
+      "compartments_colors": {
+        "type": "ndarray",
+        "shape": [
+          4
+        ],
+        "dtype": "object"
+      },
+      "dendrogram_['named_cluster_split']": {
+        "categories_idx_ordered": {
+          "type": "ndarray",
+          "shape": [
+            17
+          ],
+          "dtype": "int64"
+        },
+        "categories_ordered": {
+          "type": "ndarray",
+          "shape": [
+            17
+          ],
+          "dtype": "object"
+        },
+        "cor_method": "pearson",
+        "correlation_matrix": {
+          "type": "ndarray",
+          "shape": [
+            17,
+            17
+          ],
+          "dtype": "float64"
+        },
+        "dendrogram_info": {
+          "color_list": {
+            "type": "ndarray",
+            "shape": [
+              16
+            ],
+            "dtype": "object"
+          },
+          "dcoord": {
+            "type": "ndarray",
+            "shape": [
+              16,
+              4
+            ],
+            "dtype": "float64"
+          },
+          "icoord": {
+            "type": "ndarray",
+            "shape": [
+              16,
+              4
+            ],
+            "dtype": "float64"
+          },
+          "ivl": {
+            "type": "ndarray",
+            "shape": [
+              17
+            ],
+            "dtype": "object"
+          },
+          "leaves": {
+            "type": "ndarray",
+            "shape": [
+              17
+            ],
+            "dtype": "int64"
+          }
+        },
+        "groupby": {
+          "type": "ndarray",
+          "shape": [
+            1
+          ],
+          "dtype": "object"
+        },
+        "linkage": {
+          "type": "ndarray",
+          "shape": [
+            16,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "linkage_method": "complete"
+      },
+      "hvg": {
+        "flavor": "seurat"
+      },
+      "is_pre_analysis": false,
+      "leiden": {
+        "params": {
+          "n_iterations": -1,
+          "random_state": 42,
+          "resolution": 1
+        }
+      },
+      "neighbors": {
+        "connectivities_key": "connectivities",
+        "distances_key": "distances",
+        "params": {
+          "method": "umap",
+          "metric": "euclidean",
+          "n_neighbors": 15
+        },
+        "rp_forest": {
+          "children": {
+            "data": "<maximum depth 3 reached>",
+            "start": "<maximum depth 3 reached>"
+          },
+          "hyperplanes": {
+            "data": "<maximum depth 3 reached>",
+            "start": "<maximum depth 3 reached>"
+          },
+          "indices": {
+            "data": "<maximum depth 3 reached>",
+            "start": "<maximum depth 3 reached>"
+          },
+          "offsets": {
+            "data": "<maximum depth 3 reached>",
+            "start": "<maximum depth 3 reached>"
+          }
+        }
+      },
+      "organism": "Homo sapiens",
+      "organism_ontology_term_id": "NCBITaxon:9606",
+      "pca": {
+        "params": {
+          "use_highly_variable": true,
+          "zero_center": true
+        },
+        "variance": {
+          "type": "ndarray",
+          "shape": [
+            50
+          ],
+          "dtype": "float64"
+        },
+        "variance_ratio": {
+          "type": "ndarray",
+          "shape": [
+            50
+          ],
+          "dtype": "float64"
+        }
+      },
+      "rank_genes_groups": {
+        "logfoldchanges": {
+          "type": "ndarray",
+          "shape": [
+            27629
+          ],
+          "dtype": "[('B_20', '<f4'), ('B_23', '<f4'), ('Chondrocyte_11', '<f4'), ('Chondrocyte_48', '<f4'), ('Endothelial', '<f4'), ('Epithelial', '<f4'), ('Epithelial_stem', '<f4'), ('Erythrocytes', '<f4'), ('Fibroblast', '<f4'), ('Hepatocytes', '<f4'), ('Keratinocytes', '<f4'), ('Macrophage', '<f4'), ('Mast', '<f4'), ('Monocyte', '<f4'), ('NK', '<f4'), ('Neutrophil', '<f4'), ('T', '<f4')]"
+        },
+        "names": {
+          "type": "ndarray",
+          "shape": [
+            27629
+          ],
+          "dtype": "[('B_20', 'O'), ('B_23', 'O'), ('Chondrocyte_11', 'O'), ('Chondrocyte_48', 'O'), ('Endothelial', 'O'), ('Epithelial', 'O'), ('Epithelial_stem', 'O'), ('Erythrocytes', 'O'), ('Fibroblast', 'O'), ('Hepatocytes', 'O'), ('Keratinocytes', 'O'), ('Macrophage', 'O'), ('Mast', 'O'), ('Monocyte', 'O'), ('NK', 'O'), ('Neutrophil', 'O'), ('T', 'O')]"
+        },
+        "params": {
+          "corr_method": "benjamini-hochberg",
+          "groupby": "named_cluster_split",
+          "method": "t-test_overestim_var",
+          "reference": "rest",
+          "use_raw": true
+        },
+        "pts": {
+          "type": "DataFrame",
+          "shape": [
+            27629,
+            17
+          ],
+          "dtype": "unknown"
+        },
+        "pts_rest": {
+          "type": "DataFrame",
+          "shape": [
+            27629,
+            17
+          ],
+          "dtype": "unknown"
+        },
+        "pvals": {
+          "type": "ndarray",
+          "shape": [
+            27629
+          ],
+          "dtype": "[('B_20', '<f8'), ('B_23', '<f8'), ('Chondrocyte_11', '<f8'), ('Chondrocyte_48', '<f8'), ('Endothelial', '<f8'), ('Epithelial', '<f8'), ('Epithelial_stem', '<f8'), ('Erythrocytes', '<f8'), ('Fibroblast', '<f8'), ('Hepatocytes', '<f8'), ('Keratinocytes', '<f8'), ('Macrophage', '<f8'), ('Mast', '<f8'), ('Monocyte', '<f8'), ('NK', '<f8'), ('Neutrophil', '<f8'), ('T', '<f8')]"
+        },
+        "pvals_adj": {
+          "type": "ndarray",
+          "shape": [
+            27629
+          ],
+          "dtype": "[('B_20', '<f8'), ('B_23', '<f8'), ('Chondrocyte_11', '<f8'), ('Chondrocyte_48', '<f8'), ('Endothelial', '<f8'), ('Epithelial', '<f8'), ('Epithelial_stem', '<f8'), ('Erythrocytes', '<f8'), ('Fibroblast', '<f8'), ('Hepatocytes', '<f8'), ('Keratinocytes', '<f8'), ('Macrophage', '<f8'), ('Mast', '<f8'), ('Monocyte', '<f8'), ('NK', '<f8'), ('Neutrophil', '<f8'), ('T', '<f8')]"
+        },
+        "scores": {
+          "type": "ndarray",
+          "shape": [
+            27629
+          ],
+          "dtype": "[('B_20', '<f4'), ('B_23', '<f4'), ('Chondrocyte_11', '<f4'), ('Chondrocyte_48', '<f4'), ('Endothelial', '<f4'), ('Epithelial', '<f4'), ('Epithelial_stem', '<f4'), ('Erythrocytes', '<f4'), ('Fibroblast', '<f4'), ('Hepatocytes', '<f4'), ('Keratinocytes', '<f4'), ('Macrophage', '<f4'), ('Mast', '<f4'), ('Monocyte', '<f4'), ('NK', '<f4'), ('Neutrophil', '<f4'), ('T', '<f4')]"
+        }
+      },
+      "receptors_biopsy_colors": {
+        "type": "ndarray",
+        "shape": [
+          8
+        ],
+        "dtype": "object"
+      },
+      "schema_reference": "https://github.com/chanzuckerberg/single-cell-curation/blob/main/schema/7.1.0/schema.md",
+      "schema_version": "7.1.0",
+      "site_biopsy_colors": {
+        "type": "ndarray",
+        "shape": [
+          6
+        ],
+        "dtype": "object"
+      },
+      "title": "Fresh samples (single cell)",
+      "umap": {
+        "params": {
+          "a": 0.583030019901822,
+          "b": 1.3341669931033755,
+          "random_state": 42
+        }
+      }
+    },
+    "raw_available": true,
+    "raw_shape": [
+      157531,
+      26843
+    ],
+    "raw_var_columns": [
+      "n_cells",
+      "mt",
+      "n_cells_by_counts",
+      "mean_counts",
+      "pct_dropout_by_counts",
+      "total_counts",
+      "feature_name",
+      "feature_reference",
+      "feature_biotype",
+      "feature_length",
+      "feature_type"
+    ],
+    "metadata_search_terms": {
+      "geo": false,
+      "gse": false,
+      "accession": false,
+      "normaliz": false,
+      "log1p": false,
+      "raw count": false,
+      "raw_count": false,
+      "scanpy": false,
+      "scrna": false,
+      "single cell": true,
+      "study": false,
+      "author": false,
+      "source": false,
+      "processing": false
+    }
+  },
+  {
+    "dataset": "liver_cancer",
+    "file": "D:\\bspai\\data\\raw\\GSE156625_HCCscanpyobj.h5ad",
+    "inspection_mode": "backed read-only",
+    "shape": [
+      73589,
+      2608
+    ],
+    "X_shape": [
+      73589,
+      2608
+    ],
+    "X_dtype": "float32",
+    "layers": {
+      "null": {
+        "shape": [
+          73589,
+          2608
+        ],
+        "dtype": "float32"
+      }
+    },
+    "obs_columns": [
+      "n_genes",
+      "percent_mito",
+      "n_counts",
+      "louvain",
+      "patient_id",
+      "patient_tumorsection",
+      "NormalvsTumor",
+      "patientno",
+      "PNC",
+      "PIC",
+      "ViralvsNonViral"
+    ],
+    "var_columns": [
+      "gene_ids",
+      "n_cells"
+    ],
+    "uns_metadata": {
+      "NormalvsTumor_colors": {
+        "type": "ndarray",
+        "shape": [
+          2
+        ],
+        "dtype": "object"
+      },
+      "PNC_colors": {
+        "type": "ndarray",
+        "shape": [
+          3
+        ],
+        "dtype": "object"
+      },
+      "ViralvsNonViral_colors": {
+        "type": "ndarray",
+        "shape": [
+          2
+        ],
+        "dtype": "object"
+      },
+      "louvain": {
+        "params": {
+          "random_state": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "int64"
+          },
+          "resolution": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "int64"
+          }
+        }
+      },
+      "louvain_colors": {
+        "type": "ndarray",
+        "shape": [
+          29
+        ],
+        "dtype": "object"
+      },
+      "neighbors": {
+        "params": {
+          "method": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "object"
+          },
+          "n_neighbors": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "int64"
+          }
+        }
+      },
+      "patientno_colors": {
+        "type": "ndarray",
+        "shape": [
+          15
+        ],
+        "dtype": "object"
+      },
+      "pca": {
+        "variance": {
+          "type": "ndarray",
+          "shape": [
+            80
+          ],
+          "dtype": "float64"
+        },
+        "variance_ratio": {
+          "type": "ndarray",
+          "shape": [
+            80
+          ],
+          "dtype": "float64"
+        }
+      },
+      "rank_genes_groups": {
+        "names": {
+          "type": "ndarray",
+          "shape": [
+            100
+          ],
+          "dtype": "[('0', '<U200'), ('1', '<U200'), ('2', '<U200'), ('3', '<U200'), ('4', '<U200'), ('5', '<U200'), ('6', '<U200'), ('7', '<U200'), ('8', '<U200'), ('9', '<U200'), ('10', '<U200'), ('11', '<U200'), ('12', '<U200'), ('13', '<U200'), ('14', '<U200'), ('15', '<U200'), ('16', '<U200'), ('17', '<U200'), ('18', '<U200'), ('19', '<U200'), ('20', '<U200'), ('21', '<U200'), ('22', '<U200'), ('23', '<U200'), ('24', '<U200'), ('25', '<U200'), ('26', '<U200'), ('27', '<U200'), ('28', '<U200')]"
+        },
+        "params": {
+          "groupby": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "object"
+          },
+          "method": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "object"
+          },
+          "reference": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "object"
+          },
+          "use_raw": {
+            "type": "ndarray",
+            "shape": [
+              1
+            ],
+            "dtype": "bool"
+          }
+        },
+        "scores": {
+          "type": "ndarray",
+          "shape": [
+            100
+          ],
+          "dtype": "[('0', '<f4'), ('1', '<f4'), ('2', '<f4'), ('3', '<f4'), ('4', '<f4'), ('5', '<f4'), ('6', '<f4'), ('7', '<f4'), ('8', '<f4'), ('9', '<f4'), ('10', '<f4'), ('11', '<f4'), ('12', '<f4'), ('13', '<f4'), ('14', '<f4'), ('15', '<f4'), ('16', '<f4'), ('17', '<f4'), ('18', '<f4'), ('19', '<f4'), ('20', '<f4'), ('21', '<f4'), ('22', '<f4'), ('23', '<f4'), ('24', '<f4'), ('25', '<f4'), ('26', '<f4'), ('27', '<f4'), ('28', '<f4')]"
+        }
+      }
+    },
+    "raw_available": true,
+    "raw_shape": [
+      73589,
+      19852
+    ],
+    "raw_var_columns": [
+      "gene_ids",
+      "n_cells"
+    ],
+    "metadata_search_terms": {
+      "geo": false,
+      "gse": false,
+      "accession": false,
+      "normaliz": false,
+      "log1p": false,
+      "raw count": false,
+      "raw_count": false,
+      "scanpy": false,
+      "scrna": false,
+      "single cell": false,
+      "study": false,
+      "author": false,
+      "source": false,
+      "processing": false
+    }
+  },
+  {
+    "dataset": "colorectal_cancer",
+    "file": "D:\\bspai\\data\\raw\\colorectal_cancer.h5ad",
+    "inspection_mode": "backed read-only",
+    "shape": [
+      1203,
+      25344
+    ],
+    "X_shape": [
+      1203,
+      25344
+    ],
+    "X_dtype": "float32",
+    "layers": {
+      "null": {
+        "shape": [
+          1203,
+          25344
+        ],
+        "dtype": "float32"
+      }
+    },
+    "obs_columns": [
+      "total_counts",
+      "log1p_total_counts",
+      "Sample ID",
+      "PhenoGraph_clusters",
+      "Patient",
+      "Primary Site",
+      "Sample Type",
+      "Site",
+      "DC 1",
+      "DC 2",
+      "DC 3",
+      "DC 4",
+      "Module Absorptive Intestine Score",
+      "Module EMT Score",
+      "Module Injury Repair Score",
+      "Module Squamous Score",
+      "Module Neuroendocrine Score",
+      "Module Endoderm Development Score",
+      "Module Tumor ISC-like Score",
+      "Module Secretory Intestine Score",
+      "Module Intestine Score",
+      "Fetal, Conserved",
+      "Treatment",
+      "donor_id",
+      "development_stage_ontology_term_id",
+      "sex_ontology_term_id",
+      "self_reported_ethnicity_ontology_term_id",
+      "disease_ontology_term_id",
+      "tissue_type",
+      "tissue_ontology_term_id",
+      "cell_type_ontology_term_id",
+      "assay_ontology_term_id",
+      "suspension_type",
+      "Tumor Status",
+      "is_primary_data",
+      "cell_type",
+      "assay",
+      "disease",
+      "sex",
+      "tissue",
+      "self_reported_ethnicity",
+      "development_stage",
+      "observation_joinid"
+    ],
+    "var_columns": [
+      "total_counts",
+      "highly_variable",
+      "gene",
+      "feature_is_filtered",
+      "feature_name",
+      "feature_reference",
+      "feature_biotype",
+      "feature_length",
+      "feature_type"
+    ],
+    "uns_metadata": {
+      "citation": "Publication: https://doi.org/10.1038/s41586-024-08150-0 Dataset Version: https://datasets.cellxgene.cziscience.com/d6802ca3-70b7-4671-a119-7136470aa4b0.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/1cbfb478-2c7f-4d15-b522-9f74e9fe52a8",
+      "default_embedding": "X_umap",
+      "is_pre_analysis": false,
+      "neighbors": {
+        "connectivities_key": "connectivities",
+        "distances_key": "distances",
+        "params": {
+          "method": "umap",
+          "metric": "euclidean",
+          "n_neighbors": 30,
+          "random_state": 0,
+          "use_rep": "X_pca"
+        }
+      },
+      "organism": "Homo sapiens",
+      "organism_ontology_term_id": "NCBITaxon:9606",
+      "schema_reference": "https://github.com/chanzuckerberg/single-cell-curation/blob/main/schema/7.1.0/schema.md",
+      "schema_version": "7.1.0",
+      "title": "progressive_plasticity_during_crc_metastasis_kg183_tumor"
+    },
+    "raw_available": true,
+    "raw_shape": [
+      1203,
+      25344
+    ],
+    "raw_var_columns": [
+      "feature_name",
+      "feature_reference",
+      "feature_biotype",
+      "feature_length",
+      "feature_type"
+    ],
+    "metadata_search_terms": {
+      "geo": false,
+      "gse": false,
+      "accession": false,
+      "normaliz": false,
+      "log1p": false,
+      "raw count": false,
+      "raw_count": false,
+      "scanpy": false,
+      "scrna": false,
+      "single cell": false,
+      "study": false,
+      "author": false,
+      "source": false,
+      "processing": false
+    }
+  }
+]

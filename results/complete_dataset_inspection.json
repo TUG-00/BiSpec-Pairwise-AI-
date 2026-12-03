@@ -1,0 +1,755 @@
+{
+  "GSE164690": {
+    "dataset": "GSE164690",
+    "archive_exists": true,
+    "archive_size_gb": 0.753,
+    "total_files": 153,
+    "matrix_files": 51,
+    "barcode_files": 51,
+    "feature_files": 51,
+    "other_files": [],
+    "representative_samples": [
+      {
+        "matrix_file": "GSM5017021_HN01_PBL_matrix.mtx.gz",
+        "header": "%%MatrixMarket matrix coordinate integer general",
+        "genes": 33545,
+        "cells": 1926,
+        "declared_nonzero_entries": 2138489,
+        "values_examined": 100000,
+        "malformed_entries": 0,
+        "all_finite": true,
+        "minimum_sampled_value": 1.0,
+        "maximum_sampled_value": 670.0,
+        "integer_like": true
+      },
+      {
+        "matrix_file": "GSM5017022_HN01_CD45p_matrix.mtx.gz",
+        "header": "%%MatrixMarket matrix coordinate integer general",
+        "genes": 33545,
+        "cells": 2723,
+        "declared_nonzero_entries": 4022607,
+        "values_examined": 100000,
+        "malformed_entries": 0,
+        "all_finite": true,
+        "minimum_sampled_value": 1.0,
+        "maximum_sampled_value": 1575.0,
+        "integer_like": true
+      }
+    ]
+  },
+  "GSE205013": {
+    "dataset": "GSE205013",
+    "archive_exists": true,
+    "archive_size_gb": 2.107,
+    "total_files": 81,
+    "matrix_files": 27,
+    "barcode_files": 27,
+    "feature_files": 27,
+    "other_files": [],
+    "representative_samples": [
+      {
+        "matrix_file": "GSM6204109_P01_matrix.mtx.gz",
+        "header": "%%MatrixMarket matrix coordinate integer general",
+        "genes": 36601,
+        "cells": 7254,
+        "declared_nonzero_entries": 17823684,
+        "values_examined": 100000,
+        "malformed_entries": 0,
+        "all_finite": true,
+        "minimum_sampled_value": 1.0,
+        "maximum_sampled_value": 1487.0,
+        "integer_like": true
+      },
+      {
+        "matrix_file": "GSM6204110_P02_matrix.mtx.gz",
+        "header": "%%MatrixMarket matrix coordinate integer general",
+        "genes": 36601,
+        "cells": 5440,
+        "declared_nonzero_entries": 14545007,
+        "values_examined": 100000,
+        "malformed_entries": 0,
+        "all_finite": true,
+        "minimum_sampled_value": 1.0,
+        "maximum_sampled_value": 4184.0,
+        "integer_like": true
+      }
+    ]
+  },
+  "GSE156625": {
+    "dataset": "GSE156625",
+    "file_exists": true,
+    "file_size_gb": 1.233,
+    "cells": 73589,
+    "genes": 2608,
+    "obs_columns": [
+      "n_genes",
+      "percent_mito",
+      "n_counts",
+      "louvain",
+      "patient_id",
+      "patient_tumorsection",
+      "NormalvsTumor",
+      "patientno",
+      "PNC",
+      "PIC",
+      "ViralvsNonViral"
+    ],
+    "var_columns": [
+      "gene_ids",
+      "n_cells"
+    ],
+    "duplicate_gene_names": 0,
+    "raw_available": true,
+    "layers": [
+      null
+    ],
+    "metadata_missing_values": {
+      "n_genes": 0,
+      "percent_mito": 0,
+      "n_counts": 0,
+      "louvain": 0,
+      "patient_id": 0,
+      "patient_tumorsection": 0,
+      "NormalvsTumor": 0,
+      "patientno": 0,
+      "PNC": 0,
+      "PIC": 0,
+      "ViralvsNonViral": 0
+    },
+    "expression_sample": {
+      "all_finite": true,
+      "minimum": -1.4958046674728394,
+      "maximum": 10.0,
+      "integer_like": false,
+      "nan_count": 0,
+      "positive_infinity_count": 0,
+      "negative_infinity_count": 0
+    },
+    "raw_shape": [
+      73589,
+      19852
+    ]
+  },
+  "GSE131907": {
+    "dataset": "GSE131907",
+    "original_exists": true,
+    "temporary_rds_exists": true,
+    "previous_structure_report": [
+      {
+        "layer": 0,
+        "header_bytes": "b'\\x1f\\x8b\\x08\\x08\\x9ez\\x07`\\x00\\x03GSE131'",
+        "header_hex": "1f8b08089e7a07600003475345313331",
+        "is_gzip": true
+      },
+      {
+        "layer": 1,
+        "header_bytes": "b'\\x1f\\x8b\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\x03\\xec\\x9d\\t\\xfc\\xe7S'",
+        "header_hex": "1f8b0800000000000003ec9d09fce753",
+        "is_gzip": true
+      },
+      {
+        "layer": 2,
+        "header_bytes": "b'X\\n\\x00\\x00\\x00\\x03\\x00\\x04\\x00\\x03\\x00\\x03\\x05\\x00\\x00\\x00'",
+        "header_hex": "580a0000000300040003000305000000",
+        "is_gzip": false
+      }
+    ],
+    "inspection_limitation": "Expression dimensions, genes, samples, and value distributions remain unverified. The 49 GB RDS was not loaded into RAM.",
+    "compressed_size_gb": 0.866,
+    "temporary_size_gb": 49.44
+  },
+  "previous_reports": {
+    "gse164690_inspection.json": {
+      "dataset": "GSE164690",
+      "archive_size_bytes": 753121280,
+      "total_files": 153,
+      "file_categories": {
+        "barcode_files": 51,
+        "feature_files": 51,
+        "matrix_files": 51
+      },
+      "potential_sample_groups": 51,
+      "complete_sample_groups": 51,
+      "sample_groups": {
+        "GSM5017021_HN01_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017022_HN01_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017023_HN01_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017024_HN02_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017025_HN02_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017026_HN03_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017027_HN03_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017028_HN04_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017029_HN04_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017030_HN05_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017031_HN05_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017032_HN05_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017033_HN06_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017034_HN06_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017035_HN06_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017036_HN07_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017037_HN07_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017038_HN07_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017039_HN08_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017040_HN08_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017041_HN08_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017042_HN09_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017043_HN09_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017044_HN09_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017045_HN10_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017046_HN10_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017047_HN10_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017048_HN11_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017049_HN11_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017050_HN11_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017051_HN12_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017052_HN12_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017053_HN12_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017054_HN13_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017055_HN13_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017056_HN13_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017057_HN14_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017058_HN14_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017059_HN14_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017060_HN15_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017061_HN15_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017062_HN15_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017063_HN16_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017064_HN16_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017065_HN16_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017066_HN17_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017067_HN17_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017068_HN17_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017069_HN18_PBL": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017070_HN18_CD45p": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM5017071_HN18_CD45n": [
+          "barcodes",
+          "features",
+          "matrix"
+        ]
+      }
+    },
+    "gse205013_inspection.json": {
+      "dataset": "GSE205013",
+      "archive_size_bytes": 2106501120,
+      "total_files": 81,
+      "file_categories": {
+        "barcode_files": 27,
+        "feature_files": 27,
+        "matrix_files": 27
+      },
+      "potential_sample_groups": 27,
+      "complete_sample_groups": 27,
+      "sample_groups": {
+        "GSM6204109_P01": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204110_P02": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204111_P03": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204112_P04": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204113_P05": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204114_P06": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204115_P07": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204116_P08": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204117_P09": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204118_P10": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204119_P11": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204120_P12": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204121_P13": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204122_P14": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204123_P15": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204124_P16": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204125_P17": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204126_P18": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204127_P19": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204128_P20": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204129_P21": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204130_P22": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204131_P23": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204132_P24": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204133_P25": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204134_P26": [
+          "barcodes",
+          "features",
+          "matrix"
+        ],
+        "GSM6204135_P27": [
+          "barcodes",
+          "features",
+          "matrix"
+        ]
+      }
+    },
+    "hcc_expression_inspection.json": {
+      "dataset": "GSE156625",
+      "cells": 73589,
+      "genes_or_features": 2608,
+      "matrix_shape": [
+        73589,
+        2608
+      ],
+      "matrix_storage_type": "Dataset",
+      "gene_name_examples": [
+        "FO538757.2",
+        "KLHL17",
+        "HES4",
+        "AGRN",
+        "TNFRSF4",
+        "SCNN1D",
+        "ACAP3",
+        "DVL1",
+        "CCNL2",
+        "VWA1"
+      ],
+      "gene_ids_examples": [
+        "nan",
+        "nan",
+        "nan",
+        "nan",
+        "nan",
+        "nan",
+        "nan",
+        "nan",
+        "nan",
+        "nan"
+      ],
+      "layers": [
+        null
+      ],
+      "raw_available": true
+    },
+    "hcc_values_inspection.json": {
+      "dataset": "GSE156625",
+      "sample_shape": [
+        20,
+        20
+      ],
+      "minimum": -0.3041008412837982,
+      "maximum": 2.0846426486968994,
+      "mean": -0.08672996610403061,
+      "all_finite": true,
+      "integer_like_values": false
+    },
+    "hcc_raw_inspection.json": {
+      "dataset": "GSE156625",
+      "raw_shape": [
+        73589,
+        19852
+      ],
+      "raw_gene_count": 19852,
+      "raw_gene_examples": [
+        "RP11-34P13.7",
+        "FO538757.2",
+        "AP006222.2",
+        "RP4-669L17.10",
+        "RP11-206L10.9",
+        "FAM87B",
+        "LINC00115",
+        "FAM41C",
+        "SAMD11",
+        "NOC2L",
+        "KLHL17",
+        "PLEKHN1",
+        "PERM1",
+        "RP11-54O7.17",
+        "HES4"
+      ],
+      "sample_shape": [
+        20,
+        20
+      ],
+      "minimum": 0.0,
+      "maximum": 1.0986123085021973,
+      "mean": 0.015890268608927727,
+      "integer_like_values": false
+    },
+    "hcc_preprocessing_summary.json": {
+      "dataset": "GSE156625",
+      "cancer_type": "Hepatocellular carcinoma",
+      "number_of_cells": 73589,
+      "number_of_genes": 2608,
+      "metadata_columns": [
+        "n_genes",
+        "percent_mito",
+        "n_counts",
+        "louvain",
+        "patient_id",
+        "patient_tumorsection",
+        "NormalvsTumor",
+        "patientno",
+        "PNC",
+        "PIC",
+        "ViralvsNonViral"
+      ],
+      "duplicate_gene_names": 0,
+      "quality_control_columns": [
+        "n_genes",
+        "percent_mito",
+        "n_counts"
+      ],
+      "cells_removed": 0,
+      "expression_values_modified": false
+    },
+    "tar_value_validation.json": {
+      "GSE164690": {
+        "dataset": "GSE164690",
+        "samples_checked": [
+          {
+            "matrix_file": "GSM5017021_HN01_PBL_matrix.mtx.gz",
+            "header": "%%MatrixMarket matrix coordinate integer general",
+            "rows_genes": 33545,
+            "columns_cells": 1926,
+            "declared_nonzero_entries": 2138489,
+            "values_examined": 100000,
+            "invalid_lines": 0,
+            "all_finite": true,
+            "minimum_sampled_value": 1.0,
+            "maximum_sampled_value": 670.0,
+            "integer_like_sampled_values": true
+          },
+          {
+            "matrix_file": "GSM5017022_HN01_CD45p_matrix.mtx.gz",
+            "header": "%%MatrixMarket matrix coordinate integer general",
+            "rows_genes": 33545,
+            "columns_cells": 2723,
+            "declared_nonzero_entries": 4022607,
+            "values_examined": 100000,
+            "invalid_lines": 0,
+            "all_finite": true,
+            "minimum_sampled_value": 1.0,
+            "maximum_sampled_value": 1575.0,
+            "integer_like_sampled_values": true
+          }
+        ]
+      },
+      "GSE205013": {
+        "dataset": "GSE205013",
+        "samples_checked": [
+          {
+            "matrix_file": "GSM6204109_P01_matrix.mtx.gz",
+            "header": "%%MatrixMarket matrix coordinate integer general",
+            "rows_genes": 36601,
+            "columns_cells": 7254,
+            "declared_nonzero_entries": 17823684,
+            "values_examined": 100000,
+            "invalid_lines": 0,
+            "all_finite": true,
+            "minimum_sampled_value": 1.0,
+            "maximum_sampled_value": 1487.0,
+            "integer_like_sampled_values": true
+          },
+          {
+            "matrix_file": "GSM6204110_P02_matrix.mtx.gz",
+            "header": "%%MatrixMarket matrix coordinate integer general",
+            "rows_genes": 36601,
+            "columns_cells": 5440,
+            "declared_nonzero_entries": 14545007,
+            "values_examined": 100000,
+            "invalid_lines": 0,
+            "all_finite": true,
+            "minimum_sampled_value": 1.0,
+            "maximum_sampled_value": 4184.0,
+            "integer_like_sampled_values": true
+          }
+        ]
+      }
+    }
+  }
+}

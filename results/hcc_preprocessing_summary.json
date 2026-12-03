@@ -1,0 +1,27 @@
+{
+  "dataset": "GSE156625",
+  "cancer_type": "Hepatocellular carcinoma",
+  "number_of_cells": 73589,
+  "number_of_genes": 2608,
+  "metadata_columns": [
+    "n_genes",
+    "percent_mito",
+    "n_counts",
+    "louvain",
+    "patient_id",
+    "patient_tumorsection",
+    "NormalvsTumor",
+    "patientno",
+    "PNC",
+    "PIC",
+    "ViralvsNonViral"
+  ],
+  "duplicate_gene_names": 0,
+  "quality_control_columns": [
+    "n_genes",
+    "percent_mito",
+    "n_counts"
+  ],
+  "cells_removed": 0,
+  "expression_values_modified": false
+}

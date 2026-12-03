@@ -1,0 +1,259 @@
+{
+  "status": "COMPLETED_WITH_DATASET_LEVEL_RESULTS",
+  "method": {
+    "input": "Harmonized AnnData files",
+    "matrix_used": "adata.X (normalized log1p expression)",
+    "chunk_size_cells": 2000,
+    "features": [
+      "mean_log1p_expression",
+      "pct_cells_expressing"
+    ],
+    "important_note": "These are descriptive expression features, not differential expression statistics or validated target-pair scores. Group labels are used only where present in the source metadata."
+  },
+  "datasets": {
+    "Liver": {
+      "status": "COMPLETED",
+      "n_cells": 73589,
+      "n_genes": 15323,
+      "group_columns": [
+        "NormalvsTumor",
+        "patientno"
+      ],
+      "groups_processed": [
+        {
+          "column": "NormalvsTumor",
+          "group": "N",
+          "n_cells": 16335
+        },
+        {
+          "column": "NormalvsTumor",
+          "group": "T",
+          "n_cells": 57254
+        },
+        {
+          "column": "patientno",
+          "group": "P1",
+          "n_cells": 2497
+        },
+        {
+          "column": "patientno",
+          "group": "P2",
+          "n_cells": 4088
+        },
+        {
+          "column": "patientno",
+          "group": "P3",
+          "n_cells": 11369
+        },
+        {
+          "column": "patientno",
+          "group": "P4",
+          "n_cells": 1747
+        },
+        {
+          "column": "patientno",
+          "group": "HN1",
+          "n_cells": 388
+        },
+        {
+          "column": "patientno",
+          "group": "P5",
+          "n_cells": 6951
+        },
+        {
+          "column": "patientno",
+          "group": "P6",
+          "n_cells": 9215
+        },
+        {
+          "column": "patientno",
+          "group": "P7",
+          "n_cells": 4919
+        },
+        {
+          "column": "patientno",
+          "group": "P8",
+          "n_cells": 6185
+        },
+        {
+          "column": "patientno",
+          "group": "P9",
+          "n_cells": 5853
+        },
+        {
+          "column": "patientno",
+          "group": "P10",
+          "n_cells": 4818
+        },
+        {
+          "column": "patientno",
+          "group": "P11",
+          "n_cells": 698
+        },
+        {
+          "column": "patientno",
+          "group": "P13",
+          "n_cells": 5649
+        },
+        {
+          "column": "patientno",
+          "group": "P14",
+          "n_cells": 2052
+        },
+        {
+          "column": "patientno",
+          "group": "P15",
+          "n_cells": 7160
+        }
+      ],
+      "output_file": "D:\\bspai\\results\\biological_features\\liver_gene_expression_features.csv",
+      "feature_rows": 260491,
+      "expression_definition": "Mean of normalized log1p expression across cells in group.",
+      "detection_definition": "Percentage of cells with normalized log1p expression > 0."
+    },
+    "Breast": {
+      "status": "COMPLETED",
+      "n_cells": 157531,
+      "n_genes": 15323,
+      "group_columns": [
+        "author_cell_type",
+        "compartments"
+      ],
+      "groups_processed": [
+        {
+          "column": "author_cell_type",
+          "group": "MBC",
+          "n_cells": 82965
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Endothelial",
+          "n_cells": 5617
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Macrophage",
+          "n_cells": 18744
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Fibroblast",
+          "n_cells": 7777
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Monocyte",
+          "n_cells": 3314
+        },
+        {
+          "column": "author_cell_type",
+          "group": "T",
+          "n_cells": 25759
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Chondrocyte",
+          "n_cells": 253
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Erythrocyte",
+          "n_cells": 742
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Hepatocyte",
+          "n_cells": 1298
+        },
+        {
+          "column": "author_cell_type",
+          "group": "NK",
+          "n_cells": 3496
+        },
+        {
+          "column": "author_cell_type",
+          "group": "B",
+          "n_cells": 1988
+        },
+        {
+          "column": "author_cell_type",
+          "group": "B_plasma",
+          "n_cells": 2945
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Mast",
+          "n_cells": 238
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Keratinocyte",
+          "n_cells": 297
+        },
+        {
+          "column": "author_cell_type",
+          "group": "MBC_stem-like",
+          "n_cells": 1680
+        },
+        {
+          "column": "author_cell_type",
+          "group": "Neutrophil",
+          "n_cells": 30
+        },
+        {
+          "column": "author_cell_type",
+          "group": "MBC_chondroid",
+          "n_cells": 388
+        },
+        {
+          "column": "compartments",
+          "group": "Malignant",
+          "n_cells": 85033
+        },
+        {
+          "column": "compartments",
+          "group": "Stromal",
+          "n_cells": 15242
+        },
+        {
+          "column": "compartments",
+          "group": "Myeloid",
+          "n_cells": 23068
+        },
+        {
+          "column": "compartments",
+          "group": "Lymphoid",
+          "n_cells": 34188
+        }
+      ],
+      "output_file": "D:\\bspai\\results\\biological_features\\breast_gene_expression_features.csv",
+      "feature_rows": 321783,
+      "expression_definition": "Mean of normalized log1p expression across cells in group.",
+      "detection_definition": "Percentage of cells with normalized log1p expression > 0."
+    },
+    "Colorectal": {
+      "status": "COMPLETED",
+      "n_cells": 1203,
+      "n_genes": 15323,
+      "group_columns": [
+        "Sample Type"
+      ],
+      "groups_processed": [
+        {
+          "column": "Sample Type",
+          "group": "Metastasis",
+          "n_cells": 1027
+        },
+        {
+          "column": "Sample Type",
+          "group": "Primary",
+          "n_cells": 176
+        }
+      ],
+      "output_file": "D:\\bspai\\results\\biological_features\\colorectal_gene_expression_features.csv",
+      "feature_rows": 30646,
+      "expression_definition": "Mean of normalized log1p expression across cells in group.",
+      "detection_definition": "Percentage of cells with normalized log1p expression > 0."
+    }
+  }
+}

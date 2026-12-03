@@ -1,0 +1,38 @@
+{
+    "stage": 13,
+    "stage_name": "XGBoost Model Inference Engine",
+    "status": "completed",
+    "model": "D:\\bspai\\results\\ml_pipeline\\stage9\\xgboost_pairwise_model.json",
+    "model_algorithm": "XGBoost XGBRanker",
+    "objective": "rank:pairwise",
+    "input_file": "D:\\bspai\\results\\ml_pipeline\\stage9\\training_data.csv",
+    "prediction_records": 408,
+    "cancer_groups": 3,
+    "feature_count": 15,
+    "feature_names": [
+        "pair_min_expression",
+        "pair_max_expression",
+        "pair_expression_difference",
+        "pair_expression_product",
+        "pair_mean_detection",
+        "pair_min_detection",
+        "pair_detection_difference",
+        "pair_single_positive_difference",
+        "string_score_available",
+        "pair_normal_max_expression",
+        "pair_normal_mean_expression",
+        "pair_normal_expression_difference",
+        "pair_normal_ihc_record_count",
+        "weak_preference_wins",
+        "weak_preference_losses"
+    ],
+    "feature_schema_source": "XGBoost saved model feature names",
+    "ranking_method": "XGBoost prediction scores",
+    "clinical_probability_generated": false,
+    "independent_validation_performed": false,
+    "outputs": [
+        "stage13_inference_rankings.csv",
+        "inference_summary.csv"
+    ],
+    "output_directory": "D:\\bspai\\results\\ml_pipeline\\stage13"
+}

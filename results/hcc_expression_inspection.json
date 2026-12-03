@@ -1,0 +1,38 @@
+{
+  "dataset": "GSE156625",
+  "cells": 73589,
+  "genes_or_features": 2608,
+  "matrix_shape": [
+    73589,
+    2608
+  ],
+  "matrix_storage_type": "Dataset",
+  "gene_name_examples": [
+    "FO538757.2",
+    "KLHL17",
+    "HES4",
+    "AGRN",
+    "TNFRSF4",
+    "SCNN1D",
+    "ACAP3",
+    "DVL1",
+    "CCNL2",
+    "VWA1"
+  ],
+  "gene_ids_examples": [
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan"
+  ],
+  "layers": [
+    null
+  ],
+  "raw_available": true
+}

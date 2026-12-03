@@ -1,0 +1,58 @@
+{
+    "stage": 8,
+    "method": "XGBoost XGBRanker",
+    "objective": "rank:pairwise",
+    "label_method": "Weak evidence-derived preferences using concordant biological evidence dominance",
+    "clinical_ground_truth_available": false,
+    "mathematical_weighted_ranking_used": false,
+    "stage7_records": 408,
+    "integrated_evidence_rows": 5440,
+    "training_records": 408,
+    "cancer_contexts": 3,
+    "cancer_names": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "feature_count_before_filtering": 18,
+    "constant_features_removed": [],
+    "usable_feature_count": 18,
+    "weak_pairwise_preferences": 17827,
+    "relevance_label_count": 408,
+    "relevance_distribution": {
+        "0": 197,
+        "1": 4,
+        "2": 207
+    },
+    "ranking_groups": [
+        {
+            "query_id": "breast",
+            "group_size": 136
+        },
+        {
+            "query_id": "colorectal",
+            "group_size": 136
+        },
+        {
+            "query_id": "liver",
+            "group_size": 136
+        }
+    ],
+    "groups_with_multiple_relevance_grades": 3,
+    "evidence_dimensions": [
+        "pair_mean_expression",
+        "pair_coexpression_mean",
+        "pair_coexpression_product",
+        "string_score",
+        "string_score_normalized"
+    ],
+    "training_ready": true,
+    "model_trained": false,
+    "limitations": [
+        "Generated labels are weak supervision, not clinical ground truth.",
+        "The model will learn evidence-derived preferences.",
+        "Only three cancer-specific ranking query groups are available.",
+        "Independent biological validation is still required.",
+        "Stage 10 must use query-aware validation and must not claim generalization from only three query groups."
+    ]
+}

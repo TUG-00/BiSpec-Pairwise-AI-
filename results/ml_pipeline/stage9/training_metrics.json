@@ -1,0 +1,17 @@
+{
+    "model": "XGBRanker",
+    "objective": "rank:pairwise",
+    "training_records": 408,
+    "ranking_groups": 3,
+    "features": 15,
+    "mean_in_sample_ndcg": 0.9990485714170722,
+    "per_group_in_sample_ndcg": [
+        0.9994246255068723,
+        0.9993126080533321,
+        0.9984084806910122
+    ],
+    "evaluation_type": "IN_SAMPLE_TRAINING_DIAGNOSTIC",
+    "independent_validation_performed": false,
+    "clinical_ground_truth_available": false,
+    "weak_labels_used": true
+}

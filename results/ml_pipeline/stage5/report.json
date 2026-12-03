@@ -1,0 +1,143 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "stage": 5,
+    "stage_name": "Training Data Preparation",
+    "execution_time": "2026-12-02T16:55:19.266508",
+    "input_file": "D:\\bspai\\results\\biological_evidence\\integrated_pair_evidence\\cancer_specific_integrated_pair_evidence.csv",
+    "input_rows": 5440,
+    "input_columns": 56,
+    "cancer_contexts": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "candidate_pair_records": 408,
+    "duplicate_pair_records": 0,
+    "feature_columns_available": [
+        "double_positive_pct",
+        "jaccard_coexpression",
+        "A_only_pct",
+        "B_only_pct",
+        "a_mean_log1p_expression",
+        "b_mean_log1p_expression",
+        "a_mean_pct_cells_expressing",
+        "b_mean_pct_cells_expressing",
+        "string_score",
+        "a_enrichment_term_count",
+        "b_enrichment_term_count",
+        "a_normal_max_normal_tissue_nTPM",
+        "b_normal_max_normal_tissue_nTPM",
+        "a_normal_ihc_records",
+        "b_normal_ihc_records"
+    ],
+    "feature_columns_missing": [],
+    "feature_quality": {
+        "double_positive_pct": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 1397
+        },
+        "jaccard_coexpression": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2144
+        },
+        "A_only_pct": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2317
+        },
+        "B_only_pct": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2399
+        },
+        "a_mean_log1p_expression": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "b_mean_log1p_expression": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "a_mean_pct_cells_expressing": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "b_mean_pct_cells_expressing": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 48
+        },
+        "string_score": {
+            "available": true,
+            "missing_count": 3400,
+            "missing_percentage": 62.5,
+            "unique_values": 46
+        },
+        "a_enrichment_term_count": {
+            "available": true,
+            "missing_count": 5440,
+            "missing_percentage": 100.0,
+            "unique_values": 0
+        },
+        "b_enrichment_term_count": {
+            "available": true,
+            "missing_count": 5440,
+            "missing_percentage": 100.0,
+            "unique_values": 0
+        },
+        "a_normal_max_normal_tissue_nTPM": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 16
+        },
+        "b_normal_max_normal_tissue_nTPM": {
+            "available": true,
+            "missing_count": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 16
+        },
+        "a_normal_ihc_records": {
+            "available": true,
+            "missing_count": 800,
+            "missing_percentage": 14.706,
+            "unique_values": 13
+        },
+        "b_normal_ihc_records": {
+            "available": true,
+            "missing_count": 1120,
+            "missing_percentage": 20.588,
+            "unique_values": 13
+        }
+    },
+    "label_audit": {
+        "label_file_found": false,
+        "valid_label_structure": false,
+        "training_ready": false,
+        "reason": "No clinical training label file found. Current biological evidence is not a substitute for verified clinical relevance labels.",
+        "label_rows": 0,
+        "training_status": "BLOCKED",
+        "training_block_reason": "No independently verified clinical pairwise labels and evaluation design have been established."
+    },
+    "training_readiness": "BLOCKED",
+    "important_limitations": [
+        "Aggregated RNA co-expression does not prove protein co-localization or surface accessibility.",
+        "STRING functional associations do not necessarily represent direct physical interactions.",
+        "Normal tissue expression is not a validated safety score.",
+        "Biological evidence is not equivalent to clinical pairwise training labels.",
+        "No model performance or clinical efficacy is established by this stage."
+    ]
+}

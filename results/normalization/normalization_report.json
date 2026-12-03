@@ -1,0 +1,104 @@
+{
+  "breast": {
+    "input": "D:\\bspai\\backup_supplementary\\breast_cancer.h5ad",
+    "shape": [
+      157531,
+      26843
+    ],
+    "raw_matrix_check": {
+      "nonzero_values": 324048740,
+      "negative_values": 0,
+      "integer_like": true,
+      "minimum": 1.0,
+      "maximum": 17497.0
+    },
+    "metadata_comparisons": [
+      {
+        "column": "nCount_RNA",
+        "n_compared_cells": 157531,
+        "correlation": 0.9999992434339918,
+        "median_matrix_sum_to_metadata_ratio": 0.9993299383543286,
+        "ratio_deviation_from_1": 0.0006700616456714048
+      },
+      {
+        "column": "n_counts",
+        "n_compared_cells": 157531,
+        "correlation": 0.9999997086516113,
+        "median_matrix_sum_to_metadata_ratio": 0.9992721979621543,
+        "ratio_deviation_from_1": 0.0007278020378457262
+      },
+      {
+        "column": "total_counts",
+        "n_compared_cells": 157531,
+        "correlation": 0.9999997086516113,
+        "median_matrix_sum_to_metadata_ratio": 0.9992721979621543,
+        "ratio_deviation_from_1": 0.0007278020378457262
+      }
+    ],
+    "best_metadata_match": {
+      "column": "n_counts",
+      "n_compared_cells": 157531,
+      "correlation": 0.9999997086516113,
+      "median_matrix_sum_to_metadata_ratio": 0.9992721979621543,
+      "ratio_deviation_from_1": 0.0007278020378457262
+    },
+    "count_like": true,
+    "metadata_supported": true,
+    "status": "NORMALIZED",
+    "output": "D:\\bspai\\data\\processed\\normalized\\breast_normalized.h5ad",
+    "normalization": {
+      "method": "scanpy.pp.normalize_total followed by scanpy.pp.log1p",
+      "target_sum": 10000,
+      "shape": [
+        157531,
+        26843
+      ]
+    }
+  },
+  "colorectal": {
+    "input": "D:\\bspai\\backup_supplementary\\colorectal_cancer.h5ad",
+    "shape": [
+      1203,
+      25344
+    ],
+    "raw_matrix_check": {
+      "nonzero_values": 4708247,
+      "negative_values": 0,
+      "integer_like": true,
+      "minimum": 1.0,
+      "maximum": 7666.0
+    },
+    "metadata_comparisons": [
+      {
+        "column": "total_counts",
+        "n_compared_cells": 1203,
+        "correlation": 0.9999992602197175,
+        "median_matrix_sum_to_metadata_ratio": 0.998182425659873,
+        "ratio_deviation_from_1": 0.0018175743401269706
+      }
+    ],
+    "best_metadata_match": {
+      "column": "total_counts",
+      "n_compared_cells": 1203,
+      "correlation": 0.9999992602197175,
+      "median_matrix_sum_to_metadata_ratio": 0.998182425659873,
+      "ratio_deviation_from_1": 0.0018175743401269706
+    },
+    "count_like": true,
+    "metadata_supported": true,
+    "status": "NORMALIZED",
+    "output": "D:\\bspai\\data\\processed\\normalized\\colorectal_normalized.h5ad",
+    "normalization": {
+      "method": "scanpy.pp.normalize_total followed by scanpy.pp.log1p",
+      "target_sum": 10000,
+      "shape": [
+        1203,
+        25344
+      ]
+    }
+  },
+  "liver": {
+    "status": "SKIPPED",
+    "reason": "Previous inspection found negative/non-integer values in X and non-integer values in .raw.X. No verified raw-count matrix was identified, so count normalization would be unsafe."
+  }
+}

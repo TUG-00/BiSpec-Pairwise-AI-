@@ -1,0 +1,1295 @@
+{
+  "dataset": "Breast cancer",
+  "filename": "breast_cancer.h5ad",
+  "file_size_bytes": 1624209890,
+  "file_size_gb": 1.513,
+  "inspection_checks": {
+    "file_opens": true,
+    "nonzero_cells": true,
+    "nonzero_features": true,
+    "matrix_sample_finite": true,
+    "gene_ids_unique": true
+  },
+  "errors": [],
+  "cells": 157531,
+  "genes": 26843,
+  "matrix_dtype": "float32",
+  "matrix_storage": "_CSRDataset",
+  "layers": [
+    null
+  ],
+  "raw_available": true,
+  "cell_metadata": {
+    "condition": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "fresh": 157531
+      }
+    },
+    "replicate": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "channel1": 95978,
+        "channel2": 61553
+      }
+    },
+    "nCount_RNA": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 18758
+    },
+    "nFeature_RNA": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 6134
+    },
+    "percent.mito": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 136947
+    },
+    "RNA_snn_res.0.8": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 25,
+      "value_counts": {
+        "2": 20020,
+        "1": 17311,
+        "3": 14752,
+        "6": 13085,
+        "5": 12574,
+        "4": 11638,
+        "8": 9212,
+        "7": 8566,
+        "9": 7434,
+        "11": 6288,
+        "12": 5676,
+        "10": 5215,
+        "14": 4468,
+        "15": 3544,
+        "17": 3371,
+        "13": 3269,
+        "16": 2741,
+        "18": 2217,
+        "19": 2112,
+        "20": 1546,
+        "21": 1078,
+        "22": 801,
+        "23": 417,
+        "24": 98,
+        "25": 98
+      }
+    },
+    "seurat_clusters": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 25,
+      "value_counts": {
+        "2": 20020,
+        "1": 17311,
+        "3": 14752,
+        "6": 13085,
+        "5": 12574,
+        "4": 11638,
+        "8": 9212,
+        "7": 8566,
+        "9": 7434,
+        "11": 6288,
+        "12": 5676,
+        "10": 5215,
+        "14": 4468,
+        "15": 3544,
+        "17": 3371,
+        "13": 3269,
+        "16": 2741,
+        "18": 2217,
+        "19": 2112,
+        "20": 1546,
+        "21": 1078,
+        "22": 801,
+        "23": 417,
+        "24": 98,
+        "25": 98
+      }
+    },
+    "labels_score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 157531
+    },
+    "Order": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 47
+    },
+    "Lane": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 8,
+      "value_counts": {
+        "2": 50571,
+        "6": 39417,
+        "4": 25544,
+        "5": 20972,
+        "1": 10051,
+        "8": 6274,
+        "3": 4279,
+        "4-Jan": 423
+      }
+    },
+    "Index": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 37
+    },
+    "cancer": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "breast": 157531
+      }
+    },
+    "reference": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "GRCh38_v3.0.0": 157531
+      }
+    },
+    "flowcell": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 20,
+      "value_counts": {
+        "HLNCMCCXY": 22296,
+        "HVWHHCCXY": 14273,
+        "HY3CLCCXY": 12647,
+        "HY25LCCXY": 12494,
+        "HY27MCCXY": 11087,
+        "H2TN7CCX2": 10423,
+        "HY3H7CCXY": 10277,
+        "HM2N7CCXY": 10051,
+        "HY3G5CCXY": 9366,
+        "H2VV5CCX2": 8325,
+        "HV3GTCCXY": 8260,
+        "HY2K3CCXY": 7369,
+        "H5JYCCCX2": 5463,
+        "HWTLJCCXY": 4742,
+        "H2WC7CCX2": 2962,
+        "HTYWHCCXY": 2719,
+        "HLYYNCCXY": 1824,
+        "H2VLKCCX2": 1719,
+        "HM2GMCCXY": 811,
+        "HCMKLBGX7": 423
+      }
+    },
+    "min_umis": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "0": 157531
+      }
+    },
+    "min_genes": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "0": 157531
+      }
+    },
+    "percent_mito": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "60": 157531
+      }
+    },
+    "expected_cells": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "2000": 137478,
+        "1000": 13681,
+        "500": 5949,
+        "100": 423
+      }
+    },
+    "total_droplets": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 3,
+      "value_counts": {
+        "30000": 142979,
+        "10000": 9235,
+        "20000": 5317
+      }
+    },
+    "z_dim": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "200": 148935,
+        "20": 8596
+      }
+    },
+    "z_layers": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "1000": 148935,
+        "500": 8596
+      }
+    },
+    "channel_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 47
+    },
+    "labels_cl_unif_per_channel": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 262
+    },
+    "filt_median_genes": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 27,
+      "value_counts": {
+        "1353.0": 56192,
+        "1036.0": 25155,
+        "603.0": 15476,
+        "574.0": 11076,
+        "236.0": 9995,
+        "170.0": 7286,
+        "270.0": 4513,
+        "2319.0": 3398,
+        "186.0": 3264,
+        "343.0": 2838,
+        "1155.5": 2779,
+        "847.0": 2636,
+        "231.0": 2297,
+        "1487.0": 2110,
+        "907.0": 1707,
+        "1055.0": 1417,
+        "750.5": 967,
+        "130.0": 881,
+        "217.0": 847,
+        "1194.5": 839,
+        "162.0": 742,
+        "135.0": 485,
+        "2481.0": 253,
+        "1222.5": 151,
+        "119.0": 105,
+        "269.0": 92,
+        "529.0": 30
+      }
+    },
+    "filt_median_umi": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 29,
+      "value_counts": {
+        "2928.0": 56192,
+        "2173.0": 25155,
+        "1638.0": 15476,
+        "1141.0": 11076,
+        "621.0": 9995,
+        "1121.0": 7286,
+        "957.0": 4513,
+        "5125.0": 3398,
+        "803.0": 3264,
+        "1088.0": 2838,
+        "1965.5": 2779,
+        "2324.5": 2636,
+        "798.0": 2297,
+        "2989.0": 2110,
+        "1501.0": 1707,
+        "2166.0": 1417,
+        "1419.5": 967,
+        "638.0": 841,
+        "4274.5": 839,
+        "377.5": 742,
+        "365.0": 485,
+        "1777.0": 459,
+        "616.0": 388,
+        "4698.0": 253,
+        "2807.5": 151,
+        "432.5": 105,
+        "378.0": 92,
+        "142.0": 40,
+        "1091.5": 30
+      }
+    },
+    "pass": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "True": 157531
+      }
+    },
+    "ccpm_id": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 30,
+      "value_counts": {
+        "787.0": 13167,
+        "837.0": 12494,
+        "851.0": 11087,
+        "823.0": 11074,
+        "872.0": 10423,
+        "844.0": 10277,
+        "846.0": 9366,
+        "567.0": 7505,
+        "794.0": 7189,
+        "848.0": 6913,
+        "840.0": 6804,
+        "782.0": 6674,
+        "845.0": 5734,
+        "876.0": 5463,
+        "803.0": 5119,
+        "820.0": 4742,
+        "654.0": 3199,
+        "810.0": 3141,
+        "858.0": 2962,
+        "799.0": 2862,
+        "783.0": 2455,
+        "809.0": 2276,
+        "864.0": 1719,
+        "387.0": 947,
+        "788.0": 877,
+        "289.0": 820,
+        "800.0": 811,
+        "842.0": 565,
+        "815.0": 443,
+        "553.0": 423
+      }
+    },
+    "htapp": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "HTAPP": 157531
+      }
+    },
+    "sequenced": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "True": 156543,
+        "Failed": 988
+      }
+    },
+    "stage_at_diagnosis": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 7,
+      "value_counts": {
+        "IIIA": 50368,
+        "IA": 45622,
+        "IIIC": 16931,
+        "IV": 16479,
+        "0": 10423,
+        "IIA": 10203,
+        "IB": 7505
+      }
+    },
+    "metastatic_presentation": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "Recurrent": 141052,
+        "De novo": 16479
+      }
+    },
+    "biopsy_days_after_metastasis": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 27,
+      "value_counts": {
+        "0": 30140,
+        "103": 13167,
+        "652": 11087,
+        "13": 11074,
+        "1": 10423,
+        "1199": 9366,
+        "827": 7505,
+        "1636": 7189,
+        "347": 6913,
+        "1264": 6674,
+        "230": 5734,
+        "225": 5463,
+        "1270": 5119,
+        "2354": 4742,
+        "501": 3199,
+        "8": 3141,
+        "2": 2962,
+        "165": 2862,
+        "21": 2455,
+        "35": 2276,
+        "1797": 1719,
+        "2337": 947,
+        "69": 877,
+        "1466": 820,
+        "9": 811,
+        "1470": 443,
+        "833": 423
+      }
+    },
+    "ER_primary": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "Positive": 100868,
+        "Negative": 44799,
+        "nan": 10917,
+        "Unknown": 947
+      }
+    },
+    "ER_biopsy": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 3,
+      "value_counts": {
+        "Positive": 109870,
+        "Negative": 44699,
+        "nan": 2962
+      }
+    },
+    "PR_primary": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "Positive": 98413,
+        "Negative": 47254,
+        "nan": 10917,
+        "Unknown": 947
+      }
+    },
+    "PR_biopsy": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "Negative": 101869,
+        "Positive": 44630,
+        "Low": 8070,
+        "nan": 2962
+      }
+    },
+    "HER2_primary": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "Negative": 99305,
+        "Positive": 32891,
+        "Unknown": 14418,
+        "Not applicable": 10917
+      }
+    },
+    "HER2_biopsy": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 3,
+      "value_counts": {
+        "Negative": 128088,
+        "Positive": 26481,
+        "nan": 2962
+      }
+    },
+    "receptors_primary": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 8,
+      "value_counts": {
+        "ER+/PR+/HER2-": 65266,
+        "ER-/PR-/HER2-": 26842,
+        "ER-/PR-/HER2+": 17957,
+        "nan": 16479,
+        "ER+/PR+/": 14418,
+        "ER+/PR+/HER2+": 13167,
+        "ER+/PR-/HER2-": 2455,
+        "HER2+": 947
+      }
+    },
+    "receptors_biopsy": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 8,
+      "value_counts": {
+        "ER+/PR-/HER2-": 44003,
+        "ER+/PR+/HER2-": 43810,
+        "ER-/PR-/HER2-": 32205,
+        "ER+/PR-/HER2+": 13167,
+        "ER-/PR-/HER2+": 12494,
+        "ER+/PR-low/HER2-": 8070,
+        "nan": 2962,
+        "ER+/PR+/HER2+": 820
+      }
+    },
+    "site_biopsy": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 6,
+      "value_counts": {
+        "Liver": 110476,
+        "Axilla": 19691,
+        "Neck": 13751,
+        "Breast": 5561,
+        "Bone": 5090,
+        "Lung": 2962
+      }
+    },
+    "histology_breast": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 10,
+      "value_counts": {
+        "Invasive ductal carcinoma": 101923,
+        "Invasive ductal carcinoma with apocrine features": 12494,
+        "Ductal carcinoma in situ": 10423,
+        "Invasive lobular carcinoma": 8055,
+        "Invasive carcinoma with ductal and lobular features": 7505,
+        "Invasive mucinous carcinoma": 6913,
+        "Carcinoma with ductal, lobular, and mucinous features": 5119,
+        "Carcinoma with ductal and lobular features": 3332,
+        "Unknown": 947,
+        "Invasive ductal carcinoma with mucinous features": 820
+      }
+    },
+    "histology_biopsy": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 7,
+      "value_counts": {
+        "Metastatic carcinoma": 141891,
+        "Caarcinoma with ductal, lobular, and mucinous features": 5119,
+        "Innvasive ductal carcinoma": 3141,
+        "Lung": 2962,
+        "Invasive mucinous carcinoma": 2276,
+        "Malignant neoplasm": 1719,
+        "Invasive lobular carcinoma": 423
+      }
+    },
+    "sampleid": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 30,
+      "value_counts": {
+        "HTAPP-364-SMP-1321": 13167,
+        "HTAPP-313-SMP-932": 12494,
+        "HTAPP-908-SMP-4412": 11087,
+        "HTAPP-917-SMP-4531": 11074,
+        "HTAPP-759-SMP-8359": 10423,
+        "HTAPP-611-SMP-3062": 10277,
+        "HTAPP-662-SMP-3602": 9366,
+        "HTAPP-982-SMP-7629": 7505,
+        "HTAPP-423-SMP-1741": 7189,
+        "HTAPP-649-SMP-3422": 6913,
+        "HTAPP-262-SMP-602": 6804,
+        "HTAPP-285-SMP-751": 6674,
+        "HTAPP-627-SMP-3242": 5734,
+        "HTAPP-812-SMP-8239": 5463,
+        "HTAPP-735-SMP-3841": 5119,
+        "HTAPP-853-SMP-4381": 4742,
+        "HTAPP-321-SMP-1021": 3199,
+        "HTAPP-745-SMP-3961": 3141,
+        "HTAPP-988-SMP-7749": 2962,
+        "HTAPP-425-SMP-1771": 2862,
+        "HTAPP-309-SMP-871": 2455,
+        "HTAPP-783-SMP-4081": 2276,
+        "HTAPP-586-SMP-8599": 1719,
+        "HTAPP-382-SMP-1441": 947,
+        "HTAPP-414-SMP-1681": 877,
+        "HTAPP-983-SMP-7659": 820,
+        "HTAPP-562-SMP-2581": 811,
+        "HTAPP-330-SMP-1082": 565,
+        "HTAPP-851-SMP-4351": 443,
+        "HTAPP-806-SMP-6800": 423
+      }
+    },
+    "cnv_cors": {
+      "dtype": "float64",
+      "missing_values": 1440,
+      "unique_nonmissing": 156085
+    },
+    "cnv_cors_max": {
+      "dtype": "float64",
+      "missing_values": 1440,
+      "unique_nonmissing": 156083
+    },
+    "cnv_score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 282
+    },
+    "cnv_ref_score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 30,
+      "value_counts": {
+        "0.00145624695747372": 13167,
+        "0.00119149597580878": 12494,
+        "0.00113169412844895": 11087,
+        "0.0018123338936636899": 11074,
+        "0.00172473767429994": 10423,
+        "0.0025953702571144": 10277,
+        "0.0014222197255342": 9366,
+        "0.0014815544468629802": 7505,
+        "0.000959037579213461": 7189,
+        "0.00164914567671831": 6913,
+        "0.00168340409525514": 6804,
+        "0.0012128361191708": 6674,
+        "0.0007259334678137111": 5734,
+        "0.000980071680604506": 5463,
+        "0.00101285174108231": 5119,
+        "0.00145422871497652": 4742,
+        "0.00111226820870419": 3199,
+        "0.00100909556663791": 3141,
+        "0.000667007869066914": 2962,
+        "0.000944794580403827": 2862,
+        "0.000810626620239066": 2455,
+        "0.00115779733576192": 2276,
+        "0.000991512986377568": 1719,
+        "0.00104872163880066": 947,
+        "0.0016659972363114": 877,
+        "0.0009031428705957359": 820,
+        "0.0009332468510365221": 811,
+        "0.000745994614027689": 565,
+        "0.00138370416836995": 443,
+        "0.00080926667123465": 423
+      }
+    },
+    "cnv_score_norm": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 281
+    },
+    "cnv_score_norm_norm": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 239
+    },
+    "cnv_condition": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "fresh": 157531
+      }
+    },
+    "cnv_score_norm_norm2": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 255
+    },
+    "pam50_Basal_single": {
+      "dtype": "float64",
+      "missing_values": 34851,
+      "unique_nonmissing": 21502
+    },
+    "pam50_Her2_single": {
+      "dtype": "float64",
+      "missing_values": 34851,
+      "unique_nonmissing": 18444
+    },
+    "pam50_LumA_single": {
+      "dtype": "float64",
+      "missing_values": 34851,
+      "unique_nonmissing": 66167
+    },
+    "pam50_LumB_single": {
+      "dtype": "float64",
+      "missing_values": 34851,
+      "unique_nonmissing": 46455
+    },
+    "pam50_Normal_single": {
+      "dtype": "float64",
+      "missing_values": 34851,
+      "unique_nonmissing": 58443
+    },
+    "pam50_mode_single": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "single": 157531
+      }
+    },
+    "pam50_subtype_prob_single": {
+      "dtype": "float64",
+      "missing_values": 34851,
+      "unique_nonmissing": 76277
+    },
+    "pam50_Basal_cluster": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 120
+    },
+    "pam50_Her2_cluster": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 165
+    },
+    "pam50_LumA_cluster": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 336
+    },
+    "pam50_LumB_cluster": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 313
+    },
+    "pam50_Normal_cluster": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 278
+    },
+    "pam50_mode_cluster": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "cluster": 157531
+      }
+    },
+    "pam50_subtype_prob_cluster": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 459
+    },
+    "S.Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 156247
+    },
+    "G2M.Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 157247
+    },
+    "Phase": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "G1": 91410,
+        "S": 41208,
+        "G2M": 24909,
+        "Undecided": 4
+      }
+    },
+    "n_genes_by_counts": {
+      "dtype": "int32",
+      "missing_values": 0,
+      "unique_nonmissing": 6145
+    },
+    "total_counts": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 18790
+    },
+    "total_counts_mt": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 4081
+    },
+    "pct_counts_mt": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 136919
+    },
+    "n_counts": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 18790
+    },
+    "leiden": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 53
+    },
+    "compartments": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4,
+      "value_counts": {
+        "Malignant": 85033,
+        "Lymphoid": 34188,
+        "Myeloid": 23068,
+        "Stromal": 15242
+      }
+    },
+    "select_cell": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "True": 157531
+      }
+    },
+    "author_cell_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 17,
+      "value_counts": {
+        "MBC": 82965,
+        "T": 25759,
+        "Macrophage": 18744,
+        "Fibroblast": 7777,
+        "Endothelial": 5617,
+        "NK": 3496,
+        "Monocyte": 3314,
+        "B_plasma": 2945,
+        "B": 1988,
+        "MBC_stem-like": 1680,
+        "Hepatocyte": 1298,
+        "Erythrocyte": 742,
+        "MBC_chondroid": 388,
+        "Keratinocyte": 297,
+        "Chondrocyte": 253,
+        "Mast": 238,
+        "Neutrophil": 30
+      }
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 15,
+      "value_counts": {
+        "CL:0001064": 85033,
+        "CL:0000084": 25759,
+        "CL:0000235": 18744,
+        "CL:0000057": 7777,
+        "CL:0000115": 5617,
+        "CL:0000814": 3496,
+        "CL:0000576": 3314,
+        "CL:0000786": 2945,
+        "CL:0000236": 1988,
+        "CL:0000182": 1298,
+        "CL:0000232": 742,
+        "CL:0000312": 297,
+        "CL:0000138": 253,
+        "CL:0000097": 238,
+        "CL:0000775": 30
+      }
+    },
+    "development_stage_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 21,
+      "value_counts": {
+        "HsapDv:0000148": 24791,
+        "HsapDv:0000149": 18286,
+        "HsapDv:0000134": 12494,
+        "HsapDv:0000152": 11087,
+        "HsapDv:0000122": 10846,
+        "HsapDv:0000144": 10277,
+        "HsapDv:0000132": 9415,
+        "HsapDv:0000137": 9366,
+        "HsapDv:0000135": 7505,
+        "HsapDv:0000151": 7197,
+        "HsapDv:0000158": 7189,
+        "HsapDv:0000130": 6681,
+        "HsapDv:0000131": 6674,
+        "HsapDv:0000129": 3782,
+        "HsapDv:0000126": 3199,
+        "HsapDv:0000124": 2862,
+        "HsapDv:0000146": 2276,
+        "HsapDv:0000138": 1719,
+        "HsapDv:0000154": 877,
+        "HsapDv:0000123": 565,
+        "HsapDv:0000147": 443
+      }
+    },
+    "sex_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "PATO:0000383": 157531
+      }
+    },
+    "self_reported_ethnicity_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "unknown": 138947,
+        "HANCESTRO:0847": 18584
+      }
+    },
+    "disease_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "MONDO:0007254": 157531
+      }
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 6,
+      "value_counts": {
+        "UBERON:0002107": 110476,
+        "UBERON:0009472": 19691,
+        "UBERON:0000974": 13751,
+        "UBERON:0000310": 5561,
+        "UBERON:0013706": 5090,
+        "UBERON:0002048": 2962
+      }
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "True": 157531
+      }
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "EFO:0009922": 92132,
+        "EFO:0009899": 65399
+      }
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "cell": 157531
+      }
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 30,
+      "value_counts": {
+        "HTAPP-364": 13167,
+        "HTAPP-313": 12494,
+        "HTAPP-908": 11087,
+        "HTAPP-917": 11074,
+        "HTAPP-759": 10423,
+        "HTAPP-611": 10277,
+        "HTAPP-662": 9366,
+        "HTAPP-982": 7505,
+        "HTAPP-423": 7189,
+        "HTAPP-649": 6913,
+        "HTAPP-262": 6804,
+        "HTAPP-285": 6674,
+        "HTAPP-627": 5734,
+        "HTAPP-812": 5463,
+        "HTAPP-735": 5119,
+        "HTAPP-853": 4742,
+        "HTAPP-321": 3199,
+        "HTAPP-745": 3141,
+        "HTAPP-988": 2962,
+        "HTAPP-425": 2862,
+        "HTAPP-309": 2455,
+        "HTAPP-783": 2276,
+        "HTAPP-586": 1719,
+        "HTAPP-382": 947,
+        "HTAPP-414": 877,
+        "HTAPP-983": 820,
+        "HTAPP-562": 811,
+        "HTAPP-330": 565,
+        "HTAPP-851": 443,
+        "HTAPP-806": 423
+      }
+    },
+    "tissue_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "tissue": 157531
+      }
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 15,
+      "value_counts": {
+        "malignant cell": 85033,
+        "T cell": 25759,
+        "macrophage": 18744,
+        "fibroblast": 7777,
+        "endothelial cell": 5617,
+        "mature NK T cell": 3496,
+        "monocyte": 3314,
+        "plasma cell": 2945,
+        "B cell": 1988,
+        "hepatocyte": 1298,
+        "erythrocyte": 742,
+        "keratinocyte": 297,
+        "chondrocyte": 253,
+        "mast cell": 238,
+        "neutrophil": 30
+      }
+    },
+    "assay": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "10x 3' v3": 92132,
+        "10x 3' v2": 65399
+      }
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "breast cancer": 157531
+      }
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "female": 157531
+      }
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 6,
+      "value_counts": {
+        "liver": 110476,
+        "axilla": 19691,
+        "neck": 13751,
+        "breast": 5561,
+        "bone spine": 5090,
+        "lung": 2962
+      }
+    },
+    "self_reported_ethnicity": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "unknown": 138947,
+        "Asian": 18584
+      }
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 21,
+      "value_counts": {
+        "54-year-old stage": 24791,
+        "55-year-old stage": 18286,
+        "40-year-old stage": 12494,
+        "58-year-old stage": 11087,
+        "28-year-old stage": 10846,
+        "50-year-old stage": 10277,
+        "38-year-old stage": 9415,
+        "43-year-old stage": 9366,
+        "41-year-old stage": 7505,
+        "57-year-old stage": 7197,
+        "64-year-old stage": 7189,
+        "36-year-old stage": 6681,
+        "37-year-old stage": 6674,
+        "35-year-old stage": 3782,
+        "32-year-old stage": 3199,
+        "30-year-old stage": 2862,
+        "52-year-old stage": 2276,
+        "44-year-old stage": 1719,
+        "60-year-old stage": 877,
+        "29-year-old stage": 565,
+        "53-year-old stage": 443
+      }
+    },
+    "observation_joinid": {
+      "dtype": "str",
+      "missing_values": 0,
+      "unique_nonmissing": 157531
+    }
+  },
+  "gene_metadata": {
+    "n_cells": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 13096
+    },
+    "mt": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "False": 26830,
+        "True": 13
+      }
+    },
+    "n_cells_by_counts": {
+      "dtype": "int64",
+      "missing_values": 0,
+      "unique_nonmissing": 13096
+    },
+    "mean_counts": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 13324
+    },
+    "pct_dropout_by_counts": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 13096
+    },
+    "total_counts": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 13324
+    },
+    "feature_is_filtered": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "False": 26843
+      }
+    },
+    "feature_name": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 26834
+    },
+    "feature_reference": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "NCBITaxon:9606": 26843
+      }
+    },
+    "feature_biotype": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "gene": 26843
+      }
+    },
+    "feature_length": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4808
+    },
+    "feature_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 14,
+      "value_counts": {
+        "protein_coding": 18275,
+        "lncRNA": 8248,
+        "IG_V_gene": 105,
+        "TR_V_gene": 89,
+        "transcribed_unprocessed_pseudogene": 38,
+        "transcribed_unitary_pseudogene": 18,
+        "IG_V_pseudogene": 14,
+        "IG_C_gene": 13,
+        "artifact": 13,
+        "TR_V_pseudogene": 10,
+        "IG_C_pseudogene": 8,
+        "TR_C_gene": 6,
+        "transcribed_processed_pseudogene": 5,
+        "processed_pseudogene": 1
+      }
+    }
+  },
+  "gene_identifier_checks": {
+    "missing_or_empty_ids": 0,
+    "duplicate_ids": 0,
+    "example_ids": [
+      "ENSG00000239945",
+      "ENSG00000236601",
+      "ENSG00000235146",
+      "ENSG00000229905",
+      "ENSG00000237491",
+      "ENSG00000177757",
+      "ENSG00000225880",
+      "ENSG00000230368",
+      "ENSG00000272438",
+      "ENSG00000223764"
+    ]
+  },
+  "matrices": {
+    "X": {
+      "shape": [
+        157531,
+        26843
+      ],
+      "sample_rows": 500,
+      "sample_columns": 500,
+      "sample_all_finite": true,
+      "sample_min": 0.40581539273262024,
+      "sample_max": 3.8974006175994873,
+      "sample_negative_values": 0,
+      "sample_integer_like": false,
+      "sample_nonzero_fraction": 0.141204
+    },
+    "raw_X": {
+      "shape": [
+        157531,
+        26843
+      ],
+      "sample_rows": 500,
+      "sample_columns": 500,
+      "sample_all_finite": true,
+      "sample_min": 1.0,
+      "sample_max": 34.0,
+      "sample_negative_values": 0,
+      "sample_integer_like": true,
+      "sample_nonzero_fraction": 0.141204
+    }
+  },
+  "raw_gene_identifier_checks": {
+    "features": 26843,
+    "duplicate_ids": 0,
+    "example_ids": [
+      "ENSG00000239945",
+      "ENSG00000236601",
+      "ENSG00000235146",
+      "ENSG00000229905",
+      "ENSG00000237491",
+      "ENSG00000177757",
+      "ENSG00000225880",
+      "ENSG00000230368",
+      "ENSG00000272438",
+      "ENSG00000223764"
+    ]
+  },
+  "metadata_checks": {
+    "has_cell_type_annotation": true,
+    "has_patient_or_donor_id": true,
+    "has_sample_id": true,
+    "has_disease_annotation": true
+  },
+  "ready_for_preprocessing": true
+}

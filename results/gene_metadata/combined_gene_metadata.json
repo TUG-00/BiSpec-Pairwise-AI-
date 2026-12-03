@@ -1,0 +1,135 @@
+{
+    "Liver": {
+        "cells": 73589,
+        "genes": 2608,
+        "var_columns": [
+            "gene_ids",
+            "n_cells"
+        ],
+        "gene_index_name": "index",
+        "gene_examples": [
+            "FO538757.2",
+            "KLHL17",
+            "HES4",
+            "AGRN",
+            "TNFRSF4",
+            "SCNN1D",
+            "ACAP3",
+            "DVL1",
+            "CCNL2",
+            "VWA1",
+            "ATAD3B",
+            "ATAD3A",
+            "NADK",
+            "RP5-892K4.1",
+            "PLCH2"
+        ],
+        "mitochondrial_gene_count": 0,
+        "mitochondrial_examples": [],
+        "missing_values_per_column": {
+            "gene_ids": 0,
+            "n_cells": 0
+        },
+        "duplicate_gene_names": 0
+    },
+    "Breast": {
+        "cells": 157531,
+        "genes": 26843,
+        "var_columns": [
+            "n_cells",
+            "mt",
+            "n_cells_by_counts",
+            "mean_counts",
+            "pct_dropout_by_counts",
+            "total_counts",
+            "feature_is_filtered",
+            "feature_name",
+            "feature_reference",
+            "feature_biotype",
+            "feature_length",
+            "feature_type"
+        ],
+        "gene_index_name": "None",
+        "gene_examples": [
+            "ENSG00000239945",
+            "ENSG00000236601",
+            "ENSG00000235146",
+            "ENSG00000229905",
+            "ENSG00000237491",
+            "ENSG00000177757",
+            "ENSG00000225880",
+            "ENSG00000230368",
+            "ENSG00000272438",
+            "ENSG00000223764",
+            "ENSG00000187634",
+            "ENSG00000188976",
+            "ENSG00000187961",
+            "ENSG00000187583",
+            "ENSG00000187642"
+        ],
+        "mitochondrial_gene_count": 0,
+        "mitochondrial_examples": [],
+        "missing_values_per_column": {
+            "n_cells": 0,
+            "mt": 0,
+            "n_cells_by_counts": 0,
+            "mean_counts": 0,
+            "pct_dropout_by_counts": 0,
+            "total_counts": 0,
+            "feature_is_filtered": 0,
+            "feature_name": 0,
+            "feature_reference": 0,
+            "feature_biotype": 0,
+            "feature_length": 0,
+            "feature_type": 0
+        },
+        "duplicate_gene_names": 0
+    },
+    "Colorectal": {
+        "cells": 1203,
+        "genes": 25344,
+        "var_columns": [
+            "total_counts",
+            "highly_variable",
+            "gene",
+            "feature_is_filtered",
+            "feature_name",
+            "feature_reference",
+            "feature_biotype",
+            "feature_length",
+            "feature_type"
+        ],
+        "gene_index_name": "None",
+        "gene_examples": [
+            "ENSG00000000003",
+            "ENSG00000000005",
+            "ENSG00000000419",
+            "ENSG00000000457",
+            "ENSG00000000460",
+            "ENSG00000000938",
+            "ENSG00000000971",
+            "ENSG00000001036",
+            "ENSG00000001084",
+            "ENSG00000001167",
+            "ENSG00000001460",
+            "ENSG00000001461",
+            "ENSG00000001497",
+            "ENSG00000001561",
+            "ENSG00000001617"
+        ],
+        "mitochondrial_gene_count": 0,
+        "mitochondrial_examples": [],
+        "missing_values_per_column": {
+            "total_counts": 0,
+            "highly_variable": 0,
+            "gene": 0,
+            "feature_is_filtered": 0,
+            "feature_name": 0,
+            "feature_reference": 0,
+            "feature_biotype": 0,
+            "feature_length": 0,
+            "feature_type": 0
+        },
+        "duplicate_gene_names": 0
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "stage": 7,
+    "stage_name": "Pairwise Dataset Construction",
+    "execution_time": "2026-12-03T11:17:43.701312",
+    "input_file": "D:\\bspai\\results\\ml_pipeline\\stage6\\features.csv",
+    "input_records": 408,
+    "valid_records": 408,
+    "invalid_records": 0,
+    "cancer_contexts": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "pair_records": 408,
+    "original_numeric_features": 23,
+    "constant_features": [
+        "pair_pathway_term_count",
+        "pair_pathway_mean",
+        "pair_pathway_difference",
+        "pathway_evidence_available",
+        "normal_expression_evidence_available"
+    ],
+    "constant_feature_count": 5,
+    "usable_features": [
+        "pair_mean_expression",
+        "pair_min_expression",
+        "pair_max_expression",
+        "pair_expression_difference",
+        "pair_expression_product",
+        "pair_mean_detection",
+        "pair_min_detection",
+        "pair_detection_difference",
+        "pair_coexpression_mean",
+        "pair_single_positive_difference",
+        "pair_coexpression_product",
+        "string_score",
+        "string_score_available",
+        "string_score_normalized",
+        "pair_normal_max_expression",
+        "pair_normal_mean_expression",
+        "pair_normal_expression_difference",
+        "pair_normal_ihc_record_count"
+    ],
+    "usable_feature_count": 18,
+    "leakage_candidates": [],
+    "duplicate_pairs": 0,
+    "missing_value_policy": "Missing feature values are retained as NaN. No global imputation is performed.",
+    "label_audit": {
+        "label_file_found": false,
+        "labels_available": false,
+        "valid_label_structure": false,
+        "training_ready": false,
+        "reason": "No clinical pairwise label file was found."
+    },
+    "supervised_training_ready": false,
+    "limitations": [
+        "No verified clinical relevance labels are established.",
+        "Pairwise biological features do not establish clinical therapeutic success.",
+        "Missing evidence is not equivalent to negative evidence.",
+        "Model training and performance evaluation are not performed in Stage 7."
+    ]
+}

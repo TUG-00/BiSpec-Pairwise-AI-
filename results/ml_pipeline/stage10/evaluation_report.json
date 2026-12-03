@@ -1,0 +1,72 @@
+{
+    "stage": 10,
+    "stage_name": "XGBoost Pairwise Ranking Evaluation",
+    "status": "completed",
+    "algorithm": "XGBoost XGBRanker",
+    "objective": "rank:pairwise",
+    "model_loaded": true,
+    "evaluation_records": 408,
+    "ranking_groups": 3,
+    "group_sizes": {
+        "breast": 136,
+        "colorectal": 136,
+        "liver": 136
+    },
+    "relevance_distribution": {
+        "0": 197,
+        "1": 4,
+        "2": 207
+    },
+    "group_metrics": [
+        {
+            "ranking_group": "breast",
+            "records": 136,
+            "unique_relevance_grades": 2,
+            "ndcg_at_5": 0.9999999999999999,
+            "ndcg_at_10": 1.0,
+            "spearman_correlation": 0.8727962206295257,
+            "kendall_correlation": 0.7507576403264865,
+            "pairwise_concordance": 0.9963179553822828,
+            "evaluable_pairs": 4617
+        },
+        {
+            "ranking_group": "colorectal",
+            "records": 136,
+            "unique_relevance_grades": 3,
+            "ndcg_at_5": 0.9999999999999999,
+            "ndcg_at_10": 1.0,
+            "spearman_correlation": 0.8821163106231635,
+            "kendall_correlation": 0.7732565879954153,
+            "pairwise_concordance": 0.9914657563473437,
+            "evaluable_pairs": 4687
+        },
+        {
+            "ranking_group": "liver",
+            "records": 136,
+            "unique_relevance_grades": 3,
+            "ndcg_at_5": 0.9999999999999999,
+            "ndcg_at_10": 1.0,
+            "spearman_correlation": 0.8775175553996618,
+            "kendall_correlation": 0.7632889409214031,
+            "pairwise_concordance": 0.990175585284281,
+            "evaluable_pairs": 4784
+        }
+    ],
+    "overall_descriptive_metrics": {
+        "ranking_group": "ALL_GROUPS_COMBINED",
+        "records": 408,
+        "unique_relevance_grades": 3,
+        "ndcg_at_5": 0.9999999999999999,
+        "ndcg_at_10": 1.0,
+        "spearman_correlation": 0.8616313381370346,
+        "kendall_correlation": 0.729255583185459,
+        "pairwise_concordance": 0.9900835812438022,
+        "evaluable_pairs": 42354
+    },
+    "validation_type": "in-sample descriptive evaluation",
+    "independent_validation_performed": false,
+    "clinical_ground_truth_available": false,
+    "labels_are_clinically_validated": false,
+    "interpretation": "Metrics measure agreement between Stage 9 model rankings and weak evidence-derived relevance labels on the same records used for training. They are not independent validation and do not establish clinical performance.",
+    "output_directory": "D:\\bspai\\results\\ml_pipeline\\stage10"
+}

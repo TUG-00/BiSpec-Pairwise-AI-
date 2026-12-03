@@ -1,0 +1,13 @@
+scenario,cancer,baseline_top20_overlap_percent,top20_jaccard_percent,spearman_rank_correlation,baseline_top_pair,scenario_top_pair,top20_stable
+balanced,breast,100.0,100.0,1.0,EPCAM__TACSTD2,EPCAM__TACSTD2,True
+balanced,colorectal,100.0,100.0,1.0,EPCAM__PTK7,EPCAM__PTK7,True
+balanced,liver,100.0,100.0,1.0,GPNMB__TFRC,GPNMB__TFRC,True
+coexpression_priority,breast,90.0,81.81818181818183,0.9863328049998413,EPCAM__TACSTD2,EPCAM__TACSTD2,True
+coexpression_priority,colorectal,90.0,81.81818181818183,0.9849123485001197,EPCAM__PTK7,EPCAM__PTK7,True
+coexpression_priority,liver,85.0,73.91304347826086,0.9650642574704217,GPNMB__TFRC,GPNMB__TFRC,True
+expression_priority,breast,90.0,81.81818181818183,0.9566570853100586,EPCAM__TACSTD2,EPCAM__TACSTD2,True
+expression_priority,colorectal,70.0,53.84615384615385,0.9522861044691215,EPCAM__PTK7,EPCAM__PTK7,False
+expression_priority,liver,70.0,53.84615384615385,0.8875952072579563,GPNMB__TFRC,GPNMB__TFRC,False
+protein_priority,breast,90.0,81.81818181818183,0.9438472952433444,EPCAM__TACSTD2,EPCAM__TACSTD2,True
+protein_priority,colorectal,90.0,81.81818181818183,0.9573413929971136,EPCAM__PTK7,EPCAM__PTK7,True
+protein_priority,liver,85.0,73.91304347826086,0.9461086700779433,GPNMB__TFRC,GPNMB__TFRC,True

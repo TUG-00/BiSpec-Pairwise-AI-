@@ -1,0 +1,122 @@
+{
+  "task": "Combined Breast and Colorectal counts-layer recovery",
+  "normalized_expression_X_preserved": true,
+  "original_source_files_modified": false,
+  "datasets": {
+    "Breast": {
+      "status": "COUNTS_LAYER_ADDED_AND_FILE_REOPENED",
+      "shape": [
+        157531,
+        26843
+      ],
+      "source_matrix": "original_source.raw.X",
+      "max_deviation_from_integer": 0.0,
+      "metadata_comparisons_ranked_by_correlation": [
+        {
+          "column": "total_counts",
+          "correlation": 0.9999997086516113,
+          "median_relative_difference": 0.000727802037845706,
+          "p95_relative_difference": 0.00202020202020202,
+          "exact_sum_match_fraction": 0.20012568954681936
+        },
+        {
+          "column": "n_counts",
+          "correlation": 0.9999997086516113,
+          "median_relative_difference": 0.000727802037845706,
+          "p95_relative_difference": 0.00202020202020202,
+          "exact_sum_match_fraction": 0.20012568954681936
+        },
+        {
+          "column": "nCount_RNA",
+          "correlation": 0.9999992434339918,
+          "median_relative_difference": 0.0006882743085971718,
+          "p95_relative_difference": 0.0019723865877712033,
+          "exact_sum_match_fraction": 0.20574997936914005
+        },
+        {
+          "column": "n_genes_by_counts",
+          "correlation": 0.9366544338296745,
+          "median_relative_difference": 1.3472571716155008,
+          "p95_relative_difference": 4.397489324484231,
+          "exact_sum_match_fraction": 0.0
+        },
+        {
+          "column": "nFeature_RNA",
+          "correlation": 0.9366542424951032,
+          "median_relative_difference": 1.3477600607441154,
+          "p95_relative_difference": 4.399112140191898,
+          "exact_sum_match_fraction": 0.0
+        },
+        {
+          "column": "total_counts_mt",
+          "correlation": 0.7144687564734685,
+          "median_relative_difference": 14.152709359605911,
+          "p95_relative_difference": 197.5,
+          "exact_sum_match_fraction": 0.0
+        },
+        {
+          "column": "labels_score",
+          "correlation": 0.7062890952961107,
+          "median_relative_difference": 3895.6506058811256,
+          "p95_relative_difference": 15666.532195920583,
+          "exact_sum_match_fraction": 0.0
+        },
+        {
+          "column": "cnv_cors",
+          "correlation": 0.6120089013676225,
+          "median_relative_difference": 3935.2838695572327,
+          "p95_relative_difference": 15709.687722125323,
+          "exact_sum_match_fraction": 0.0
+        }
+      ],
+      "interpretation": "Integer-valued source expression matrix aligned to normalized X and attached as layers['counts']. Cell-level metadata comparisons are reported as diagnostics; they are not treated as exact equality requirements.",
+      "best_metadata_match": {
+        "column": "total_counts",
+        "correlation": 0.9999997086516113,
+        "median_relative_difference": 0.000727802037845706,
+        "p95_relative_difference": 0.00202020202020202,
+        "exact_sum_match_fraction": 0.20012568954681936
+      }
+    },
+    "Colorectal": {
+      "status": "COUNTS_LAYER_ADDED_AND_FILE_REOPENED",
+      "shape": [
+        1203,
+        25344
+      ],
+      "source_matrix": "original_source.raw.X",
+      "max_deviation_from_integer": 0.0,
+      "metadata_comparisons_ranked_by_correlation": [
+        {
+          "column": "total_counts",
+          "correlation": 0.9999992602197175,
+          "median_relative_difference": 0.001817574340126963,
+          "p95_relative_difference": 0.013009562271894596,
+          "exact_sum_match_fraction": 0.10058187863674148
+        },
+        {
+          "column": "log1p_total_counts",
+          "correlation": 0.8749172545537962,
+          "median_relative_difference": 1696.7817214476358,
+          "p95_relative_difference": 9182.041135124984,
+          "exact_sum_match_fraction": 0.0
+        },
+        {
+          "column": "PhenoGraph_clusters",
+          "correlation": 0.09050684887043713,
+          "median_relative_difference": 6381.0,
+          "p95_relative_difference": 92761.4999999998,
+          "exact_sum_match_fraction": 0.0
+        }
+      ],
+      "interpretation": "Integer-valued source expression matrix aligned to normalized X and attached as layers['counts']. Cell-level metadata comparisons are reported as diagnostics; they are not treated as exact equality requirements.",
+      "best_metadata_match": {
+        "column": "total_counts",
+        "correlation": 0.9999992602197175,
+        "median_relative_difference": 0.001817574340126963,
+        "p95_relative_difference": 0.013009562271894596,
+        "exact_sum_match_fraction": 0.10058187863674148
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+cancer,candidate_pairs,top_pair,top_xgboost_score
+breast,136,CD276__EPCAM,3.4875833988189697
+colorectal,136,CD276__CEACAM6,3.4875833988189697
+liver,136,ERBB3__GPC3,3.4552485942840576

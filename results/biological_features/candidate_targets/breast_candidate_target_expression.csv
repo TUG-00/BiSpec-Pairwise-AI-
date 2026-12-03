@@ -1,0 +1,358 @@
+dataset,group_column,group,gene,n_cells,mean_log1p_expression,pct_cells_expressing,protein_or_alias,literature_context,cancer_relevance_tag
+Breast,author_cell_type,MBC,CD276,82965,0.1000511141558463,13.156150183812452,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,CEACAM6,82965,0.4406580786409598,27.559814379557643,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC,EGFR,82965,0.0454292763021649,5.783161574157777,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,EPCAM,82965,1.495211814918764,89.61851383113361,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC,ERBB2,82965,0.4639970813558796,37.96179111673597,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,ERBB3,82965,0.6746387388408346,66.67871994214428,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,FAP,82965,0.0010555726063084,0.104863496655216,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,GPC3,82965,0.0772764108944404,8.683179654070994,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC,GPNMB,82965,0.0824490403845966,7.419996384017357,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,MET,82965,0.0115805733626325,1.6958958596998734,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,MSLN,82965,0.0341425080490623,3.776291207135539,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC,MUC1,82965,1.0795384865388196,68.19984330741879,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC,PTK7,82965,0.0839973610060875,11.076960163924548,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,ROR1,82965,0.0048893795240883,0.5930211534984632,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,SLC39A6,82965,0.8950181338998728,68.05038269149641,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,TACSTD2,82965,1.0418211429134772,69.43409871632616,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC,TFRC,82965,0.2132583549007874,25.19737238594588,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,CD276,5617,0.1876936471820917,16.236425137974006,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,CEACAM6,5617,0.0069750851533878,0.605305323126224,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Endothelial,EGFR,5617,0.0180696901083204,1.4420509168595337,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,EPCAM,5617,0.0493411321444339,4.468577532490653,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Endothelial,ERBB2,5617,0.0349527215361276,3.151148299804166,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,ERBB3,5617,0.0173359996476206,1.4954602100765533,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,FAP,5617,0.1222211256747952,10.895495816272032,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,GPC3,5617,0.0046692296812197,0.4094712479971515,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Endothelial,GPNMB,5617,0.0403922692734468,3.364785472672245,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,MET,5617,0.1326268055652498,12.390956026348585,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,MSLN,5617,0.0011497352372417,0.0890154886950329,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Endothelial,MUC1,5617,0.030764253013856,2.5636460744169485,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Endothelial,PTK7,5617,0.0681366821519204,6.017447035784226,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,ROR1,5617,0.0071937145341306,0.7299270072992701,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,SLC39A6,5617,0.0630583459050795,5.661385081004095,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,TACSTD2,5617,0.0410698141218908,3.9522876980594623,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Endothelial,TFRC,5617,0.0458172965308663,4.343955848317608,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,CD276,18744,0.0659235379683681,7.01557831839522,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,CEACAM6,18744,0.0083792651635787,0.7469056764831413,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Macrophage,EGFR,18744,0.0013405484518229,0.1333760136577038,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,EPCAM,18744,0.017898552345507,1.4457959880495093,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Macrophage,ERBB2,18744,0.0143626818605915,1.232394366197183,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,ERBB3,18744,0.0069614553707204,0.5708493384549722,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,FAP,18744,0.0060582295778822,0.4961587708066581,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,GPC3,18744,0.0010487040281422,0.1173708920187793,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Macrophage,GPNMB,18744,1.0368028338895208,43.90738369611609,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,MET,18744,0.0053743005841906,0.5495091762697396,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,MSLN,18744,0.0054413990836671,0.4374733247972684,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Macrophage,MUC1,18744,0.0127399305753788,1.1363636363636365,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Macrophage,PTK7,18744,0.0032320866155359,0.2720870678617157,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,ROR1,18744,0.0024452261750737,0.1973965002134016,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,SLC39A6,18744,0.0670801238007795,6.807511737089202,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,TACSTD2,18744,0.0259259512271959,2.069995731967563,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Macrophage,TFRC,18744,0.1629612635673237,15.370251813913786,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,CD276,7777,0.1315486929066248,12.18979040761219,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,CEACAM6,7777,0.0054477089181325,0.4371865758004372,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Fibroblast,EGFR,7777,0.0675257738189616,6.043461489006043,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,EPCAM,7777,0.0244638949912388,2.2373665938022373,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Fibroblast,ERBB2,7777,0.036634619007292,3.0603060306030603,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,ERBB3,7777,0.012017122915445,1.002957438601003,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,FAP,7777,0.2835265612700336,19.1976340491192,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,GPC3,7777,0.1186363062416202,7.985084222707985,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Fibroblast,GPNMB,7777,0.268463539972976,17.937508036517936,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,MET,7777,0.0064021561367125,0.5271955767005272,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,MSLN,7777,0.0024927663353977,0.3214607175003214,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Fibroblast,MUC1,7777,0.0174372089588199,1.555869872701556,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Fibroblast,PTK7,7777,0.1295264607011099,10.62106210621062,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,ROR1,7777,0.0161739655995378,1.555869872701556,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,SLC39A6,7777,0.1296265271737916,12.086922978012089,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,TACSTD2,7777,0.0325665929499269,2.8417127427028417,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Fibroblast,TFRC,7777,0.0359402150624635,3.5746431786035746,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,CD276,3314,0.0233073673769157,2.5347012673506337,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,CEACAM6,3314,0.0016966717352547,0.1508750754375377,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Monocyte,EGFR,3314,0.0009026291791976,0.0905250452625226,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,EPCAM,3314,0.0144854246598809,1.3578756789378394,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Monocyte,ERBB2,3314,0.0069887938453407,0.7845503922751962,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,ERBB3,3314,0.0087133588457078,0.663850331925166,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,FAP,3314,0.0011649177818321,0.0905250452625226,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,GPC3,3314,0.000350819198065,0.0301750150875075,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Monocyte,GPNMB,3314,0.3058570112064076,23.506336753168377,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,MET,3314,0.0003865873806434,0.0301750150875075,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,MSLN,3314,0.0158671753533863,1.508750754375377,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Monocyte,MUC1,3314,0.0080879285131223,0.663850331925166,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Monocyte,PTK7,3314,0.003127876990663,0.2414001207000603,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,ROR1,3314,0.0024385691480458,0.2414001207000603,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,SLC39A6,3314,0.0809368082537446,7.211828605914303,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,TACSTD2,3314,0.0910308513932006,6.698853349426675,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Monocyte,TFRC,3314,0.2490470203636781,20.398310199155095,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,CD276,25759,0.0049849704600411,0.3105710625412477,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,CEACAM6,25759,0.0035885851378303,0.182460499242983,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,T,EGFR,25759,0.0004293947163573,0.0271749679723591,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,EPCAM,25759,0.0118153636706088,0.6250242633642611,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,T,ERBB2,25759,0.0123384709156255,0.6250242633642611,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,ERBB3,25759,0.0064587541084499,0.3571567219224348,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,FAP,25759,0.0012185075098491,0.0854070421988431,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,GPC3,25759,0.0010490423542977,0.0582320742264839,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,T,GPNMB,25759,0.0068256335729323,0.4153887961489188,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,MET,25759,0.0005638208965544,0.0388213828176559,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,MSLN,25759,0.0001046850660109,0.0077642765635311,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,T,MUC1,25759,0.008275427309788,0.4076245195853876,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,T,PTK7,25759,0.0031826486128069,0.1902247758065142,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,ROR1,25759,0.0002725649321503,0.0155285531270623,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,SLC39A6,25759,0.0518749142369709,3.1949998058930857,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,TACSTD2,25759,0.0071784665071888,0.4076245195853876,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,T,TFRC,25759,0.0823449742104947,5.046779766295275,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,CD276,253,0.5537549648360302,53.359683794466406,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,CEACAM6,253,0.0127786327256515,1.1857707509881423,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Chondrocyte,EGFR,253,0.076587375444857,8.300395256916996,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,EPCAM,253,0.0282223686399195,2.766798418972332,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Chondrocyte,ERBB2,253,0.1457858029090368,15.41501976284585,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,ERBB3,253,0.0051080770643332,0.3952569169960474,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,FAP,253,0.7863788227789958,69.1699604743083,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,GPC3,253,0.0080393001496085,0.7905138339920948,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Chondrocyte,GPNMB,253,1.1015953094120554,81.81818181818181,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,MET,253,0.0,0.0,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,MSLN,253,0.0,0.0,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Chondrocyte,MUC1,253,0.084314730798774,7.1146245059288535,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Chondrocyte,PTK7,253,0.3151198677394701,31.620553359683797,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,ROR1,253,0.1335134242363126,11.857707509881424,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,SLC39A6,253,0.4492275856229156,43.87351778656127,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,TACSTD2,253,0.1778902347851176,16.99604743083004,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Chondrocyte,TFRC,253,0.0848774438790181,8.300395256916996,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,CD276,742,0.0,0.0,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,CEACAM6,742,0.0,0.0,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Erythrocyte,EGFR,742,0.0,0.0,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,EPCAM,742,0.049058860524324,3.234501347708895,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Erythrocyte,ERBB2,742,0.0058240010089308,0.4043126684636118,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,ERBB3,742,0.0,0.0,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,FAP,742,0.0,0.0,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,GPC3,742,0.0,0.0,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Erythrocyte,GPNMB,742,0.0075916048651435,0.2695417789757412,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,MET,742,0.0,0.0,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,MSLN,742,0.0,0.0,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Erythrocyte,MUC1,742,0.0050440626244018,0.4043126684636118,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Erythrocyte,PTK7,742,0.0,0.0,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,ROR1,742,0.0,0.0,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,SLC39A6,742,0.0052804117896807,0.4043126684636118,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,TACSTD2,742,0.0028238055519659,0.1347708894878706,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Erythrocyte,TFRC,742,0.6696050401646493,41.37466307277628,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,CD276,1298,0.0897710287975052,10.631741140215716,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,CEACAM6,1298,0.1063359894306156,8.089368258859784,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Hepatocyte,EGFR,1298,0.29951027749775,34.9768875192604,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,EPCAM,1298,0.5314781620340833,33.97534668721109,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Hepatocyte,ERBB2,1298,0.2035570644955789,22.95839753466872,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,ERBB3,1298,0.4453091605785998,43.836671802773495,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,FAP,1298,0.0036779080039731,0.3081664098613251,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,GPC3,1298,0.0036477261037782,0.6163328197226502,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Hepatocyte,GPNMB,1298,0.0330451782706705,3.852080123266564,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,MET,1298,0.1706857968735952,19.491525423728813,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,MSLN,1298,0.0016322165314331,0.1540832049306625,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Hepatocyte,MUC1,1298,0.2125956594301115,15.10015408320493,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Hepatocyte,PTK7,1298,0.0225114447677447,2.3112480739599386,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,ROR1,1298,0.0055862822683272,0.539291217257319,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,SLC39A6,1298,0.1275808102177177,13.944530046224962,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,TACSTD2,1298,0.4507368544033385,30.662557781201848,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Hepatocyte,TFRC,1298,0.0963662217137258,10.862865947611713,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,CD276,3496,0.0040433903307882,0.2288329519450801,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,CEACAM6,3496,0.0023705127992128,0.11441647597254,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,NK,EGFR,3496,0.0010997704837633,0.05720823798627,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,EPCAM,3496,0.0120834122056,0.6006864988558352,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,NK,ERBB2,3496,0.0337096554668326,1.7734553775743709,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,ERBB3,3496,0.0057388683887586,0.3146453089244851,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,FAP,3496,0.0,0.0,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,GPC3,3496,0.002132702849004,0.11441647597254,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,NK,GPNMB,3496,0.0085668235812634,0.4862700228832952,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,MET,3496,0.0005710067683553,0.028604118993135,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,MSLN,3496,0.0,0.0,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,NK,MUC1,3496,0.0118880451612123,0.6292906178489702,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,NK,PTK7,3496,0.0039326181332634,0.200228832951945,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,ROR1,3496,0.0,0.0,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,SLC39A6,3496,0.0376492495940533,2.059496567505721,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,TACSTD2,3496,0.0082341496336105,0.4576659038901602,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,NK,TFRC,3496,0.041840881347929,2.116704805491991,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,CD276,1988,0.0073035397460043,0.4527162977867203,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,CEACAM6,1988,0.0007017011373815,0.0503018108651911,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B,EGFR,1988,0.0002419791920803,0.0503018108651911,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,EPCAM,1988,0.0097629419215008,0.6539235412474849,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B,ERBB2,1988,0.0095592825645412,0.6539235412474849,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,ERBB3,1988,0.0069878874890041,0.4024144869215292,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,FAP,1988,0.0006590497565701,0.1006036217303823,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,GPC3,1988,0.0,0.0,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B,GPNMB,1988,0.0069351978824891,0.4527162977867203,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,MET,1988,0.000919061707299,0.1006036217303823,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,MSLN,1988,0.0018441760444065,0.1509054325955734,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B,MUC1,1988,0.0065717537038522,0.4024144869215292,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B,PTK7,1988,0.0025737267624684,0.2012072434607646,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,ROR1,1988,0.0109578079920659,0.704225352112676,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,SLC39A6,1988,0.0643394234734521,4.275653923541247,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,TACSTD2,1988,0.0080903700479799,0.5533199195171026,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,B,TFRC,1988,0.0678074896575459,4.476861167002012,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,CD276,2945,0.0049423934344727,0.6112054329371817,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,CEACAM6,2945,0.0042601688001273,0.3056027164685908,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B_plasma,EGFR,2945,0.0028819028914278,0.3395585738539898,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,EPCAM,2945,0.0222740392328725,2.3769100169779285,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B_plasma,ERBB2,2945,0.0233028484726599,1.901528013582343,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,ERBB3,2945,0.0063988110812693,0.7809847198641766,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,FAP,2945,0.0038955141409143,0.4414261460101867,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,GPC3,2945,0.0019094368800242,0.2716468590831918,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B_plasma,GPNMB,2945,0.030674835407066,2.8862478777589136,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,MET,2945,0.0035269633213813,0.2716468590831918,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,MSLN,2945,0.0,0.0,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B_plasma,MUC1,2945,0.0124865316170787,1.66383701188455,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,B_plasma,PTK7,2945,0.0031781701968764,0.2716468590831918,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,ROR1,2945,0.0014591146203577,0.0679117147707979,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,SLC39A6,2945,0.0263030987947622,3.2597623089983023,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,TACSTD2,2945,0.0229672528689502,2.546689303904924,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,B_plasma,TFRC,2945,0.0301696594583158,3.463497453310696,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,CD276,238,0.0957167228730786,5.042016806722689,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,CEACAM6,238,0.0774447086478481,4.201680672268908,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Mast,EGFR,238,0.0,0.0,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,EPCAM,238,0.1348389612526452,7.142857142857143,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Mast,ERBB2,238,0.0495598296157452,2.5210084033613445,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,ERBB3,238,0.0575010521071297,3.361344537815126,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,FAP,238,0.0120739125404037,0.8403361344537815,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,GPC3,238,0.0247657579534194,1.680672268907563,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Mast,GPNMB,238,0.1125118482012708,6.302521008403361,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,MET,238,0.0119232880969007,0.4201680672268907,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,MSLN,238,0.0230079969438184,1.2605042016806722,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Mast,MUC1,238,0.0363072196976477,2.100840336134454,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Mast,PTK7,238,0.0077199289778701,0.4201680672268907,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,ROR1,238,0.0,0.0,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,SLC39A6,238,0.0956525512102271,5.46218487394958,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,TACSTD2,238,0.2129935822567018,10.92436974789916,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Mast,TFRC,238,0.0533345131313099,2.9411764705882355,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,CD276,297,0.0834858987467858,7.744107744107744,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,CEACAM6,297,0.0026759250396831,0.3367003367003367,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Keratinocyte,EGFR,297,0.089728503114848,6.397306397306397,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,EPCAM,297,0.4759698604493831,37.37373737373738,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Keratinocyte,ERBB2,297,0.2770159236509792,27.272727272727277,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,ERBB3,297,0.1985799230710424,21.21212121212121,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,FAP,297,0.0038412937812933,0.3367003367003367,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,GPC3,297,0.2161453388355396,15.151515151515152,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Keratinocyte,GPNMB,297,0.3867076526988636,27.946127946127945,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,MET,297,0.0330185007165979,2.6936026936026938,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,MSLN,297,0.0,0.0,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Keratinocyte,MUC1,297,0.2508581591776324,23.905723905723907,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Keratinocyte,PTK7,297,0.1728235045667449,16.161616161616163,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,ROR1,297,0.0,0.0,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,SLC39A6,297,1.1205595896300242,60.60606060606061,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,TACSTD2,297,2.378148807821049,100.0,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Keratinocyte,TFRC,297,0.0535978628730131,5.387205387205388,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,CD276,1680,0.2058006197214126,29.464285714285715,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,CEACAM6,1680,0.0,0.0,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_stem-like,EGFR,1680,0.2329633917127336,33.333333333333336,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,EPCAM,1680,1.4480039551144557,96.13095238095238,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_stem-like,ERBB2,1680,0.0721901405425298,10.05952380952381,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,ERBB3,1680,0.2691111042386009,38.095238095238095,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,FAP,1680,0.0,0.0,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,GPC3,1680,0.08964851832106,12.738095238095235,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_stem-like,GPNMB,1680,0.143307211853209,20.178571428571427,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,MET,1680,0.0,0.0,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,MSLN,1680,0.1404883799098787,19.58333333333333,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_stem-like,MUC1,1680,0.0508932587646302,7.083333333333333,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_stem-like,PTK7,1680,0.3027137364659991,41.54761904761905,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,ROR1,1680,0.028799450752281,3.988095238095238,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,SLC39A6,1680,0.137638969648452,18.09523809523809,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,TACSTD2,1680,0.3925116334642682,50.41666666666666,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_stem-like,TFRC,1680,0.2175555274600074,30.178571428571427,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,CD276,30,0.0,0.0,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,CEACAM6,30,0.0518315076828002,3.333333333333333,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Neutrophil,EGFR,30,0.0,0.0,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,EPCAM,30,0.0,0.0,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Neutrophil,ERBB2,30,0.0,0.0,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,ERBB3,30,0.0,0.0,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,FAP,30,0.0,0.0,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,GPC3,30,0.0,0.0,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Neutrophil,GPNMB,30,0.0,0.0,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,MET,30,0.0,0.0,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,MSLN,30,0.0,0.0,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Neutrophil,MUC1,30,0.0,0.0,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,Neutrophil,PTK7,30,0.0,0.0,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,ROR1,30,0.0,0.0,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,SLC39A6,30,0.0,0.0,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,TACSTD2,30,0.0,0.0,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,Neutrophil,TFRC,30,0.0587191780408223,3.333333333333333,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,CD276,388,0.1327063545738299,9.278350515463918,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,CEACAM6,388,0.0,0.0,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_chondroid,EGFR,388,0.0,0.0,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,EPCAM,388,0.0,0.0,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_chondroid,ERBB2,388,0.0101446340379026,2.061855670103093,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,ERBB3,388,0.0022213439044264,0.5154639175257731,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,FAP,388,0.0211936763881408,1.0309278350515465,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,GPC3,388,0.08238922074898,6.443298969072165,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_chondroid,GPNMB,388,0.0798178370465937,4.639175257731959,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,MET,388,0.0538361170857223,4.381443298969073,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,MSLN,388,0.0370822935989222,2.8350515463917527,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_chondroid,MUC1,388,0.0117959791852026,1.5463917525773196,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,author_cell_type,MBC_chondroid,PTK7,388,0.1786333248787319,11.082474226804123,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,ROR1,388,0.0,0.0,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,SLC39A6,388,0.1339328424217774,9.02061855670103,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,TACSTD2,388,0.0,0.0,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,author_cell_type,MBC_chondroid,TFRC,388,0.3890014972883401,21.649484536082475,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,CD276,85033,0.102289415685213,13.460656451024896,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,CEACAM6,85033,0.4299412874348456,26.889560523561443,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Malignant,EGFR,85033,0.0489271050620597,6.3010831089106585,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,EPCAM,85033,1.4874564574163591,89.33825691202239,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Malignant,ERBB2,85033,0.4541852393938824,37.24671598085449,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,ERBB3,85033,0.6635585110184419,65.81209648019005,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,FAP,85033,0.0011266064664468,0.1070172756459257,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,GPC3,85033,0.0775441770101722,8.753072336622253,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,compartments,Malignant,GPNMB,85033,0.0836394127205682,7.659379299801253,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,MET,85033,0.0115445848371816,1.674643961756024,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,MSLN,85033,0.0362569989154784,4.084296684816483,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Malignant,MUC1,85033,1.0543434677676604,66.68822692366493,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Malignant,PTK7,85033,0.0887503653907369,11.678995213622946,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,ROR1,85033,0.0053394616243188,0.6573918361106864,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,SLC39A6,85033,0.8765817820768597,66.79406818529277,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,TACSTD2,85033,1.0242389562377188,68.741547399245,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,compartments,Malignant,TFRC,85033,0.2141451572842803,25.279597332800208,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,CD276,15242,0.1547531448876571,14.145125311638893,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,CEACAM6,15242,0.0146698425712743,1.1612649258627477,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Stromal,EGFR,15242,0.0696388720574458,6.856055635743341,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,EPCAM,15242,0.0856689945002144,6.455845689542055,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Stromal,ERBB2,15242,0.0567255912314655,5.465162052224118,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,ERBB3,15242,0.0543967552943549,5.215850938197087,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,FAP,15242,0.2031472861227159,14.99147093557276,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,GPC3,15242,0.0669089016318712,4.586012334339325,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,compartments,Stromal,GPNMB,15242,0.1804994726263934,12.623015352315967,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,MET,15242,0.0673212826901135,6.547697152604645,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,MSLN,15242,0.0018345967508053,0.2099462012859204,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Stromal,MUC1,15242,0.0446265355610906,3.6084503346017582,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Stromal,PTK7,15242,0.1017139980743257,8.67340244062459,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,ROR1,15242,0.0135954538756914,1.305602939246818,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,SLC39A6,15242,0.1295345043153716,11.350216507020075,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,TACSTD2,15242,0.1194287119786455,7.748326991208502,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,compartments,Stromal,TFRC,15242,0.0458823455403036,4.592573153129511,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,CD276,23068,0.0579023762015509,6.1166984567366045,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,CEACAM6,23068,0.0079187835567183,0.6762614877752731,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Myeloid,EGFR,23068,0.0012189419741479,0.1213802670365874,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,EPCAM,23068,0.0195937451031378,1.5475984047164904,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Myeloid,ERBB2,23068,0.0133731411571351,1.153112536847581,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,ERBB3,23068,0.0075015970697141,0.5938963065718744,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,FAP,23068,0.0052145649479562,0.4248309346280561,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,GPC3,23068,0.0011580445883963,0.1170452574995665,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,compartments,Myeloid,GPNMB,23068,0.8878036132455389,39.12779608115138,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,MET,23068,0.0045454648610973,0.455176001387203,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,MSLN,23068,0.0069383262505311,0.5852262874978325,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Myeloid,MUC1,23068,0.0120506531468334,1.0534073174960985,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Myeloid,PTK7,23068,0.0031552522449533,0.2601005722212589,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,ROR1,23068,0.002337209005713,0.1950754291659441,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,SLC39A6,23068,0.0672905252910846,6.636899601179123,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,TACSTD2,23068,0.0364322890263507,2.761401075082365,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,compartments,Myeloid,TFRC,23068,0.1903585052291793,16.78515692734524,CD71,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,CD276,34188,0.0050198412569514,0.3363753363753364,B7-H3,pan-cancer / HCC,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,CEACAM6,34188,0.0033540089928617,0.1784251784251784,CD66c,colorectal / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Lymphoid,EGFR,34188,0.000698310365011,0.0585000585000585,EGFR,multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,EPCAM,34188,0.0126243514138815,0.7751257751257751,EpCAM,adenocarcinomas / GI,cross_cancer_or_exploratory_candidate
+Breast,compartments,Lymphoid,ERBB2,34188,0.0153067263351681,0.8541008541008541,HER2,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,ERBB3,34188,0.0064107451007786,0.3919503919503919,HER3,breast / GI,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,FAP,34188,0.0012919742379102,0.1082251082251082,FAP,tumor stroma / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,GPC3,34188,0.0011729701291723,0.0789750789750789,Glypican-3,HCC,cross_cancer_or_exploratory_candidate
+Breast,compartments,Lymphoid,GPNMB,34188,0.0090644575225703,0.6376506376506377,GPNMB,breast / colorectal and pan-cancer,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,MET,34188,0.0008404616798673,0.0614250614250614,c-MET,HCC / colorectal / multiple solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,MSLN,34188,0.0001861122204181,0.0146250146250146,Mesothelin,solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Lymphoid,MUC1,34188,0.0089085299996335,0.5382005382005381,MUC1,GI / multiple solid tumors,cross_cancer_or_exploratory_candidate
+Breast,compartments,Lymphoid,PTK7,34188,0.0032235450290358,0.1989001989001989,PTK7,breast / GI / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,ROR1,34188,0.0009682407550146,0.0585000585000585,ROR1,solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,SLC39A6,34188,0.0489422326921245,3.1473031473031474,LIV-1,breast / solid tumors,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,TACSTD2,34188,0.0086995122850296,0.6054756054756055,TROP-2,breast / colorectal / adenocarcinomas,literature_relevant_for_this_cancer
+Breast,compartments,Lymphoid,TFRC,34188,0.0728633101710077,4.577629577629578,CD71,multiple solid tumors,literature_relevant_for_this_cancer

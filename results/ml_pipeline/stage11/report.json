@@ -1,0 +1,40 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "stage": 11,
+    "stage_name": "Biological Validation",
+    "execution_time": "2026-12-03T11:31:24.535307",
+    "cancer_contexts": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "total_pair_records": 408,
+    "target_count": 17,
+    "integrated_evidence_file_found": true,
+    "string_file_found": true,
+    "pathway_file_found": true,
+    "normal_tissue_file_found": false,
+    "normal_tissue_genes_identified": 0,
+    "pathway_genes_identified": 0,
+    "limitations": [
+        "This stage validates computational evidence coverage.",
+        "It does not establish clinical efficacy or safety.",
+        "RNA co-expression does not establish surface protein co-localization.",
+        "STRING associations do not prove direct physical binding.",
+        "Normal tissue expression requires careful interpretation.",
+        "Pathway enrichment does not establish cancer-specific pathway activation.",
+        "Colorectal data are small and single-patient.",
+        "Breast data lack a normal control group.",
+        "Liver tumor and normal labels require source verification.",
+        "Experimental validation is required before selecting a therapeutic bispecific candidate."
+    ],
+    "model_training_status": "Not trained: verified clinical labels unavailable",
+    "experimental_validation_status": "Pending",
+    "outputs": [
+        "biological_pair_validation.csv",
+        "top20_biological_candidates.csv",
+        "target_evidence_gaps.csv",
+        "biological_validation_summary.csv",
+        "report.json"
+    ]
+}

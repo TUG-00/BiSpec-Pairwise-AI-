@@ -1,0 +1,16 @@
+feature,gain
+weak_preference_wins,6.335808277130127
+weak_preference_losses,5.801528453826904
+pair_expression_product,0.7584680318832397
+pair_mean_detection,0.49818092584609985
+pair_min_detection,0.41357049345970154
+pair_min_expression,0.10023308545351028
+pair_max_expression,0.0
+pair_detection_difference,0.0
+pair_expression_difference,0.0
+pair_single_positive_difference,0.0
+string_score_available,0.0
+pair_normal_mean_expression,0.0
+pair_normal_max_expression,0.0
+pair_normal_ihc_record_count,0.0
+pair_normal_expression_difference,0.0

@@ -1,0 +1,12 @@
+source,term_id,term_name,p_value,significant,query_size,term_size,intersection_size,intersection_genes,precision,recall,source_url
+KEGG,KEGG:01521,EGFR tyrosine kinase inhibitor resistance,0.00018783595163495806,True,12,80,4,,0.3333333333333333,0.05,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:05205,Proteoglycans in cancer,0.00028258322679105825,True,12,204,5,,0.4166666666666667,0.024509803921568627,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:04520,Adherens junction,0.0003434470766480379,True,12,93,4,,0.3333333333333333,0.043010752688172046,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:03272,Virion - Hepatitis viruses,0.002031019902887615,True,12,48,3,,0.25,0.0625,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:05230,Central carbon metabolism in cancer,0.006592713046131575,True,12,71,3,,0.25,0.04225352112676056,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:05223,Non-small cell lung cancer,0.007163040583458398,True,12,73,3,,0.25,0.0410958904109589,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:04012,ErbB signaling pathway,0.011269612540403172,True,12,85,3,,0.25,0.03529411764705882,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:04020,Calcium signaling pathway,0.016888640505951985,True,12,251,4,,0.3333333333333333,0.01593625498007968,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:04066,HIF-1 signaling pathway,0.024150712214833454,True,12,110,3,,0.25,0.02727272727272727,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:04010,MAPK signaling pathway,0.033356591603386526,True,12,300,4,,0.3333333333333333,0.013333333333333334,https://biit.cs.ut.ee/gprofiler/gost
+KEGG,KEGG:05206,MicroRNAs in cancer,0.04412079408745701,True,12,323,4,,0.3333333333333333,0.01238390092879257,https://biit.cs.ut.ee/gprofiler/gost

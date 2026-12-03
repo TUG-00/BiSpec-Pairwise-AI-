@@ -1,0 +1,1443 @@
+ensembl_gene_id,gene,tissue,IHC tissue name,cell_type,protein_staining_level,reliability,data_source
+ENSG00000065361,ERBB3,Adipose tissue,Adipose tissue,adipocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Adrenal gland,Adrenal gland,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Appendix,Appendix,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Appendix,Appendix,lymphoid tissue,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Bone marrow,Bone marrow,hematopoietic cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Breast,Breast,adipocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Breast,Breast,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Breast,Breast,myoepithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Bronchus,Bronchus,respiratory epithelial cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Caudate,Caudate,glial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Caudate,Caudate,neuronal cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebellum,Cerebellum,cells in granular layer,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebellum,Cerebellum,cells in molecular layer,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebellum,Cerebellum,Purkinje cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebral cortex,Cerebral cortex,endothelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebral cortex,Cerebral cortex,glial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebral cortex,Cerebral cortex,neuronal cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cerebral cortex,Cerebral cortex,neuropil,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cervix,Cervix,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Cervix,Cervix,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Colon,Colon,endothelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Colon,Colon,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Colon,Colon,peripheral nerve/ganglion,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Duodenum,Duodenum,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Endometrium,Endometrium 1,cells in endometrial stroma,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Endometrium,Endometrium 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Endometrium,Endometrium 2,cells in endometrial stroma,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Endometrium,Endometrium 2,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Epididymis,Epididymis,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Esophagus,Esophagus,squamous epithelial cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Fallopian tube,Fallopian tube,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Gallbladder,Gallbladder,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Heart muscle,Heart muscle,cardiomyocytes,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Hippocampus,Hippocampus,glial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Hippocampus,Hippocampus,neuronal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Kidney,Kidney,cells in glomeruli,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Kidney,Kidney,cells in tubules,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Liver,Liver,cholangiocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Liver,Liver,hepatocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Lung,Lung,alveolar cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Lung,Lung,macrophages,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Lymph node,Lymph node,germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Lymph node,Lymph node,non-germinal center cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Nasopharynx,Nasopharynx,respiratory epithelial cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Oral mucosa,Oral mucosa,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Ovary,Ovary,follicle cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Ovary,Ovary,ovarian stroma cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Pancreas,Pancreas,exocrine glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Pancreas,Pancreas,pancreatic endocrine cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Parathyroid gland,Parathyroid gland,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Placenta,Placenta,decidual cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Placenta,Placenta,trophoblastic cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Prostate,Prostate,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Rectum,Rectum,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Salivary gland,Salivary gland,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Seminal vesicle,Seminal vesicle,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Skeletal muscle,Skeletal muscle,myocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Skin,Skin 1,fibroblasts,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Skin,Skin 1,keratinocytes,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Skin,Skin 1,Langerhans,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Skin,Skin 1,melanocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Skin,Skin 2,epidermal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Small intestine,Small intestine,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Smooth muscle,Smooth muscle,smooth muscle cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Soft tissue,Soft tissue 1,chondrocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Soft tissue,Soft tissue 1,fibroblasts,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Soft tissue,Soft tissue 1,peripheral nerve,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Soft tissue,Soft tissue 2,fibroblasts,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Soft tissue,Soft tissue 2,peripheral nerve,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Spleen,Spleen,cells in red pulp,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Spleen,Spleen,cells in white pulp,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Stomach,Stomach 1,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Stomach,Stomach 2,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Testis,Testis,cells in seminiferous ducts,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Testis,Testis,Leydig cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Thyroid gland,Thyroid gland,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Tonsil,Tonsil,germinal center cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Tonsil,Tonsil,non-germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Tonsil,Tonsil,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Urinary bladder,Urinary bladder,urothelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000065361,ERBB3,Vagina,Vagina,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Adrenal gland,Adrenal gland,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Appendix,Appendix,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Appendix,Appendix,lymphoid tissue,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bone marrow,Bone marrow,hematopoietic cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Breast,Breast,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Breast,Breast,myoepithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bronchus,Bronchus,basal epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bronchus,Bronchus,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bronchus,Bronchus,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bronchus,Bronchus,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bronchus,Bronchus,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Bronchus,Bronchus,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Caudate,Caudate,neuronal cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebellum,Cerebellum,cells in granular layer,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebellum,Cerebellum,Purkinje cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebral cortex,Cerebral cortex,endothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebral cortex,Cerebral cortex,neuronal cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cervix,Cervix,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Cervix,Cervix,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Colon,Colon,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Colon,Colon,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Duodenum,Duodenum,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Endometrium,Endometrium 1,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Endometrium,Endometrium 2,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Epididymis,Epididymis,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Esophagus,Esophagus,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Fallopian tube,Fallopian tube,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Fallopian tube,Fallopian tube,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Fallopian tube,Fallopian tube,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Fallopian tube,Fallopian tube,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Fallopian tube,Fallopian tube,non-ciliated epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Gallbladder,Gallbladder,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Heart muscle,Heart muscle,cardiomyocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Hippocampus,Hippocampus,neuronal cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Kidney,Kidney,bowman's capsule,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Kidney,Kidney,collecting ducts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Kidney,Kidney,distal tubules,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Kidney,Kidney,proximal tubules (cell body),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Kidney,Kidney,proximal tubules (microvilli),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Liver,Liver,hepatocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Lung,Lung,alveolar cells type I,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Lung,Lung,alveolar cells type II,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Lung,Lung,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Lung,Lung,macrophages,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Lymph node,Lymph node,germinal center cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Lymph node,Lymph node,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Oral mucosa,Oral mucosa,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Ovary,Ovary,follicle cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Ovary,Ovary,ovarian stroma cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Pancreas,Pancreas,exocrine glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Pancreas,Pancreas,pancreatic endocrine cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Parathyroid gland,Parathyroid gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Placenta,Placenta,decidual cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Placenta,Placenta,trophoblastic cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Prostate,Prostate,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Rectum,Rectum,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Salivary gland,Salivary gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Seminal vesicle,Seminal vesicle,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Skin,Skin 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Skin,Skin 1,keratinocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Skin,Skin 1,Langerhans,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Skin,Skin 1,melanocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Skin,Skin 2,epidermal cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Small intestine,Small intestine,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Smooth muscle,Smooth muscle,smooth muscle cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Soft tissue,Soft tissue 2,peripheral nerve,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Stomach,Stomach 1,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Stomach,Stomach 2,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,elongated or late spermatids,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,Leydig cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,pachytene spermatocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,peritubular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,preleptotene spermatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,round or early spermatids,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,sertoli cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Testis,Testis,spermatogonia cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Thyroid gland,Thyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Tonsil,Tonsil,germinal center cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Tonsil,Tonsil,non-germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Tonsil,Tonsil,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Urinary bladder,Urinary bladder,urothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000072274,TFRC,Vagina,Vagina,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Adipose tissue,Adipose tissue,adipocytes,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Adrenal gland,Adrenal gland,glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Appendix,Appendix,glandular cells,High,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Bone marrow,Bone marrow,hematopoietic cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Breast,Breast,adipocytes,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Breast,Breast,glandular cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Breast,Breast,myoepithelial cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Bronchus,Bronchus,respiratory epithelial cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Caudate,Caudate,glial cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Caudate,Caudate,neuronal cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebellum,Cerebellum,cells in granular layer,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebellum,Cerebellum,Purkinje cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebral cortex,Cerebral cortex,neuronal cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cervix,Cervix,glandular cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Cervix,Cervix,squamous epithelial cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Colon,Colon,endothelial cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Colon,Colon,glandular cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Duodenum,Duodenum,glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Endometrium,Endometrium 1,cells in endometrial stroma,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Endometrium,Endometrium 1,glandular cells,High,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Endometrium,Endometrium 2,cells in endometrial stroma,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Endometrium,Endometrium 2,glandular cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Epididymis,Epididymis,glandular cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Esophagus,Esophagus,squamous epithelial cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Fallopian tube,Fallopian tube,glandular cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Gallbladder,Gallbladder,glandular cells,High,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Heart muscle,Heart muscle,cardiomyocytes,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Hippocampus,Hippocampus,glial cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Hippocampus,Hippocampus,neuronal cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Kidney,Kidney,cells in glomeruli,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Kidney,Kidney,cells in tubules,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Liver,Liver,cholangiocytes,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Liver,Liver,hepatocytes,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Lung,Lung,alveolar cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Lung,Lung,macrophages,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Lymph node,Lymph node,germinal center cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Lymph node,Lymph node,non-germinal center cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Nasopharynx,Nasopharynx,respiratory epithelial cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Oral mucosa,Oral mucosa,squamous epithelial cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Ovary,Ovary,follicle cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Ovary,Ovary,ovarian stroma cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Pancreas,Pancreas,exocrine glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Pancreas,Pancreas,pancreatic endocrine cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Parathyroid gland,Parathyroid gland,glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Placenta,Placenta,decidual cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Placenta,Placenta,trophoblastic cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Prostate,Prostate,glandular cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Rectum,Rectum,glandular cells,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Salivary gland,Salivary gland,glandular cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Seminal vesicle,Seminal vesicle,glandular cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Skeletal muscle,Skeletal muscle,myocytes,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Skin,Skin 1,fibroblasts,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Skin,Skin 1,keratinocytes,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Skin,Skin 1,Langerhans,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Skin,Skin 1,melanocytes,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Skin,Skin 2,epidermal cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Small intestine,Small intestine,glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Smooth muscle,Smooth muscle,smooth muscle cells,High,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Soft tissue,Soft tissue 1,chondrocytes,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Spleen,Spleen,cells in red pulp,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Spleen,Spleen,cells in white pulp,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Stomach,Stomach 1,glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Stomach,Stomach 2,glandular cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Testis,Testis,cells in seminiferous ducts,Medium,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Testis,Testis,Leydig cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Thyroid gland,Thyroid gland,glandular cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Tonsil,Tonsil,germinal center cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Tonsil,Tonsil,non-germinal center cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Tonsil,Tonsil,squamous epithelial cells,Not detected,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Urinary bladder,Urinary bladder,urothelial cells,High,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000078098,FAP,Vagina,Vagina,squamous epithelial cells,Low,Uncertain,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Adrenal gland,Adrenal gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Appendix,Appendix,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Appendix,Appendix,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Appendix,Appendix,enterocytes - Microvilli,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Appendix,Appendix,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Appendix,Appendix,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Appendix,Appendix,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Bone marrow,Bone marrow,hematopoietic cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Breast,Breast,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Breast,Breast,myoepithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Bronchus,Bronchus,respiratory epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cervix,Cervix,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Cervix,Cervix,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,enterocytes - Microvilli,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Colon,Colon,mucosal lymphoid cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Duodenum,Duodenum,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Duodenum,Duodenum,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Duodenum,Duodenum,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Duodenum,Duodenum,glands of Brunner,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Duodenum,Duodenum,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Duodenum,Duodenum,paneth cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Endometrium,Endometrium 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Endometrium,Endometrium 2,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Epididymis,Epididymis,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Esophagus,Esophagus,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Fallopian tube,Fallopian tube,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Gallbladder,Gallbladder,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Kidney,Kidney,cells in tubules,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Liver,Liver,hepatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Lung,Lung,alveolar cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Lung,Lung,macrophages,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Lymph node,Lymph node,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Lymph node,Lymph node,non-germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Nasopharynx,Nasopharynx,respiratory epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Oral mucosa,Oral mucosa,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Ovary,Ovary,ovarian stroma cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Pancreas,Pancreas,exocrine glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Pancreas,Pancreas,pancreatic endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Parathyroid gland,Parathyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Placenta,Placenta,decidual cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Placenta,Placenta,trophoblastic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Prostate,Prostate,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,enterocytes - Microvilli,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Rectum,Rectum,mucosal lymphoid cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Salivary gland,Salivary gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Seminal vesicle,Seminal vesicle,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Skin,Skin 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Skin,Skin 1,keratinocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Skin,Skin 1,Langerhans,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Skin,Skin 1,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Skin,Skin 2,epidermal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Small intestine,Small intestine,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Small intestine,Small intestine,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Small intestine,Small intestine,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Small intestine,Small intestine,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Small intestine,Small intestine,paneth cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Soft tissue,Soft tissue 1,chondrocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Spleen,Spleen,cells in red pulp,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Stomach,Stomach 1,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Stomach,Stomach 2,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Testis,Testis,cells in seminiferous ducts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Testis,Testis,Leydig cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Thyroid gland,Thyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Tonsil,Tonsil,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Tonsil,Tonsil,non-germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Tonsil,Tonsil,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Urinary bladder,Urinary bladder,urothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000086548,CEACAM6,Vagina,Vagina,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Adrenal gland,Adrenal gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Appendix,Appendix,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Appendix,Appendix,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Appendix,Appendix,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Appendix,Appendix,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Appendix,Appendix,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Appendix,Appendix,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bone marrow,Bone marrow,hematopoietic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Breast,Breast,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Breast,Breast,myoepithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bronchus,Bronchus,basal epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bronchus,Bronchus,cilia axoneme,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bronchus,Bronchus,cilia tip,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bronchus,Bronchus,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bronchus,Bronchus,ciliated cells (cytoplasm/nucleus),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Bronchus,Bronchus,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cervix,Cervix,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Cervix,Cervix,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,endocrine cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Colon,Colon,mucosal lymphoid cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Duodenum,Duodenum,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Duodenum,Duodenum,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Duodenum,Duodenum,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Duodenum,Duodenum,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Duodenum,Duodenum,paneth cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Endometrium,Endometrium 1,cells in endometrial stroma,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Endometrium,Endometrium 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Endometrium,Endometrium 2,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Epididymis,Epididymis,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Esophagus,Esophagus,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Fallopian tube,Fallopian tube,cilia axoneme,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Fallopian tube,Fallopian tube,cilia tip,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Fallopian tube,Fallopian tube,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Fallopian tube,Fallopian tube,ciliated cells (cytoplasm/nucleus),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Fallopian tube,Fallopian tube,non-ciliated epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Gallbladder,Gallbladder,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Kidney,Kidney,cells in tubules,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Liver,Liver,hepatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Lung,Lung,alveolar cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Lung,Lung,macrophages,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Lymph node,Lymph node,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Lymph node,Lymph node,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Nasopharynx,Nasopharynx,basal epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Nasopharynx,Nasopharynx,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Nasopharynx,Nasopharynx,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Nasopharynx,Nasopharynx,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Nasopharynx,Nasopharynx,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Nasopharynx,Nasopharynx,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Oral mucosa,Oral mucosa,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Ovary,Ovary,follicle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Ovary,Ovary,ovarian stroma cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Pancreas,Pancreas,exocrine glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Pancreas,Pancreas,pancreatic endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Parathyroid gland,Parathyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Placenta,Placenta,cytotrophoblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Placenta,Placenta,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Placenta,Placenta,hofbauer cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Placenta,Placenta,syncytiotrophoblasts - cell body,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Placenta,Placenta,syncytiotrophoblasts - microvilli,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Prostate,Prostate,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,mucosal lymphoid cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Rectum,Rectum,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Salivary gland,Salivary gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Seminal vesicle,Seminal vesicle,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Skin,Skin 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Skin,Skin 1,keratinocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Skin,Skin 1,Langerhans,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Skin,Skin 1,melanocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Skin,Skin 2,epidermal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Small intestine,Small intestine,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Small intestine,Small intestine,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Small intestine,Small intestine,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Small intestine,Small intestine,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Small intestine,Small intestine,paneth cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Stomach,Stomach 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Stomach,Stomach 2,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Testis,Testis,cells in seminiferous ducts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Testis,Testis,Leydig cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Thyroid gland,Thyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Tonsil,Tonsil,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Tonsil,Tonsil,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Tonsil,Tonsil,squamous epithelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Urinary bladder,Urinary bladder,urothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000102854,MSLN,Vagina,Vagina,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Adipose tissue,Adipose tissue,adipocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Adrenal gland,Adrenal gland,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Appendix,Appendix,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Appendix,Appendix,lymphoid tissue,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Bone marrow,Bone marrow,hematopoietic cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Breast,Breast,adipocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Breast,Breast,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Breast,Breast,myoepithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Bronchus,Bronchus,respiratory epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Caudate,Caudate,glial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Caudate,Caudate,neuronal cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebellum,Cerebellum,cells in granular layer,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebral cortex,Cerebral cortex,glial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cerebral cortex,Cerebral cortex,neuropil,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cervix,Cervix,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Cervix,Cervix,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Colon,Colon,endothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Colon,Colon,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Colon,Colon,peripheral nerve/ganglion,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Duodenum,Duodenum,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Endometrium,Endometrium 1,cells in endometrial stroma,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Endometrium,Endometrium 1,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Endometrium,Endometrium 2,cells in endometrial stroma,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Endometrium,Endometrium 2,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Epididymis,Epididymis,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Esophagus,Esophagus,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Fallopian tube,Fallopian tube,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Gallbladder,Gallbladder,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Hippocampus,Hippocampus,glial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Kidney,Kidney,cells in tubules,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Liver,Liver,cholangiocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Liver,Liver,hepatocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Lung,Lung,alveolar cells type I,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Lung,Lung,alveolar cells type II,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Lung,Lung,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Lung,Lung,macrophages,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Lymph node,Lymph node,germinal center cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Lymph node,Lymph node,non-germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Nasopharynx,Nasopharynx,respiratory epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Oral mucosa,Oral mucosa,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Ovary,Ovary,ovarian stroma cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Pancreas,Pancreas,exocrine glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Pancreas,Pancreas,pancreatic endocrine cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Parathyroid gland,Parathyroid gland,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Placenta,Placenta,decidual cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Placenta,Placenta,trophoblastic cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Prostate,Prostate,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Rectum,Rectum,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Salivary gland,Salivary gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Seminal vesicle,Seminal vesicle,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,cells in basal layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,cells in spinous layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,fibrohistiocytic cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,hair follicles,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,melanocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 1,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,cells in basal layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,cells in spinous layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,endothelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,fibrohistiocytic cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,melanocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,sebaceous glands,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Skin,Skin 2,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Small intestine,Small intestine,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Soft tissue,Soft tissue 1,chondrocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Soft tissue,Soft tissue 1,fibroblasts,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Soft tissue,Soft tissue 1,peripheral nerve,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Soft tissue,Soft tissue 2,fibroblasts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Soft tissue,Soft tissue 2,peripheral nerve,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Spleen,Spleen,cells in red pulp,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Stomach,Stomach 1,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Stomach,Stomach 2,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Testis,Testis,cells in seminiferous ducts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Testis,Testis,Leydig cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Thyroid gland,Thyroid gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Tonsil,Tonsil,germinal center cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Tonsil,Tonsil,non-germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Tonsil,Tonsil,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Urinary bladder,Urinary bladder,urothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000103855,CD276,Vagina,Vagina,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Adipose tissue,Adipose tissue,adipocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Adrenal gland,Adrenal gland,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Appendix,Appendix,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Appendix,Appendix,lymphoid tissue,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Bone marrow,Bone marrow,hematopoietic cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Breast,Breast,adipocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Breast,Breast,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Breast,Breast,myoepithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Bronchus,Bronchus,respiratory epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Caudate,Caudate,glial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Caudate,Caudate,neuronal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebellum,Cerebellum,cells in granular layer,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebellum,Cerebellum,cells in molecular layer,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebellum,Cerebellum,Purkinje cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebral cortex,Cerebral cortex,neuronal cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cerebral cortex,Cerebral cortex,neuropil,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cervix,Cervix,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Cervix,Cervix,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Colon,Colon,endothelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Colon,Colon,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Colon,Colon,peripheral nerve/ganglion,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Duodenum,Duodenum,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Endometrium,Endometrium 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Endometrium,Endometrium 2,cells in endometrial stroma,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Endometrium,Endometrium 2,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Epididymis,Epididymis,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Esophagus,Esophagus,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Fallopian tube,Fallopian tube,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Gallbladder,Gallbladder,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Heart muscle,Heart muscle,cardiomyocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Hippocampus,Hippocampus,glial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Hippocampus,Hippocampus,neuronal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Kidney,Kidney,cells in glomeruli,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Kidney,Kidney,cells in tubules,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Liver,Liver,cholangiocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Liver,Liver,hepatocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Lung,Lung,alveolar cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Lung,Lung,macrophages,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Lymph node,Lymph node,germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Lymph node,Lymph node,non-germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Nasopharynx,Nasopharynx,respiratory epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Oral mucosa,Oral mucosa,squamous epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Ovary,Ovary,ovarian stroma cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Pancreas,Pancreas,exocrine glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Pancreas,Pancreas,pancreatic endocrine cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Parathyroid gland,Parathyroid gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Placenta,Placenta,decidual cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Placenta,Placenta,trophoblastic cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Prostate,Prostate,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Rectum,Rectum,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Salivary gland,Salivary gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Seminal vesicle,Seminal vesicle,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Skeletal muscle,Skeletal muscle,myocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Skin,Skin 1,fibroblasts,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Skin,Skin 1,keratinocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Skin,Skin 1,Langerhans,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Skin,Skin 1,melanocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Skin,Skin 2,epidermal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Small intestine,Small intestine,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Smooth muscle,Smooth muscle,smooth muscle cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Soft tissue,Soft tissue 1,chondrocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Soft tissue,Soft tissue 1,peripheral nerve,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Soft tissue,Soft tissue 2,fibroblasts,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Soft tissue,Soft tissue 2,peripheral nerve,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Spleen,Spleen,cells in red pulp,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Spleen,Spleen,cells in white pulp,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Stomach,Stomach 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Stomach,Stomach 2,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Testis,Testis,cells in seminiferous ducts,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Testis,Testis,Leydig cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Thyroid gland,Thyroid gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Tonsil,Tonsil,germinal center cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Tonsil,Tonsil,non-germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Tonsil,Tonsil,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Urinary bladder,Urinary bladder,urothelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000105976,MET,Vagina,Vagina,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Adipose tissue,Adipose tissue,adipocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Adrenal gland,Adrenal gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Appendix,Appendix,glandular cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Appendix,Appendix,lymphoid tissue,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Bone marrow,Bone marrow,hematopoietic cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Breast,Breast,adipocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Breast,Breast,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Breast,Breast,myoepithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Bronchus,Bronchus,respiratory epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Caudate,Caudate,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Caudate,Caudate,neuronal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebellum,Cerebellum,cells in granular layer,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebellum,Cerebellum,Purkinje cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebral cortex,Cerebral cortex,neuronal cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cervix,Cervix,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Cervix,Cervix,squamous epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Colon,Colon,endothelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Colon,Colon,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Duodenum,Duodenum,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Endometrium,Endometrium 1,cells in endometrial stroma,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Endometrium,Endometrium 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Endometrium,Endometrium 2,cells in endometrial stroma,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Endometrium,Endometrium 2,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Epididymis,Epididymis,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Esophagus,Esophagus,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Fallopian tube,Fallopian tube,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Gallbladder,Gallbladder,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Hippocampus,Hippocampus,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Hippocampus,Hippocampus,neuronal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Kidney,Kidney,cells in glomeruli,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Kidney,Kidney,cells in tubules,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Liver,Liver,cholangiocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Liver,Liver,hepatocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Lung,Lung,alveolar cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Lung,Lung,macrophages,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Lymph node,Lymph node,germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Lymph node,Lymph node,non-germinal center cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Nasopharynx,Nasopharynx,respiratory epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Oral mucosa,Oral mucosa,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Ovary,Ovary,ovarian stroma cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Pancreas,Pancreas,exocrine glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Pancreas,Pancreas,pancreatic endocrine cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Parathyroid gland,Parathyroid gland,glandular cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Placenta,Placenta,trophoblastic cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Prostate,Prostate,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Rectum,Rectum,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Salivary gland,Salivary gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Seminal vesicle,Seminal vesicle,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Skin,Skin 1,fibroblasts,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Skin,Skin 1,keratinocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Skin,Skin 1,Langerhans,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Skin,Skin 1,melanocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Skin,Skin 2,epidermal cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Small intestine,Small intestine,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Soft tissue,Soft tissue 1,fibroblasts,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Spleen,Spleen,cells in red pulp,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Spleen,Spleen,cells in white pulp,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Stomach,Stomach 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Stomach,Stomach 2,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,elongated or late spermatids,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,Leydig cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,pachytene spermatocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,peritubular cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,preleptotene spermatocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,round or early spermatids,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,sertoli cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Testis,Testis,spermatogonia cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Thyroid gland,Thyroid gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Tonsil,Tonsil,germinal center cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Tonsil,Tonsil,non-germinal center cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Tonsil,Tonsil,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Urinary bladder,Urinary bladder,urothelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000112655,PTK7,Vagina,Vagina,squamous epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Adrenal gland,Adrenal gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Appendix,Appendix,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Appendix,Appendix,enterocytes,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Appendix,Appendix,enterocytes - Microvilli,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Appendix,Appendix,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Appendix,Appendix,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Appendix,Appendix,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Bone marrow,Bone marrow,hematopoietic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Breast,Breast,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Breast,Breast,myoepithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Bronchus,Bronchus,respiratory epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cervix,Cervix,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Cervix,Cervix,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,enterocytes,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,enterocytes - Microvilli,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,mucosal lymphoid cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Colon,Colon,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Duodenum,Duodenum,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Duodenum,Duodenum,enterocytes,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Duodenum,Duodenum,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Duodenum,Duodenum,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Duodenum,Duodenum,paneth cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Endometrium,Endometrium 1,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Endometrium,Endometrium 2,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Epididymis,Epididymis,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Esophagus,Esophagus,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Fallopian tube,Fallopian tube,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Gallbladder,Gallbladder,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Kidney,Kidney,bowman's capsule,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Kidney,Kidney,collecting ducts,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Kidney,Kidney,distal tubules,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Kidney,Kidney,proximal tubules (cell body),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Kidney,Kidney,proximal tubules (microvilli),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Liver,Liver,hepatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Lung,Lung,alveolar cells type I,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Lung,Lung,alveolar cells type II,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Lung,Lung,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Lung,Lung,macrophages,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Lymph node,Lymph node,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Lymph node,Lymph node,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Nasopharynx,Nasopharynx,respiratory epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Oral mucosa,Oral mucosa,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Ovary,Ovary,follicle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Ovary,Ovary,ovarian stroma cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Pancreas,Pancreas,exocrine glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Pancreas,Pancreas,pancreatic endocrine cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Parathyroid gland,Parathyroid gland,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Placenta,Placenta,decidual cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Placenta,Placenta,trophoblastic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Prostate,Prostate,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,enterocytes,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,enterocytes - Microvilli,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,mucosal lymphoid cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Rectum,Rectum,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Salivary gland,Salivary gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Seminal vesicle,Seminal vesicle,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,cells in basal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,cells in spinous layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,fibrohistiocytic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,hair follicles,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 1,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,cells in basal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,cells in spinous layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,fibrohistiocytic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Skin,Skin 2,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Small intestine,Small intestine,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Small intestine,Small intestine,enterocytes,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Small intestine,Small intestine,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Small intestine,Small intestine,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Small intestine,Small intestine,paneth cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Soft tissue,Soft tissue 1,chondrocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Soft tissue,Soft tissue 2,chondrocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Stomach,Stomach 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Stomach,Stomach 2,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,elongated or late spermatids,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,Leydig cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,pachytene spermatocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,peritubular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,preleptotene spermatocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,round or early spermatids,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,sertoli cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Testis,Testis,spermatogonia cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Thyroid gland,Thyroid gland,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Tonsil,Tonsil,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Tonsil,Tonsil,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Tonsil,Tonsil,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Urinary bladder,Urinary bladder,urothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000119888,EPCAM,Vagina,Vagina,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Adipose tissue,Adipose tissue,adipocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Adrenal gland,Adrenal gland,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Appendix,Appendix,glandular cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Appendix,Appendix,lymphoid tissue,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bone marrow,Bone marrow,hematopoietic cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Breast,Breast,adipocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Breast,Breast,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Breast,Breast,myoepithelial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bronchus,Bronchus,basal epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bronchus,Bronchus,cilia axoneme,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bronchus,Bronchus,cilia tip,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bronchus,Bronchus,ciliary rootlet,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bronchus,Bronchus,ciliated cells (cytoplasm/nucleus),Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Bronchus,Bronchus,goblet cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Caudate,Caudate,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Caudate,Caudate,neuronal cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebellum,Cerebellum,cells in granular layer,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebellum,Cerebellum,Purkinje cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebral cortex,Cerebral cortex,neuronal cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cerebral cortex,Cerebral cortex,neuropil,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cervix,Cervix,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Cervix,Cervix,squamous epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Colon,Colon,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Duodenum,Duodenum,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Endometrium,Endometrium 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Endometrium,Endometrium 2,cells in endometrial stroma,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Endometrium,Endometrium 2,glandular cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Epididymis,Epididymis,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Esophagus,Esophagus,squamous epithelial cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Fallopian tube,Fallopian tube,cilia axoneme,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Fallopian tube,Fallopian tube,cilia tip,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Fallopian tube,Fallopian tube,ciliary rootlet,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Fallopian tube,Fallopian tube,ciliated cells (cytoplasm/nucleus),Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Fallopian tube,Fallopian tube,non-ciliated epithelial cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Gallbladder,Gallbladder,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Heart muscle,Heart muscle,cardiomyocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Hippocampus,Hippocampus,glial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Hippocampus,Hippocampus,neuronal cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Kidney,Kidney,cells in glomeruli,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Kidney,Kidney,cells in tubules,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Liver,Liver,cholangiocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Liver,Liver,hepatocytes,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Lung,Lung,alveolar cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Lung,Lung,macrophages,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Lymph node,Lymph node,germinal center cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Lymph node,Lymph node,non-germinal center cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Nasopharynx,Nasopharynx,basal epithelial cells,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Nasopharynx,Nasopharynx,cilia axoneme,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Nasopharynx,Nasopharynx,cilia tip,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Nasopharynx,Nasopharynx,ciliary rootlet,High,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Nasopharynx,Nasopharynx,ciliated cells (cytoplasm/nucleus),Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Nasopharynx,Nasopharynx,goblet cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Oral mucosa,Oral mucosa,squamous epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Ovary,Ovary,follicle cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Ovary,Ovary,ovarian stroma cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Pancreas,Pancreas,exocrine glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Pancreas,Pancreas,pancreatic endocrine cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Parathyroid gland,Parathyroid gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Placenta,Placenta,trophoblastic cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Prostate,Prostate,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Rectum,Rectum,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Salivary gland,Salivary gland,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Seminal vesicle,Seminal vesicle,glandular cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Skin,Skin 1,fibroblasts,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Skin,Skin 1,keratinocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Skin,Skin 1,Langerhans,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Skin,Skin 1,melanocytes,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Skin,Skin 2,epidermal cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Small intestine,Small intestine,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Smooth muscle,Smooth muscle,smooth muscle cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Soft tissue,Soft tissue 1,fibroblasts,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Soft tissue,Soft tissue 1,peripheral nerve,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Soft tissue,Soft tissue 2,fibroblasts,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Spleen,Spleen,cells in red pulp,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Spleen,Spleen,cells in white pulp,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Stomach,Stomach 1,glandular cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Stomach,Stomach 2,glandular cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Testis,Testis,cells in seminiferous ducts,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Testis,Testis,Leydig cells,Medium,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Thyroid gland,Thyroid gland,glandular cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Tonsil,Tonsil,germinal center cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Tonsil,Tonsil,non-germinal center cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Tonsil,Tonsil,squamous epithelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Urinary bladder,Urinary bladder,urothelial cells,Low,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141424,SLC39A6,Vagina,Vagina,squamous epithelial cells,Not detected,Approved,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Adrenal gland,Adrenal gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Appendix,Appendix,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Appendix,Appendix,lymphoid tissue,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bone marrow,Bone marrow,hematopoietic cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Breast,Breast,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Breast,Breast,myoepithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bronchus,Bronchus,basal epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bronchus,Bronchus,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bronchus,Bronchus,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bronchus,Bronchus,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bronchus,Bronchus,ciliated cells (cytoplasm/nucleus),Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Bronchus,Bronchus,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cervix,Cervix,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Cervix,Cervix,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Colon,Colon,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Colon,Colon,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Duodenum,Duodenum,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Endometrium,Endometrium 1,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Endometrium,Endometrium 2,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Epididymis,Epididymis,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Esophagus,Esophagus,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Fallopian tube,Fallopian tube,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Fallopian tube,Fallopian tube,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Fallopian tube,Fallopian tube,ciliary rootlet,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Fallopian tube,Fallopian tube,ciliated cells (cytoplasm/nucleus),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Fallopian tube,Fallopian tube,non-ciliated epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Gallbladder,Gallbladder,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Heart muscle,Heart muscle,cardiomyocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Kidney,Kidney,bowman's capsule,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Kidney,Kidney,collecting ducts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Kidney,Kidney,distal tubules,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Kidney,Kidney,proximal tubules (cell body),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Kidney,Kidney,proximal tubules (microvilli),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Liver,Liver,hepatocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Lung,Lung,alveolar cells type I,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Lung,Lung,alveolar cells type II,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Lung,Lung,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Lung,Lung,macrophages,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Lymph node,Lymph node,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Lymph node,Lymph node,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Nasopharynx,Nasopharynx,basal epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Nasopharynx,Nasopharynx,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Nasopharynx,Nasopharynx,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Nasopharynx,Nasopharynx,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Nasopharynx,Nasopharynx,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Nasopharynx,Nasopharynx,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Oral mucosa,Oral mucosa,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Ovary,Ovary,follicle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Ovary,Ovary,ovarian stroma cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Pancreas,Pancreas,exocrine glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Pancreas,Pancreas,pancreatic endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Parathyroid gland,Parathyroid gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Placenta,Placenta,decidual cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Placenta,Placenta,trophoblastic cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Prostate,Prostate,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Rectum,Rectum,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Salivary gland,Salivary gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Seminal vesicle,Seminal vesicle,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skeletal muscle,Skeletal muscle,myocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,cells in basal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,cells in granular layer,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,cells in spinous layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,eccrine glands,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,fibrohistiocytic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,hair follicles,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 1,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,cells in basal layer,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,cells in granular layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,cells in spinous layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,fibrohistiocytic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,langerhans cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Skin,Skin 2,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Small intestine,Small intestine,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Soft tissue,Soft tissue 2,chondrocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Stomach,Stomach 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Stomach,Stomach 2,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,elongated or late spermatids,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,Leydig cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,pachytene spermatocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,peritubular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,preleptotene spermatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,round or early spermatids,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,sertoli cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Testis,Testis,spermatogonia cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Thyroid gland,Thyroid gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Tonsil,Tonsil,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Tonsil,Tonsil,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Tonsil,Tonsil,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Urinary bladder,Urinary bladder,urothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000141736,ERBB2,Vagina,Vagina,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Adipose tissue,Adipose tissue,adipocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Adrenal gland,Adrenal gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Appendix,Appendix,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Appendix,Appendix,lymphoid tissue,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bone marrow,Bone marrow,hematopoietic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Breast,Breast,adipocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Breast,Breast,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Breast,Breast,myoepithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bronchus,Bronchus,basal epithelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bronchus,Bronchus,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bronchus,Bronchus,cilia tip,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bronchus,Bronchus,ciliary rootlet,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bronchus,Bronchus,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Bronchus,Bronchus,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Caudate,Caudate,glial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cervix,Cervix,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Cervix,Cervix,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Colon,Colon,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Duodenum,Duodenum,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Endometrium,Endometrium 1,cells in endometrial stroma,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Endometrium,Endometrium 1,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Endometrium,Endometrium 2,cells in endometrial stroma,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Endometrium,Endometrium 2,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Epididymis,Epididymis,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Esophagus,Esophagus,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Fallopian tube,Fallopian tube,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Fallopian tube,Fallopian tube,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Fallopian tube,Fallopian tube,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Fallopian tube,Fallopian tube,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Fallopian tube,Fallopian tube,non-ciliated epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Gallbladder,Gallbladder,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Heart muscle,Heart muscle,cardiomyocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Kidney,Kidney,bowman's capsule,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Kidney,Kidney,collecting ducts,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Kidney,Kidney,distal tubules,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Kidney,Kidney,proximal tubules (cell body),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Kidney,Kidney,proximal tubules (microvilli),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Liver,Liver,cholangiocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Liver,Liver,hepatocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Lung,Lung,alveolar cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Lung,Lung,macrophages,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Lymph node,Lymph node,germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Lymph node,Lymph node,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Nasopharynx,Nasopharynx,basal epithelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Nasopharynx,Nasopharynx,cilia axoneme,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Nasopharynx,Nasopharynx,cilia tip,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Nasopharynx,Nasopharynx,ciliary rootlet,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Nasopharynx,Nasopharynx,ciliated cells (cytoplasm/nucleus),Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Nasopharynx,Nasopharynx,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Oral mucosa,Oral mucosa,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Ovary,Ovary,follicle cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Ovary,Ovary,ovarian stroma cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Pancreas,Pancreas,exocrine glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Pancreas,Pancreas,pancreatic endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Parathyroid gland,Parathyroid gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Placenta,Placenta,cytotrophoblasts,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Placenta,Placenta,decidual cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Placenta,Placenta,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Placenta,Placenta,hofbauer cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Placenta,Placenta,syncytiotrophoblasts - cell body,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Placenta,Placenta,syncytiotrophoblasts - microvilli,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Prostate,Prostate,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Rectum,Rectum,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Salivary gland,Salivary gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Seminal vesicle,Seminal vesicle,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skeletal muscle,Skeletal muscle,myocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,cells in basal layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,cells in spinous layer,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,fibrohistiocytic cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 1,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,cells in basal layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,cells in spinous layer,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,fibrohistiocytic cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Skin,Skin 2,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Small intestine,Small intestine,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Smooth muscle,Smooth muscle,smooth muscle cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Soft tissue,Soft tissue 1,fibroblasts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Soft tissue,Soft tissue 1,peripheral nerve,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Soft tissue,Soft tissue 2,peripheral nerve,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Stomach,Stomach 1,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Stomach,Stomach 2,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,elongated or late spermatids,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,Leydig cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,pachytene spermatocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,peritubular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,preleptotene spermatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,round or early spermatids,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,sertoli cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Testis,Testis,spermatogonia cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Thyroid gland,Thyroid gland,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Tonsil,Tonsil,germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Tonsil,Tonsil,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Tonsil,Tonsil,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Urinary bladder,Urinary bladder,urothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000146648,EGFR,Vagina,Vagina,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Adrenal gland,Adrenal gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Appendix,Appendix,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Appendix,Appendix,lymphoid tissue,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Bone marrow,Bone marrow,hematopoietic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Breast,Breast,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Breast,Breast,myoepithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Bronchus,Bronchus,respiratory epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cervix,Cervix,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Cervix,Cervix,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Colon,Colon,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Duodenum,Duodenum,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Endometrium,Endometrium 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Endometrium,Endometrium 2,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Epididymis,Epididymis,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Esophagus,Esophagus,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Fallopian tube,Fallopian tube,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Gallbladder,Gallbladder,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Kidney,Kidney,bowman's capsule,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Kidney,Kidney,collecting ducts,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Kidney,Kidney,distal tubules,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Kidney,Kidney,proximal tubules (cell body),Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Kidney,Kidney,proximal tubules (microvilli),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Liver,Liver,hepatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Lung,Lung,alveolar cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Lung,Lung,macrophages,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Lymph node,Lymph node,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Lymph node,Lymph node,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Nasopharynx,Nasopharynx,respiratory epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Oral mucosa,Oral mucosa,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Ovary,Ovary,ovarian stroma cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Pancreas,Pancreas,exocrine glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Parathyroid gland,Parathyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Placenta,Placenta,trophoblastic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Prostate,Prostate,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Rectum,Rectum,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Salivary gland,Salivary gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Seminal vesicle,Seminal vesicle,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,arrector pili muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,cells in basal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,cells in granular layer,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,cells in spinous layer,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,endothelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,fibrohistiocytic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,hair follicles,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 1,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,cells in basal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,cells in corneal layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,cells in granular layer,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,cells in spinous layer,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,endothelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,extracellular matrix,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,fibrohistiocytic cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,hair follicles,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,langerhans cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,lymphocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,melanocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Skin,Skin 2,vascular mural cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Small intestine,Small intestine,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Soft tissue,Soft tissue 1,chondrocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Soft tissue,Soft tissue 1,fibroblasts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Stomach,Stomach 1,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Stomach,Stomach 2,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Testis,Testis,cells in seminiferous ducts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Testis,Testis,Leydig cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Thyroid gland,Thyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Tonsil,Tonsil,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Tonsil,Tonsil,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Tonsil,Tonsil,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Urinary bladder,Urinary bladder,urothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000184292,TACSTD2,Vagina,Vagina,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Adipose tissue,Adipose tissue,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Adrenal gland,Adrenal gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Appendix,Appendix,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Appendix,Appendix,enterocytes,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Appendix,Appendix,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Appendix,Appendix,goblet cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Appendix,Appendix,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Bone marrow,Bone marrow,hematopoietic cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Breast,Breast,adipocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Breast,Breast,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Breast,Breast,myoepithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Bronchus,Bronchus,respiratory epithelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Caudate,Caudate,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Caudate,Caudate,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebellum,Cerebellum,cells in granular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebellum,Cerebellum,cells in molecular layer,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebellum,Cerebellum,Purkinje cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebral cortex,Cerebral cortex,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebral cortex,Cerebral cortex,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebral cortex,Cerebral cortex,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cerebral cortex,Cerebral cortex,neuropil,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cervix,Cervix,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Cervix,Cervix,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,enterocytes,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,enterocytes - Gradient,Descending,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,mucosal lymphoid cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Colon,Colon,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Duodenum,Duodenum,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Duodenum,Duodenum,enterocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Duodenum,Duodenum,enterocytes - Gradient,Descending,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Duodenum,Duodenum,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Duodenum,Duodenum,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Duodenum,Duodenum,paneth cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Endometrium,Endometrium 1,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Endometrium,Endometrium 1,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Endometrium,Endometrium 2,cells in endometrial stroma,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Endometrium,Endometrium 2,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Epididymis,Epididymis,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Esophagus,Esophagus,squamous epithelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Fallopian tube,Fallopian tube,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Gallbladder,Gallbladder,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Heart muscle,Heart muscle,cardiomyocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Hippocampus,Hippocampus,glial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Hippocampus,Hippocampus,neuronal cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Kidney,Kidney,bowman's capsule,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Kidney,Kidney,cells in glomeruli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Kidney,Kidney,collecting ducts,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Kidney,Kidney,distal tubules,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Kidney,Kidney,proximal tubules (cell body),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Kidney,Kidney,proximal tubules (microvilli),Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Liver,Liver,cholangiocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Liver,Liver,hepatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Lung,Lung,alveolar cells type I,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Lung,Lung,alveolar cells type II,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Lung,Lung,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Lung,Lung,macrophages,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Lymph node,Lymph node,germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Lymph node,Lymph node,non-germinal center cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Nasopharynx,Nasopharynx,respiratory epithelial cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Oral mucosa,Oral mucosa,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Ovary,Ovary,follicle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Ovary,Ovary,ovarian stroma cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Pancreas,Pancreas,exocrine glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Pancreas,Pancreas,pancreatic endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Parathyroid gland,Parathyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Placenta,Placenta,cytotrophoblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Placenta,Placenta,decidual cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Placenta,Placenta,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Placenta,Placenta,syncytiotrophoblasts - cell body,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Placenta,Placenta,syncytiotrophoblasts - microvilli,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Prostate,Prostate,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,endocrine cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,endothelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,enterocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,goblet cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,mucosal lymphoid cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Rectum,Rectum,peripheral nerve/ganglion,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Salivary gland,Salivary gland,glandular cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Seminal vesicle,Seminal vesicle,glandular cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Skeletal muscle,Skeletal muscle,myocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Skin,Skin 1,fibroblasts,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Skin,Skin 1,keratinocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Skin,Skin 1,Langerhans,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Skin,Skin 1,melanocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Skin,Skin 2,epidermal cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Small intestine,Small intestine,endocrine cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Small intestine,Small intestine,enterocytes,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Small intestine,Small intestine,enterocytes - Gradient,Descending,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Small intestine,Small intestine,enterocytes - Microvilli,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Small intestine,Small intestine,goblet cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Small intestine,Small intestine,paneth cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Smooth muscle,Smooth muscle,smooth muscle cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Soft tissue,Soft tissue 1,chondrocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Soft tissue,Soft tissue 1,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Soft tissue,Soft tissue 1,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Soft tissue,Soft tissue 2,fibroblasts,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Soft tissue,Soft tissue 2,peripheral nerve,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Spleen,Spleen,cells in red pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Spleen,Spleen,cells in white pulp,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Stomach,Stomach 1,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Stomach,Stomach 2,glandular cells,High,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,elongated or late spermatids,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,Leydig cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,pachytene spermatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,peritubular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,preleptotene spermatocytes,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,round or early spermatids,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,sertoli cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Testis,Testis,spermatogonia cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Thyroid gland,Thyroid gland,glandular cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Tonsil,Tonsil,germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Tonsil,Tonsil,non-germinal center cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Tonsil,Tonsil,squamous epithelial cells,Low,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Urinary bladder,Urinary bladder,urothelial cells,Medium,Enhanced,Human Protein Atlas normal-tissue IHC v26.0
+ENSG00000185499,MUC1,Vagina,Vagina,squamous epithelial cells,Not detected,Enhanced,Human Protein Atlas normal-tissue IHC v26.0

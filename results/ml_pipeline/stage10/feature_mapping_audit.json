@@ -1,0 +1,17 @@
+{
+    "available_features": {
+        "coexpression": [
+            "pair_coexpression_mean"
+        ],
+        "expression": [
+            "pair_mean_expression"
+        ],
+        "protein_association": [
+            "string_score_normalized"
+        ]
+    },
+    "missing_categories": [
+        "pathway",
+        "normal_tissue"
+    ]
+}

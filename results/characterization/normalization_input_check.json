@@ -1,0 +1,22 @@
+{
+    "Breast": {
+        "shape": [
+            157531,
+            26843
+        ],
+        "integer_like": true,
+        "negative_values": 0,
+        "minimum": 1.0,
+        "maximum": 17497.0
+    },
+    "Colorectal": {
+        "shape": [
+            1203,
+            25344
+        ],
+        "integer_like": true,
+        "negative_values": 0,
+        "minimum": 1.0,
+        "maximum": 7666.0
+    }
+}

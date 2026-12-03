@@ -1,0 +1,35 @@
+[
+    {
+        "dataset": "GSE156625_HCCscanpyobj.h5ad",
+        "cells": 73589,
+        "genes": 2608,
+        "matrix_shape": [
+            73589,
+            2608
+        ],
+        "gene_names_unique": true,
+        "cell_names_unique": true,
+        "metadata_columns": [
+            "n_genes",
+            "percent_mito",
+            "n_counts",
+            "louvain",
+            "patient_id",
+            "patient_tumorsection",
+            "NormalvsTumor",
+            "patientno",
+            "PNC",
+            "PIC",
+            "ViralvsNonViral"
+        ],
+        "gene_metadata_columns": [
+            "gene_ids",
+            "n_cells"
+        ],
+        "raw_available": true,
+        "raw_shape": [
+            73589,
+            19852
+        ]
+    }
+]

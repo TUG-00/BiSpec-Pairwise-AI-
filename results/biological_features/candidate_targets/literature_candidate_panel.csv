@@ -1,0 +1,21 @@
+gene,protein_or_alias,literature_context,evidence_category,candidate_status
+CD276,B7-H3,pan-cancer / HCC,surface-target literature,literature_informed_candidate_not_validated
+CEACAM5,CEA,colorectal / GI,GI target literature,literature_informed_candidate_not_validated
+CEACAM6,CD66c,colorectal / GI,GI target literature,literature_informed_candidate_not_validated
+CLDN6,Claudin-6,solid tumors,surface-target literature,literature_informed_candidate_not_validated
+EGFR,EGFR,multiple solid tumors,clinical surface-target literature,literature_informed_candidate_not_validated
+EPCAM,EpCAM,adenocarcinomas / GI,clinical surface-target literature,literature_informed_candidate_not_validated
+ERBB2,HER2,breast / GI,clinical surface-target literature,literature_informed_candidate_not_validated
+ERBB3,HER3,breast / GI,clinical surface-target literature,literature_informed_candidate_not_validated
+FAP,FAP,tumor stroma / multiple solid tumors,clinical surface-target literature,literature_informed_candidate_not_validated
+GPC3,Glypican-3,HCC,HCC bispecific target-pair study,literature_informed_candidate_not_validated
+GPNMB,GPNMB,breast / colorectal and pan-cancer,clinical surface-target literature,literature_informed_candidate_not_validated
+MET,c-MET,HCC / colorectal / multiple solid tumors,clinical surface-target literature,literature_informed_candidate_not_validated
+MUC1,MUC1,GI / multiple solid tumors,clinical target literature,literature_informed_candidate_not_validated
+MSLN,Mesothelin,solid tumors,clinical target literature,literature_informed_candidate_not_validated
+NECTIN4,Nectin-4,breast / solid tumors,clinical surface-target literature,literature_informed_candidate_not_validated
+PTK7,PTK7,breast / GI / solid tumors,clinical target literature,literature_informed_candidate_not_validated
+ROR1,ROR1,solid tumors,clinical target literature,literature_informed_candidate_not_validated
+SLC39A6,LIV-1,breast / solid tumors,clinical target literature,literature_informed_candidate_not_validated
+TACSTD2,TROP-2,breast / colorectal / adenocarcinomas,clinical surface-target literature,literature_informed_candidate_not_validated
+TFRC,CD71,multiple solid tumors,clinical target literature,literature_informed_candidate_not_validated

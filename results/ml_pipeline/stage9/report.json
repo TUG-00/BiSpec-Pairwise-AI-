@@ -1,0 +1,62 @@
+{
+    "stage": 9,
+    "name": "XGBoost Pairwise Ranking",
+    "status": "SUCCESS",
+    "algorithm": "XGBRanker",
+    "objective": "rank:pairwise",
+    "training_records": 408,
+    "ranking_groups": 3,
+    "group_sizes": [
+        136,
+        136,
+        136
+    ],
+    "feature_count": 15,
+    "features_used": [
+        "pair_min_expression",
+        "pair_max_expression",
+        "pair_expression_difference",
+        "pair_expression_product",
+        "pair_mean_detection",
+        "pair_min_detection",
+        "pair_detection_difference",
+        "pair_single_positive_difference",
+        "string_score_available",
+        "pair_normal_max_expression",
+        "pair_normal_mean_expression",
+        "pair_normal_expression_difference",
+        "pair_normal_ihc_record_count",
+        "weak_preference_wins",
+        "weak_preference_losses"
+    ],
+    "excluded_label_features": [
+        "pair_coexpression_mean",
+        "pair_coexpression_product",
+        "pair_mean_expression",
+        "string_score",
+        "string_score_normalized"
+    ],
+    "all_missing_features_removed": [],
+    "constant_features_removed": [],
+    "preference_audit": {
+        "records": 17827,
+        "groups": 3,
+        "columns": [
+            "cancer",
+            "query_id",
+            "preferred_pair",
+            "less_preferred_pair",
+            "preference",
+            "supporting_dimensions",
+            "supporting_features",
+            "label_type"
+        ],
+        "preferred_pair_column": "preferred_pair",
+        "less_preferred_pair_column": "less_preferred_pair",
+        "used_as_direct_model_input": false
+    },
+    "mean_in_sample_ndcg": 0.9990485714170722,
+    "independent_validation": false,
+    "clinical_ground_truth": false,
+    "scientific_limitation": "The model uses weak evidence-derived relevance labels. Training rankings and NDCG are not independent clinical validation."
+}

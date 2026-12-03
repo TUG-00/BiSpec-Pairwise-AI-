@@ -1,0 +1,554 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "dataset": "Breast cancer",
+    "input_file": "D:\\bspai\\data\\raw\\breast_cancer.h5ad",
+    "input_modified": false,
+    "stages_completed": [
+        "Dataset validation",
+        "Expression matrix verification",
+        "Gene identifier inspection",
+        "Cell quality-control inspection",
+        "Gene quality-control inspection",
+        "Metadata inspection",
+        "Normalization readiness assessment",
+        "Output validation"
+    ],
+    "warnings": [
+        "This program performs inspection and validation only.",
+        "It does not normalize, filter, or rewrite expression data."
+    ],
+    "dataset_validation": {
+        "cells": 157531,
+        "features_in_X": 26843,
+        "raw_available": true,
+        "observation_metadata_columns": 97,
+        "gene_metadata_columns": 12,
+        "observation_names_unique": true,
+        "gene_names_unique": true,
+        "observation_names_missing": 0,
+        "gene_names_missing": 0,
+        "features_in_raw_X": 26843
+    },
+    "matrix_verification": {
+        "X": {
+            "shape": [
+                157531,
+                26843
+            ],
+            "sample_shape": [
+                203,
+                503
+            ],
+            "sample_size": 102109,
+            "finite_values": 102109,
+            "non_finite_values": 0,
+            "sampling_method": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions",
+            "minimum": 0.0,
+            "maximum": 4.6294684410095215,
+            "mean": 0.09235340405948121,
+            "negative_values": 0,
+            "zero_fraction": 0.917304057428826,
+            "nonzero_fraction": 0.08269594257117394,
+            "integer_like_fraction": 0.917304057428826
+        },
+        "raw.X": {
+            "shape": [
+                157531,
+                26843
+            ],
+            "sample_shape": [
+                203,
+                503
+            ],
+            "sample_size": 102109,
+            "finite_values": 102109,
+            "non_finite_values": 0,
+            "sampling_method": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions",
+            "minimum": 0.0,
+            "maximum": 104.0,
+            "mean": 0.15689116532333094,
+            "negative_values": 0,
+            "zero_fraction": 0.917304057428826,
+            "nonzero_fraction": 0.08269594257117394,
+            "integer_like_fraction": 1.0
+        }
+    },
+    "gene_identifier_inspection": {
+        "identifier_source": "var_names",
+        "number_of_features": 26843,
+        "unique_identifiers": 26843,
+        "duplicate_identifiers": 0,
+        "empty_identifiers": 0,
+        "example_identifiers": [
+            "ENSG00000239945",
+            "ENSG00000236601",
+            "ENSG00000235146",
+            "ENSG00000229905",
+            "ENSG00000237491",
+            "ENSG00000177757",
+            "ENSG00000225880",
+            "ENSG00000230368",
+            "ENSG00000272438",
+            "ENSG00000223764",
+            "ENSG00000187634",
+            "ENSG00000188976",
+            "ENSG00000187961",
+            "ENSG00000187583",
+            "ENSG00000187642"
+        ],
+        "variable_metadata_columns": [
+            "n_cells",
+            "mt",
+            "n_cells_by_counts",
+            "mean_counts",
+            "pct_dropout_by_counts",
+            "total_counts",
+            "feature_is_filtered",
+            "feature_name",
+            "feature_reference",
+            "feature_biotype",
+            "feature_length",
+            "feature_type"
+        ],
+        "candidate_identifier_columns": [
+            {
+                "column": "feature_name",
+                "dtype": "category",
+                "missing_values": 0,
+                "examples": [
+                    "ENSG00000239945",
+                    "ENSG00000236601",
+                    "ENSG00000235146",
+                    "ENSG00000229905",
+                    "LINC01409",
+                    "FAM87B",
+                    "LINC00115",
+                    "FAM41C",
+                    "ENSG00000272438",
+                    "LINC02593"
+                ]
+            }
+        ]
+    },
+    "cell_quality_control": {
+        "available_qc_columns": [
+            "percent.mito",
+            "min_genes",
+            "percent_mito",
+            "filt_median_genes",
+            "n_genes_by_counts",
+            "total_counts",
+            "total_counts_mt",
+            "pct_counts_mt",
+            "n_counts"
+        ],
+        "column_statistics": {
+            "percent.mito": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 0.0,
+                "median": 6.59462114699742,
+                "maximum": 49.973474801061
+            },
+            "min_genes": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 0.0,
+                "median": 0.0,
+                "maximum": 0.0
+            },
+            "percent_mito": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 60.0,
+                "median": 60.0,
+                "maximum": 60.0
+            },
+            "filt_median_genes": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 119.0,
+                "median": 1036.0,
+                "maximum": 2481.0
+            },
+            "n_genes_by_counts": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 101.0,
+                "median": 1740.0,
+                "maximum": 7274.0
+            },
+            "total_counts": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 301.0,
+                "median": 3899.0,
+                "maximum": 20117.0
+            },
+            "total_counts_mt": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 0.0,
+                "median": 273.0,
+                "maximum": 8868.0
+            },
+            "pct_counts_mt": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 0.0,
+                "median": 6.5943827629089355,
+                "maximum": 49.9704704284668
+            },
+            "n_counts": {
+                "non_missing": 157531,
+                "missing": 0,
+                "minimum": 301.0,
+                "median": 3899.0,
+                "maximum": 20117.0
+            }
+        }
+    },
+    "gene_quality_control": {
+        "method": "Representative sample of X",
+        "sampled_cells": 203,
+        "sampled_genes": 503,
+        "genes_detected_in_at_least_one_sampled_cell": 320,
+        "genes_not_detected_in_sample": 183,
+        "mean_detection_fraction": 0.08432165626928086,
+        "median_detection_fraction": 0.014778325123152709,
+        "note": "Sample-based estimates only; no genes were removed. Full gene-level QC should follow matrix provenance checks."
+    },
+    "metadata_inspection": {
+        "observation_columns": [
+            "condition",
+            "replicate",
+            "nCount_RNA",
+            "nFeature_RNA",
+            "percent.mito",
+            "RNA_snn_res.0.8",
+            "seurat_clusters",
+            "labels_score",
+            "Order",
+            "Lane",
+            "Index",
+            "cancer",
+            "reference",
+            "flowcell",
+            "min_umis",
+            "min_genes",
+            "percent_mito",
+            "expected_cells",
+            "total_droplets",
+            "z_dim",
+            "z_layers",
+            "channel_id",
+            "labels_cl_unif_per_channel",
+            "filt_median_genes",
+            "filt_median_umi",
+            "pass",
+            "ccpm_id",
+            "htapp",
+            "sequenced",
+            "stage_at_diagnosis",
+            "metastatic_presentation",
+            "biopsy_days_after_metastasis",
+            "ER_primary",
+            "ER_biopsy",
+            "PR_primary",
+            "PR_biopsy",
+            "HER2_primary",
+            "HER2_biopsy",
+            "receptors_primary",
+            "receptors_biopsy",
+            "site_biopsy",
+            "histology_breast",
+            "histology_biopsy",
+            "sampleid",
+            "cnv_cors",
+            "cnv_cors_max",
+            "cnv_score",
+            "cnv_ref_score",
+            "cnv_score_norm",
+            "cnv_score_norm_norm",
+            "cnv_condition",
+            "cnv_score_norm_norm2",
+            "pam50_Basal_single",
+            "pam50_Her2_single",
+            "pam50_LumA_single",
+            "pam50_LumB_single",
+            "pam50_Normal_single",
+            "pam50_mode_single",
+            "pam50_subtype_prob_single",
+            "pam50_Basal_cluster",
+            "pam50_Her2_cluster",
+            "pam50_LumA_cluster",
+            "pam50_LumB_cluster",
+            "pam50_Normal_cluster",
+            "pam50_mode_cluster",
+            "pam50_subtype_prob_cluster",
+            "S.Score",
+            "G2M.Score",
+            "Phase",
+            "n_genes_by_counts",
+            "total_counts",
+            "total_counts_mt",
+            "pct_counts_mt",
+            "n_counts",
+            "leiden",
+            "compartments",
+            "select_cell",
+            "author_cell_type",
+            "cell_type_ontology_term_id",
+            "development_stage_ontology_term_id",
+            "sex_ontology_term_id",
+            "self_reported_ethnicity_ontology_term_id",
+            "disease_ontology_term_id",
+            "tissue_ontology_term_id",
+            "is_primary_data",
+            "assay_ontology_term_id",
+            "suspension_type",
+            "donor_id",
+            "tissue_type",
+            "cell_type",
+            "assay",
+            "disease",
+            "sex",
+            "tissue",
+            "self_reported_ethnicity",
+            "development_stage",
+            "observation_joinid"
+        ],
+        "variable_columns": [
+            "n_cells",
+            "mt",
+            "n_cells_by_counts",
+            "mean_counts",
+            "pct_dropout_by_counts",
+            "total_counts",
+            "feature_is_filtered",
+            "feature_name",
+            "feature_reference",
+            "feature_biotype",
+            "feature_length",
+            "feature_type"
+        ],
+        "unstructured_keys": [
+            "citation",
+            "compartments_colors",
+            "dendrogram_['named_cluster_split']",
+            "hvg",
+            "is_pre_analysis",
+            "leiden",
+            "neighbors",
+            "organism",
+            "organism_ontology_term_id",
+            "pca",
+            "rank_genes_groups",
+            "receptors_biopsy_colors",
+            "schema_reference",
+            "schema_version",
+            "site_biopsy_colors",
+            "title",
+            "umap"
+        ],
+        "selected_metadata_summaries": {
+            "cancer": {
+                "unique_values": 1,
+                "missing_values": 0,
+                "value_counts": {
+                    "breast": 157531
+                }
+            },
+            "disease": {
+                "unique_values": 1,
+                "missing_values": 0,
+                "value_counts": {
+                    "breast cancer": 157531
+                }
+            },
+            "sampleid": {
+                "unique_values": 30,
+                "missing_values": 0,
+                "value_counts": {
+                    "HTAPP-364-SMP-1321": 13167,
+                    "HTAPP-313-SMP-932": 12494,
+                    "HTAPP-908-SMP-4412": 11087,
+                    "HTAPP-917-SMP-4531": 11074,
+                    "HTAPP-759-SMP-8359": 10423,
+                    "HTAPP-611-SMP-3062": 10277,
+                    "HTAPP-662-SMP-3602": 9366,
+                    "HTAPP-982-SMP-7629": 7505,
+                    "HTAPP-423-SMP-1741": 7189,
+                    "HTAPP-649-SMP-3422": 6913,
+                    "HTAPP-262-SMP-602": 6804,
+                    "HTAPP-285-SMP-751": 6674,
+                    "HTAPP-627-SMP-3242": 5734,
+                    "HTAPP-812-SMP-8239": 5463,
+                    "HTAPP-735-SMP-3841": 5119,
+                    "HTAPP-853-SMP-4381": 4742,
+                    "HTAPP-321-SMP-1021": 3199,
+                    "HTAPP-745-SMP-3961": 3141,
+                    "HTAPP-988-SMP-7749": 2962,
+                    "HTAPP-425-SMP-1771": 2862,
+                    "HTAPP-309-SMP-871": 2455,
+                    "HTAPP-783-SMP-4081": 2276,
+                    "HTAPP-586-SMP-8599": 1719,
+                    "HTAPP-382-SMP-1441": 947,
+                    "HTAPP-414-SMP-1681": 877,
+                    "HTAPP-983-SMP-7659": 820,
+                    "HTAPP-562-SMP-2581": 811,
+                    "HTAPP-330-SMP-1082": 565,
+                    "HTAPP-851-SMP-4351": 443,
+                    "HTAPP-806-SMP-6800": 423
+                }
+            },
+            "donor_id": {
+                "unique_values": 30,
+                "missing_values": 0,
+                "value_counts": {
+                    "HTAPP-364": 13167,
+                    "HTAPP-313": 12494,
+                    "HTAPP-908": 11087,
+                    "HTAPP-917": 11074,
+                    "HTAPP-759": 10423,
+                    "HTAPP-611": 10277,
+                    "HTAPP-662": 9366,
+                    "HTAPP-982": 7505,
+                    "HTAPP-423": 7189,
+                    "HTAPP-649": 6913,
+                    "HTAPP-262": 6804,
+                    "HTAPP-285": 6674,
+                    "HTAPP-627": 5734,
+                    "HTAPP-812": 5463,
+                    "HTAPP-735": 5119,
+                    "HTAPP-853": 4742,
+                    "HTAPP-321": 3199,
+                    "HTAPP-745": 3141,
+                    "HTAPP-988": 2962,
+                    "HTAPP-425": 2862,
+                    "HTAPP-309": 2455,
+                    "HTAPP-783": 2276,
+                    "HTAPP-586": 1719,
+                    "HTAPP-382": 947,
+                    "HTAPP-414": 877,
+                    "HTAPP-983": 820,
+                    "HTAPP-562": 811,
+                    "HTAPP-330": 565,
+                    "HTAPP-851": 443,
+                    "HTAPP-806": 423
+                }
+            },
+            "author_cell_type": {
+                "unique_values": 17,
+                "missing_values": 0,
+                "value_counts": {
+                    "MBC": 82965,
+                    "T": 25759,
+                    "Macrophage": 18744,
+                    "Fibroblast": 7777,
+                    "Endothelial": 5617,
+                    "NK": 3496,
+                    "Monocyte": 3314,
+                    "B_plasma": 2945,
+                    "B": 1988,
+                    "MBC_stem-like": 1680,
+                    "Hepatocyte": 1298,
+                    "Erythrocyte": 742,
+                    "MBC_chondroid": 388,
+                    "Keratinocyte": 297,
+                    "Chondrocyte": 253,
+                    "Mast": 238,
+                    "Neutrophil": 30
+                }
+            },
+            "cell_type": {
+                "unique_values": 15,
+                "missing_values": 0,
+                "value_counts": {
+                    "malignant cell": 85033,
+                    "T cell": 25759,
+                    "macrophage": 18744,
+                    "fibroblast": 7777,
+                    "endothelial cell": 5617,
+                    "mature NK T cell": 3496,
+                    "monocyte": 3314,
+                    "plasma cell": 2945,
+                    "B cell": 1988,
+                    "hepatocyte": 1298,
+                    "erythrocyte": 742,
+                    "keratinocyte": 297,
+                    "chondrocyte": 253,
+                    "mast cell": 238,
+                    "neutrophil": 30
+                }
+            },
+            "tissue": {
+                "unique_values": 6,
+                "missing_values": 0,
+                "value_counts": {
+                    "liver": 110476,
+                    "axilla": 19691,
+                    "neck": 13751,
+                    "breast": 5561,
+                    "bone spine": 5090,
+                    "lung": 2962
+                }
+            },
+            "metastatic_presentation": {
+                "unique_values": 2,
+                "missing_values": 0,
+                "value_counts": {
+                    "Recurrent": 141052,
+                    "De novo": 16479
+                }
+            },
+            "sequenced": {
+                "unique_values": 2,
+                "missing_values": 0,
+                "value_counts": {
+                    "True": 156543,
+                    "Failed": 988
+                }
+            },
+            "pass": {
+                "unique_values": 1,
+                "missing_values": 0,
+                "value_counts": {
+                    "True": 157531
+                }
+            }
+        }
+    },
+    "normalization_readiness": {
+        "normalization_performed": false,
+        "filtering_performed": false,
+        "decision": "Further investigation required",
+        "checks": [
+            {
+                "matrix": "X",
+                "integer_like_fraction": 0.917304057428826,
+                "negative_values_in_sample": 0,
+                "interpretation": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+            },
+            {
+                "matrix": "raw.X",
+                "integer_like_fraction": 1.0,
+                "negative_values_in_sample": 0,
+                "interpretation": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+            }
+        ],
+        "reason": "Numerical samples alone cannot prove whether a matrix contains raw counts, normalized expression, or transformed expression.",
+        "recommended_next_steps": [
+            "Review the original study's data-processing methods.",
+            "Establish the provenance of X and raw.X.",
+            "Determine whether original raw counts are available.",
+            "Choose normalization only after provenance is known."
+        ]
+    },
+    "output_validation": {
+        "required_sections_present": true,
+        "missing_sections": [],
+        "original_dataset_modified": false,
+        "output_report": "D:\\bspai\\results\\preprocessing\\breast_cancer_complete_preprocessing_report.json"
+    }
+}

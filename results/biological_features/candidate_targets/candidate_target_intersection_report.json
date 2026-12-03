@@ -1,0 +1,117 @@
+{
+  "status": "COMPLETED",
+  "purpose": "Intersect a literature-informed membrane-target candidate panel with measured gene features.",
+  "important_limitations": [
+    "This is a starting shortlist, not an exhaustive cell-surface proteome.",
+    "RNA expression does not prove cell-surface protein abundance or extracellular accessibility.",
+    "Literature relevance does not establish suitability for bispecific pairing.",
+    "Do not interpret a missing gene as biological absence; it may be absent from the measured feature set.",
+    "The current colorectal dataset represents one patient and is descriptive only.",
+    "The current breast dataset has no normal-control group.",
+    "Liver tumor/normal comparisons remain subject to validation of the T/N metadata coding."
+  ],
+  "sources": {
+    "surface_targets_primary": "Clinical cell-surface targets in metastatic and primary solid cancers (JCI Insight; 2024), https://insight.jci.org/articles/view/183674",
+    "surface_targets_review": "Pan-cancer analysis of tumor cell-surface targets (2022), https://pmc.ncbi.nlm.nih.gov/articles/PMC9688665/",
+    "HCC_pair_example": "Computational discovery of co-expressed antigens as dual targeting candidates (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC11770384/",
+    "clinical_target_context": "Antibody-drug conjugates in cancer therapy: mechanisms and clinical studies (2024), https://onlinelibrary.wiley.com/doi/10.1002/mco2.671"
+  },
+  "datasets": {
+    "liver": {
+      "status": "COMPLETED",
+      "candidate_panel_size": 20,
+      "genes_present": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ],
+      "genes_missing_from_measured_feature_set": [
+        "CEACAM5",
+        "CLDN6",
+        "NECTIN4"
+      ],
+      "n_candidates_present": 17,
+      "expression_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\liver_candidate_target_expression.csv",
+      "summary_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\liver_candidate_target_summary.csv",
+      "note": "Presence means the gene occurs in the harmonized feature table; it does not mean it is expressed or suitable as a target."
+    },
+    "breast": {
+      "status": "COMPLETED",
+      "candidate_panel_size": 20,
+      "genes_present": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ],
+      "genes_missing_from_measured_feature_set": [
+        "CEACAM5",
+        "CLDN6",
+        "NECTIN4"
+      ],
+      "n_candidates_present": 17,
+      "expression_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\breast_candidate_target_expression.csv",
+      "summary_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\breast_candidate_target_summary.csv",
+      "note": "Presence means the gene occurs in the harmonized feature table; it does not mean it is expressed or suitable as a target."
+    },
+    "colorectal": {
+      "status": "COMPLETED",
+      "candidate_panel_size": 20,
+      "genes_present": [
+        "CD276",
+        "CEACAM6",
+        "EGFR",
+        "EPCAM",
+        "ERBB2",
+        "ERBB3",
+        "FAP",
+        "GPC3",
+        "GPNMB",
+        "MET",
+        "MSLN",
+        "MUC1",
+        "PTK7",
+        "ROR1",
+        "SLC39A6",
+        "TACSTD2",
+        "TFRC"
+      ],
+      "genes_missing_from_measured_feature_set": [
+        "CEACAM5",
+        "CLDN6",
+        "NECTIN4"
+      ],
+      "n_candidates_present": 17,
+      "expression_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\colorectal_candidate_target_expression.csv",
+      "summary_file": "D:\\bspai\\results\\biological_features\\candidate_targets\\colorectal_candidate_target_summary.csv",
+      "note": "Presence means the gene occurs in the harmonized feature table; it does not mean it is expressed or suitable as a target."
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "dataset": "Colorectal cancer",
+  "filename": "colorectal_cancer.h5ad",
+  "file_size_bytes": 27745193,
+  "file_size_gb": 0.026,
+  "errors": [],
+  "cells": 1203,
+  "genes": 25344,
+  "matrix_dtype": "float32",
+  "matrix_storage": "_CSRDataset",
+  "layers": [
+    null
+  ],
+  "raw_available": true,
+  "cell_metadata": {
+    "total_counts": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 1175
+    },
+    "log1p_total_counts": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 1175
+    },
+    "Sample ID": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 3,
+      "value_counts": {
+        "KG183M2": 667,
+        "KG183M": 360,
+        "KG183P": 176
+      }
+    },
+    "PhenoGraph_clusters": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 8,
+      "value_counts": {
+        "0": 332,
+        "1": 191,
+        "2": 182,
+        "3": 152,
+        "4": 129,
+        "5": 108,
+        "6": 66,
+        "7": 43
+      }
+    },
+    "Patient": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "183": 1203
+      }
+    },
+    "Primary Site": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "Sigmoid": 1203
+      }
+    },
+    "Sample Type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "Metastasis": 1027,
+        "Primary": 176
+      }
+    },
+    "Site": {
+      "dtype": "category",
+      "missing_values": 176,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "Liver": 1027
+      }
+    },
+    "DC 1": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "DC 2": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "DC 3": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "DC 4": {
+      "dtype": "float32",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Absorptive Intestine Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module EMT Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Injury Repair Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Squamous Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Neuroendocrine Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Endoderm Development Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Tumor ISC-like Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Secretory Intestine Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Module Intestine Score": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Fetal, Conserved": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    },
+    "Treatment": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "True": 1203
+      }
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "HTA8_6023": 1203
+      }
+    },
+    "development_stage_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "HsapDv:0000149": 1203
+      }
+    },
+    "sex_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "PATO:0000383": 1203
+      }
+    },
+    "self_reported_ethnicity_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "HANCESTRO:0612": 1203
+      }
+    },
+    "disease_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "MONDO:0005575": 1203
+      }
+    },
+    "tissue_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "tissue": 1203
+      }
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "UBERON:0002107": 1027,
+        "UBERON:0001159": 176
+      }
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "CL:0001064": 1203
+      }
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "EFO:0009922": 1203
+      }
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "cell": 1203
+      }
+    },
+    "Tumor Status": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "Tumor": 1203
+      }
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "False": 1203
+      }
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "malignant cell": 1203
+      }
+    },
+    "assay": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "10x 3' v3": 1203
+      }
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "colorectal cancer": 1203
+      }
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "female": 1203
+      }
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "liver": 1027,
+        "sigmoid colon": 176
+      }
+    },
+    "self_reported_ethnicity": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "Hispanic or Latin": 1203
+      }
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "55-year-old stage": 1203
+      }
+    },
+    "observation_joinid": {
+      "dtype": "str",
+      "missing_values": 0,
+      "unique_nonmissing": 1203
+    }
+  },
+  "gene_metadata": {
+    "total_counts": {
+      "dtype": "float64",
+      "missing_values": 0,
+      "unique_nonmissing": 15225
+    },
+    "highly_variable": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 2,
+      "value_counts": {
+        "False": 22057,
+        "True": 3287
+      }
+    },
+    "gene": {
+      "dtype": "str",
+      "missing_values": 0,
+      "unique_nonmissing": 25344
+    },
+    "feature_is_filtered": {
+      "dtype": "bool",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "False": 25344
+      }
+    },
+    "feature_name": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 25339
+    },
+    "feature_reference": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "NCBITaxon:9606": 25344
+      }
+    },
+    "feature_biotype": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 1,
+      "value_counts": {
+        "gene": 25344
+      }
+    },
+    "feature_length": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 4812
+    },
+    "feature_type": {
+      "dtype": "category",
+      "missing_values": 0,
+      "unique_nonmissing": 18,
+      "value_counts": {
+        "protein_coding": 18842,
+        "lncRNA": 5969,
+        "IG_V_gene": 139,
+        "TR_V_gene": 105,
+        "TR_J_gene": 75,
+        "transcribed_unprocessed_pseudogene": 71,
+        "transcribed_processed_pseudogene": 24,
+        "transcribed_unitary_pseudogene": 22,
+        "IG_D_gene": 18,
+        "TEC": 18,
+        "IG_J_gene": 17,
+        "IG_C_gene": 13,
+        "artifact": 12,
+        "processed_pseudogene": 6,
+        "TR_C_gene": 6,
+        "unprocessed_pseudogene": 4,
+        "TR_D_gene": 2,
+        "translated_processed_pseudogene": 1
+      }
+    }
+  },
+  "gene_identifier_checks": {
+    "missing_or_empty_ids": 0,
+    "duplicate_ids": 0,
+    "example_ids": [
+      "ENSG00000000003",
+      "ENSG00000000005",
+      "ENSG00000000419",
+      "ENSG00000000457",
+      "ENSG00000000460",
+      "ENSG00000000938",
+      "ENSG00000000971",
+      "ENSG00000001036",
+      "ENSG00000001084",
+      "ENSG00000001167"
+    ]
+  },
+  "matrices": {
+    "X": {
+      "shape": [
+        1203,
+        25344
+      ],
+      "sample_rows": 500,
+      "sample_columns": 500,
+      "sample_all_finite": true,
+      "sample_min": 0.08754119277000427,
+      "sample_max": 6.41831636428833,
+      "sample_negative_values": 0,
+      "sample_integer_like": false,
+      "sample_nonzero_fraction": 0.26756
+    },
+    "raw_X": {
+      "shape": [
+        1203,
+        25344
+      ],
+      "sample_rows": 500,
+      "sample_columns": 500,
+      "sample_all_finite": true,
+      "sample_min": 1.0,
+      "sample_max": 914.0,
+      "sample_negative_values": 0,
+      "sample_integer_like": true,
+      "sample_nonzero_fraction": 0.26756
+    }
+  },
+  "raw_gene_identifier_checks": {
+    "features": 25344,
+    "duplicate_ids": 0,
+    "example_ids": [
+      "ENSG00000000003",
+      "ENSG00000000005",
+      "ENSG00000000419",
+      "ENSG00000000457",
+      "ENSG00000000460",
+      "ENSG00000000938",
+      "ENSG00000000971",
+      "ENSG00000001036",
+      "ENSG00000001084",
+      "ENSG00000001167"
+    ]
+  },
+  "metadata_checks": {
+    "has_cell_type_annotation": true,
+    "has_patient_or_donor_id": true,
+    "has_primary_or_metastatic_annotation": true,
+    "has_disease_annotation": true
+  },
+  "inspection_checks": {
+    "file_opens": true,
+    "nonzero_cells": true,
+    "nonzero_features": true,
+    "matrix_sample_finite": true,
+    "gene_ids_unique": true
+  },
+  "ready_for_preprocessing": true
+}

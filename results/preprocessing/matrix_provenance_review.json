@@ -1,0 +1,2149 @@
+{
+  "purpose": "Inspection-only review of existing reports for matrix provenance evidence",
+  "limitations": [
+    "This script reads existing JSON reports only; it does not open .h5ad datasets.",
+    "Numerical patterns such as integer-like or negative values do not prove provenance.",
+    "The meaning of AnnData raw.X is dataset-specific and must be verified from source documentation.",
+    "No filtering, normalization, or modification of source datasets was performed."
+  ],
+  "datasets": [
+    {
+      "dataset": "Breast cancer",
+      "report_path": "D:\\bspai\\results\\preprocessing\\breast_cancer_complete_preprocessing_report.json",
+      "top_level_keys": [
+        "project",
+        "dataset",
+        "input_file",
+        "input_modified",
+        "stages_completed",
+        "warnings",
+        "dataset_validation",
+        "matrix_verification",
+        "gene_identifier_inspection",
+        "cell_quality_control",
+        "gene_quality_control",
+        "metadata_inspection",
+        "normalization_readiness",
+        "output_validation"
+      ],
+      "evidence": [
+        {
+          "path": "$.matrix_verification.X.shape[0]",
+          "value": "157531"
+        },
+        {
+          "path": "$.matrix_verification.X.shape[1]",
+          "value": "26843"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_shape[0]",
+          "value": "203"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_shape[1]",
+          "value": "503"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_size",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.X.finite_values",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.X.non_finite_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.X.sampling_method",
+          "value": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions"
+        },
+        {
+          "path": "$.matrix_verification.X.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.matrix_verification.X.maximum",
+          "value": "4.6294684410095215"
+        },
+        {
+          "path": "$.matrix_verification.X.mean",
+          "value": "0.09235340405948121"
+        },
+        {
+          "path": "$.matrix_verification.X.negative_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.X.zero_fraction",
+          "value": "0.917304057428826"
+        },
+        {
+          "path": "$.matrix_verification.X.nonzero_fraction",
+          "value": "0.08269594257117394"
+        },
+        {
+          "path": "$.matrix_verification.X.integer_like_fraction",
+          "value": "0.917304057428826"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.shape[0]",
+          "value": "157531"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.shape[1]",
+          "value": "26843"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_shape[0]",
+          "value": "203"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_shape[1]",
+          "value": "503"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_size",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.finite_values",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.non_finite_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sampling_method",
+          "value": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.maximum",
+          "value": "104.0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.mean",
+          "value": "0.15689116532333094"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.negative_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.zero_fraction",
+          "value": "0.917304057428826"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.nonzero_fraction",
+          "value": "0.08269594257117394"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.integer_like_fraction",
+          "value": "1.0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.identifier_source",
+          "value": "var_names"
+        },
+        {
+          "path": "$.gene_identifier_inspection.number_of_features",
+          "value": "26843"
+        },
+        {
+          "path": "$.gene_identifier_inspection.unique_identifiers",
+          "value": "26843"
+        },
+        {
+          "path": "$.gene_identifier_inspection.duplicate_identifiers",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.empty_identifiers",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[0]",
+          "value": "ENSG00000239945"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[1]",
+          "value": "ENSG00000236601"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[2]",
+          "value": "ENSG00000235146"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[3]",
+          "value": "ENSG00000229905"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[4]",
+          "value": "ENSG00000237491"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[5]",
+          "value": "ENSG00000177757"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[6]",
+          "value": "ENSG00000225880"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[7]",
+          "value": "ENSG00000230368"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[8]",
+          "value": "ENSG00000272438"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[9]",
+          "value": "ENSG00000223764"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[10]",
+          "value": "ENSG00000187634"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[11]",
+          "value": "ENSG00000188976"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[12]",
+          "value": "ENSG00000187961"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[13]",
+          "value": "ENSG00000187583"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[14]",
+          "value": "ENSG00000187642"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[0]",
+          "value": "n_cells"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[1]",
+          "value": "mt"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[2]",
+          "value": "n_cells_by_counts"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[3]",
+          "value": "mean_counts"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[4]",
+          "value": "pct_dropout_by_counts"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[5]",
+          "value": "total_counts"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[6]",
+          "value": "feature_is_filtered"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[7]",
+          "value": "feature_name"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[8]",
+          "value": "feature_reference"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[9]",
+          "value": "feature_biotype"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[10]",
+          "value": "feature_length"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[11]",
+          "value": "feature_type"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].column",
+          "value": "feature_name"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].dtype",
+          "value": "category"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].missing_values",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[0]",
+          "value": "ENSG00000239945"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[1]",
+          "value": "ENSG00000236601"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[2]",
+          "value": "ENSG00000235146"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[3]",
+          "value": "ENSG00000229905"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[4]",
+          "value": "LINC01409"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[5]",
+          "value": "FAM87B"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[6]",
+          "value": "LINC00115"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[7]",
+          "value": "FAM41C"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[8]",
+          "value": "ENSG00000272438"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[9]",
+          "value": "LINC02593"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_genes_by_counts.non_missing",
+          "value": "157531"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_genes_by_counts.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_genes_by_counts.minimum",
+          "value": "101.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_genes_by_counts.median",
+          "value": "1740.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_genes_by_counts.maximum",
+          "value": "7274.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.non_missing",
+          "value": "157531"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.minimum",
+          "value": "301.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.median",
+          "value": "3899.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.maximum",
+          "value": "20117.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts_mt.non_missing",
+          "value": "157531"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts_mt.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts_mt.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts_mt.median",
+          "value": "273.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts_mt.maximum",
+          "value": "8868.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.pct_counts_mt.non_missing",
+          "value": "157531"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.pct_counts_mt.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.pct_counts_mt.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.pct_counts_mt.median",
+          "value": "6.5943827629089355"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.pct_counts_mt.maximum",
+          "value": "49.9704704284668"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.non_missing",
+          "value": "157531"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.minimum",
+          "value": "301.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.median",
+          "value": "3899.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.maximum",
+          "value": "20117.0"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cancer.value_counts.breast",
+          "value": "157531"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.disease.value_counts.breast cancer",
+          "value": "157531"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-364-SMP-1321",
+          "value": "13167"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-313-SMP-932",
+          "value": "12494"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-908-SMP-4412",
+          "value": "11087"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-917-SMP-4531",
+          "value": "11074"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-759-SMP-8359",
+          "value": "10423"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-611-SMP-3062",
+          "value": "10277"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-662-SMP-3602",
+          "value": "9366"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-982-SMP-7629",
+          "value": "7505"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-423-SMP-1741",
+          "value": "7189"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-649-SMP-3422",
+          "value": "6913"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-262-SMP-602",
+          "value": "6804"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-285-SMP-751",
+          "value": "6674"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-627-SMP-3242",
+          "value": "5734"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-812-SMP-8239",
+          "value": "5463"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-735-SMP-3841",
+          "value": "5119"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-853-SMP-4381",
+          "value": "4742"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-321-SMP-1021",
+          "value": "3199"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-745-SMP-3961",
+          "value": "3141"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-988-SMP-7749",
+          "value": "2962"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-425-SMP-1771",
+          "value": "2862"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-309-SMP-871",
+          "value": "2455"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-783-SMP-4081",
+          "value": "2276"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-586-SMP-8599",
+          "value": "1719"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-382-SMP-1441",
+          "value": "947"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-414-SMP-1681",
+          "value": "877"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-983-SMP-7659",
+          "value": "820"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-562-SMP-2581",
+          "value": "811"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-330-SMP-1082",
+          "value": "565"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-851-SMP-4351",
+          "value": "443"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sampleid.value_counts.HTAPP-806-SMP-6800",
+          "value": "423"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-364",
+          "value": "13167"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-313",
+          "value": "12494"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-908",
+          "value": "11087"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-917",
+          "value": "11074"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-759",
+          "value": "10423"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-611",
+          "value": "10277"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-662",
+          "value": "9366"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-982",
+          "value": "7505"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-423",
+          "value": "7189"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-649",
+          "value": "6913"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-262",
+          "value": "6804"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-285",
+          "value": "6674"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-627",
+          "value": "5734"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-812",
+          "value": "5463"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-735",
+          "value": "5119"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-853",
+          "value": "4742"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-321",
+          "value": "3199"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-745",
+          "value": "3141"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-988",
+          "value": "2962"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-425",
+          "value": "2862"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-309",
+          "value": "2455"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-783",
+          "value": "2276"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-586",
+          "value": "1719"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-382",
+          "value": "947"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-414",
+          "value": "877"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-983",
+          "value": "820"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-562",
+          "value": "811"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-330",
+          "value": "565"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-851",
+          "value": "443"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.donor_id.value_counts.HTAPP-806",
+          "value": "423"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.MBC",
+          "value": "82965"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.T",
+          "value": "25759"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Macrophage",
+          "value": "18744"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Fibroblast",
+          "value": "7777"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Endothelial",
+          "value": "5617"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.NK",
+          "value": "3496"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Monocyte",
+          "value": "3314"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.B_plasma",
+          "value": "2945"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.B",
+          "value": "1988"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.MBC_stem-like",
+          "value": "1680"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Hepatocyte",
+          "value": "1298"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Erythrocyte",
+          "value": "742"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.MBC_chondroid",
+          "value": "388"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Keratinocyte",
+          "value": "297"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Chondrocyte",
+          "value": "253"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Mast",
+          "value": "238"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.author_cell_type.value_counts.Neutrophil",
+          "value": "30"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.malignant cell",
+          "value": "85033"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.T cell",
+          "value": "25759"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.macrophage",
+          "value": "18744"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.fibroblast",
+          "value": "7777"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.endothelial cell",
+          "value": "5617"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.mature NK T cell",
+          "value": "3496"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.monocyte",
+          "value": "3314"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.plasma cell",
+          "value": "2945"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.B cell",
+          "value": "1988"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.hepatocyte",
+          "value": "1298"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.erythrocyte",
+          "value": "742"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.keratinocyte",
+          "value": "297"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.chondrocyte",
+          "value": "253"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.mast cell",
+          "value": "238"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.neutrophil",
+          "value": "30"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.liver",
+          "value": "110476"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.axilla",
+          "value": "19691"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.neck",
+          "value": "13751"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.breast",
+          "value": "5561"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.bone spine",
+          "value": "5090"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.lung",
+          "value": "2962"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.metastatic_presentation.value_counts.Recurrent",
+          "value": "141052"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.metastatic_presentation.value_counts.De novo",
+          "value": "16479"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sequenced.value_counts.True",
+          "value": "156543"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.sequenced.value_counts.Failed",
+          "value": "988"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.pass.value_counts.True",
+          "value": "157531"
+        },
+        {
+          "path": "$.normalization_readiness.normalization_performed",
+          "value": "False"
+        },
+        {
+          "path": "$.normalization_readiness.filtering_performed",
+          "value": "False"
+        },
+        {
+          "path": "$.normalization_readiness.decision",
+          "value": "Further investigation required"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].matrix",
+          "value": "X"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].integer_like_fraction",
+          "value": "0.917304057428826"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].negative_values_in_sample",
+          "value": "0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].interpretation",
+          "value": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].matrix",
+          "value": "raw.X"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].integer_like_fraction",
+          "value": "1.0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].negative_values_in_sample",
+          "value": "0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].interpretation",
+          "value": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+        },
+        {
+          "path": "$.normalization_readiness.reason",
+          "value": "Numerical samples alone cannot prove whether a matrix contains raw counts, normalized expression, or transformed expression."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[0]",
+          "value": "Review the original study's data-processing methods."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[1]",
+          "value": "Establish the provenance of X and raw.X."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[2]",
+          "value": "Determine whether original raw counts are available."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[3]",
+          "value": "Choose normalization only after provenance is known."
+        }
+      ],
+      "provenance_conclusion": "Not established from inspection statistics alone. Source-study documentation and processing methods must be checked before choosing the matrix for normalization."
+    },
+    {
+      "dataset": "Liver cancer",
+      "report_path": "D:\\bspai\\results\\preprocessing\\liver_cancer_complete_preprocessing_report.json",
+      "top_level_keys": [
+        "project",
+        "dataset",
+        "input_file",
+        "input_modified",
+        "stages_completed",
+        "warnings",
+        "dataset_validation",
+        "matrix_verification",
+        "gene_identifier_inspection",
+        "cell_quality_control",
+        "gene_quality_control",
+        "metadata_inspection",
+        "normalization_readiness",
+        "output_validation"
+      ],
+      "evidence": [
+        {
+          "path": "$.matrix_verification.X.shape[0]",
+          "value": "73589"
+        },
+        {
+          "path": "$.matrix_verification.X.shape[1]",
+          "value": "2608"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_shape[0]",
+          "value": "200"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_shape[1]",
+          "value": "500"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_size",
+          "value": "100000"
+        },
+        {
+          "path": "$.matrix_verification.X.finite_values",
+          "value": "100000"
+        },
+        {
+          "path": "$.matrix_verification.X.non_finite_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.X.minimum",
+          "value": "-2.112653970718384"
+        },
+        {
+          "path": "$.matrix_verification.X.maximum",
+          "value": "10.0"
+        },
+        {
+          "path": "$.matrix_verification.X.mean",
+          "value": "-0.036980562609961874"
+        },
+        {
+          "path": "$.matrix_verification.X.negative_values",
+          "value": "97403"
+        },
+        {
+          "path": "$.matrix_verification.X.zero_fraction",
+          "value": "0.0"
+        },
+        {
+          "path": "$.matrix_verification.X.nonzero_fraction",
+          "value": "1.0"
+        },
+        {
+          "path": "$.matrix_verification.X.integer_like_fraction",
+          "value": "0.00163"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.shape[0]",
+          "value": "73589"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.shape[1]",
+          "value": "19852"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_shape[0]",
+          "value": "200"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_shape[1]",
+          "value": "500"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_size",
+          "value": "100000"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.finite_values",
+          "value": "100000"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.non_finite_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.maximum",
+          "value": "6.228510856628418"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.mean",
+          "value": "0.032634282994270326"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.negative_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.zero_fraction",
+          "value": "0.9687"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.nonzero_fraction",
+          "value": "0.0313"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.integer_like_fraction",
+          "value": "0.9687"
+        },
+        {
+          "path": "$.gene_identifier_inspection.gene_identifier_source",
+          "value": "var_names"
+        },
+        {
+          "path": "$.gene_identifier_inspection.number_of_features",
+          "value": "2608"
+        },
+        {
+          "path": "$.gene_identifier_inspection.unique_identifiers",
+          "value": "2608"
+        },
+        {
+          "path": "$.gene_identifier_inspection.duplicate_identifiers",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.empty_identifiers",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[0]",
+          "value": "FO538757.2"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[1]",
+          "value": "KLHL17"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[2]",
+          "value": "HES4"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[3]",
+          "value": "AGRN"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[4]",
+          "value": "TNFRSF4"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[5]",
+          "value": "SCNN1D"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[6]",
+          "value": "ACAP3"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[7]",
+          "value": "DVL1"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[8]",
+          "value": "CCNL2"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[9]",
+          "value": "VWA1"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[10]",
+          "value": "ATAD3B"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[11]",
+          "value": "ATAD3A"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[12]",
+          "value": "NADK"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[13]",
+          "value": "RP5-892K4.1"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[14]",
+          "value": "PLCH2"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[0]",
+          "value": "gene_ids"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[1]",
+          "value": "n_cells"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].column",
+          "value": "gene_ids"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].dtype",
+          "value": "category"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].missing_values",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[0]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[1]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[2]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[3]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[4]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[5]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[6]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[7]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[8]",
+          "value": "nan"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[9]",
+          "value": "nan"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.non_missing",
+          "value": "73589"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.minimum",
+          "value": "233.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.median",
+          "value": "1185.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.n_counts.maximum",
+          "value": "58378.0"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.NormalvsTumor.value_counts.T",
+          "value": "57254"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.NormalvsTumor.value_counts.N",
+          "value": "16335"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.25",
+          "value": "4971"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.22",
+          "value": "4323"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.41",
+          "value": "4250"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.13",
+          "value": "3552"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.16",
+          "value": "3412"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.26",
+          "value": "2626"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.54",
+          "value": "2264"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.50",
+          "value": "2210"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.29",
+          "value": "2132"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.34",
+          "value": "2119"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.33",
+          "value": "2070"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.12",
+          "value": "2000"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.52",
+          "value": "1957"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.23",
+          "value": "1908"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.58",
+          "value": "1865"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.37",
+          "value": "1742"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.47",
+          "value": "1725"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.49",
+          "value": "1620"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.24",
+          "value": "1618"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.39",
+          "value": "1568"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.15",
+          "value": "1562"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.28",
+          "value": "1484"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.55",
+          "value": "1463"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.38",
+          "value": "1335"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.27",
+          "value": "1303"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.4",
+          "value": "1290"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.8",
+          "value": "1240"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.17",
+          "value": "1227"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.10",
+          "value": "1066"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_id.value_counts.9",
+          "value": "920"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P3",
+          "value": "11369"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P6",
+          "value": "9215"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P15",
+          "value": "7160"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P5",
+          "value": "6951"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P8",
+          "value": "6185"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P9",
+          "value": "5853"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P13",
+          "value": "5649"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P7",
+          "value": "4919"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P10",
+          "value": "4818"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P2",
+          "value": "4088"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P1",
+          "value": "2497"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P14",
+          "value": "2052"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P4",
+          "value": "1747"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.P11",
+          "value": "698"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patientno.value_counts.HN1",
+          "value": "388"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P6_T1",
+          "value": "4971"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P5_T1",
+          "value": "4323"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P10_N",
+          "value": "4250"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P3_T2",
+          "value": "3552"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P3_T5",
+          "value": "3412"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P6_T2",
+          "value": "2626"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P15_N",
+          "value": "2264"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P13_T4",
+          "value": "2210"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P7_T2",
+          "value": "2132"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P8_T4",
+          "value": "2119"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P8_T3",
+          "value": "2070"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P3_T1",
+          "value": "2000"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P14_T1",
+          "value": "1957"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P5_T2",
+          "value": "1908"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P15_T4T5",
+          "value": "1865"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P9_T1",
+          "value": "1742"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P13_N",
+          "value": "1725"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P13_T3",
+          "value": "1620"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P6_N",
+          "value": "1618"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P9_T3",
+          "value": "1568"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P3_T4",
+          "value": "1562"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P7_T1",
+          "value": "1484"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P15_T1",
+          "value": "1463"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P9_T2",
+          "value": "1335"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P7_N",
+          "value": "1303"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P1_T3",
+          "value": "1290"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P2_T1",
+          "value": "1240"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P4_N",
+          "value": "1227"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P2_T3",
+          "value": "1066"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.patient_tumorsection.value_counts.P2_T2",
+          "value": "920"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.ViralvsNonViral.value_counts.Negative",
+          "value": "57588"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.ViralvsNonViral.value_counts.Positive",
+          "value": "16001"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.0",
+          "value": "10042"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.1",
+          "value": "7557"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.2",
+          "value": "5559"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.3",
+          "value": "4920"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.4",
+          "value": "4396"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.6",
+          "value": "4011"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.5",
+          "value": "3747"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.7",
+          "value": "3661"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.11",
+          "value": "3046"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.9",
+          "value": "2969"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.8",
+          "value": "2967"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.12",
+          "value": "2866"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.10",
+          "value": "2649"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.14",
+          "value": "1935"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.13",
+          "value": "1891"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.15",
+          "value": "1871"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.16",
+          "value": "1842"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.18",
+          "value": "1376"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.17",
+          "value": "1269"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.19",
+          "value": "1110"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.20",
+          "value": "947"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.21",
+          "value": "920"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.22",
+          "value": "573"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.23",
+          "value": "347"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.24",
+          "value": "336"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.25",
+          "value": "295"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.26",
+          "value": "194"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.27",
+          "value": "174"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.louvain.value_counts.28",
+          "value": "119"
+        },
+        {
+          "path": "$.normalization_readiness.normalization_performed",
+          "value": "False"
+        },
+        {
+          "path": "$.normalization_readiness.filtering_performed",
+          "value": "False"
+        },
+        {
+          "path": "$.normalization_readiness.decision",
+          "value": "Further investigation required"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].matrix",
+          "value": "X"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].integer_like_fraction",
+          "value": "0.00163"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].negative_values_in_sample",
+          "value": "97403"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].interpretation",
+          "value": "Numerical characteristics are preliminary. Consult source documentation before choosing a normalization method."
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].matrix",
+          "value": "raw.X"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].integer_like_fraction",
+          "value": "0.9687"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].negative_values_in_sample",
+          "value": "0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].interpretation",
+          "value": "Numerical characteristics are preliminary. Consult source documentation before choosing a normalization method."
+        },
+        {
+          "path": "$.normalization_readiness.reason",
+          "value": "Numerical samples alone cannot prove whether a matrix contains raw counts, normalized expression, or transformed expression."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[0]",
+          "value": "Review the original study's data-processing methods."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[1]",
+          "value": "Determine the provenance of X and raw.X."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[2]",
+          "value": "Check whether raw counts are available."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[3]",
+          "value": "Choose a normalization strategy only after provenance has been established."
+        }
+      ],
+      "provenance_conclusion": "Not established from inspection statistics alone. Source-study documentation and processing methods must be checked before choosing the matrix for normalization."
+    },
+    {
+      "dataset": "Colorectal cancer",
+      "report_path": "D:\\bspai\\results\\preprocessing\\colorectal_cancer_complete_preprocessing_report.json",
+      "top_level_keys": [
+        "project",
+        "dataset",
+        "input_file",
+        "input_modified",
+        "stages_completed",
+        "warnings",
+        "dataset_validation",
+        "matrix_verification",
+        "gene_identifier_inspection",
+        "cell_quality_control",
+        "gene_quality_control",
+        "metadata_inspection",
+        "normalization_readiness",
+        "output_validation"
+      ],
+      "evidence": [
+        {
+          "path": "$.matrix_verification.X.shape[0]",
+          "value": "1203"
+        },
+        {
+          "path": "$.matrix_verification.X.shape[1]",
+          "value": "25344"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_shape[0]",
+          "value": "203"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_shape[1]",
+          "value": "503"
+        },
+        {
+          "path": "$.matrix_verification.X.sample_size",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.X.finite_values",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.X.non_finite_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.X.sampling_method",
+          "value": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions"
+        },
+        {
+          "path": "$.matrix_verification.X.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.matrix_verification.X.maximum",
+          "value": "8.58735466003418"
+        },
+        {
+          "path": "$.matrix_verification.X.mean",
+          "value": "0.14682396272113582"
+        },
+        {
+          "path": "$.matrix_verification.X.negative_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.X.zero_fraction",
+          "value": "0.8497683847652998"
+        },
+        {
+          "path": "$.matrix_verification.X.nonzero_fraction",
+          "value": "0.15023161523470016"
+        },
+        {
+          "path": "$.matrix_verification.X.integer_like_fraction",
+          "value": "0.8497683847652998"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.shape[0]",
+          "value": "1203"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.shape[1]",
+          "value": "25344"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_shape[0]",
+          "value": "203"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_shape[1]",
+          "value": "503"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sample_size",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.finite_values",
+          "value": "102109"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.non_finite_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.sampling_method",
+          "value": "Reproducible sample of up to 200 cells and 500 features, plus first, middle and last positions"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.minimum",
+          "value": "0.0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.maximum",
+          "value": "3017.0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.mean",
+          "value": "2.0894534272199317"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.negative_values",
+          "value": "0"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.zero_fraction",
+          "value": "0.8497683847652998"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.nonzero_fraction",
+          "value": "0.15023161523470016"
+        },
+        {
+          "path": "$.matrix_verification.raw.X.integer_like_fraction",
+          "value": "1.0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.identifier_source",
+          "value": "var_names"
+        },
+        {
+          "path": "$.gene_identifier_inspection.number_of_features",
+          "value": "25344"
+        },
+        {
+          "path": "$.gene_identifier_inspection.unique_identifiers",
+          "value": "25344"
+        },
+        {
+          "path": "$.gene_identifier_inspection.duplicate_identifiers",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.empty_identifiers",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[0]",
+          "value": "ENSG00000000003"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[1]",
+          "value": "ENSG00000000005"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[2]",
+          "value": "ENSG00000000419"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[3]",
+          "value": "ENSG00000000457"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[4]",
+          "value": "ENSG00000000460"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[5]",
+          "value": "ENSG00000000938"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[6]",
+          "value": "ENSG00000000971"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[7]",
+          "value": "ENSG00000001036"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[8]",
+          "value": "ENSG00000001084"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[9]",
+          "value": "ENSG00000001167"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[10]",
+          "value": "ENSG00000001460"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[11]",
+          "value": "ENSG00000001461"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[12]",
+          "value": "ENSG00000001497"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[13]",
+          "value": "ENSG00000001561"
+        },
+        {
+          "path": "$.gene_identifier_inspection.example_identifiers[14]",
+          "value": "ENSG00000001617"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[0]",
+          "value": "total_counts"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[1]",
+          "value": "highly_variable"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[2]",
+          "value": "gene"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[3]",
+          "value": "feature_is_filtered"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[4]",
+          "value": "feature_name"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[5]",
+          "value": "feature_reference"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[6]",
+          "value": "feature_biotype"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[7]",
+          "value": "feature_length"
+        },
+        {
+          "path": "$.gene_identifier_inspection.variable_metadata_columns[8]",
+          "value": "feature_type"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].column",
+          "value": "feature_name"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].dtype",
+          "value": "category"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].missing_values",
+          "value": "0"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[0]",
+          "value": "TSPAN6"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[1]",
+          "value": "TNMD"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[2]",
+          "value": "DPM1"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[3]",
+          "value": "SCYL3"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[4]",
+          "value": "FIRRM"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[5]",
+          "value": "FGR"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[6]",
+          "value": "CFH"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[7]",
+          "value": "FUCA2"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[8]",
+          "value": "GCLC"
+        },
+        {
+          "path": "$.gene_identifier_inspection.candidate_identifier_columns[0].examples[9]",
+          "value": "NFYA"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.non_missing",
+          "value": "1203"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.minimum",
+          "value": "804.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.median",
+          "value": "16515.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.total_counts.maximum",
+          "value": "180517.0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.log1p_total_counts.non_missing",
+          "value": "1203"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.log1p_total_counts.missing",
+          "value": "0"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.log1p_total_counts.minimum",
+          "value": "6.690842151641846"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.log1p_total_counts.median",
+          "value": "9.712084770202637"
+        },
+        {
+          "path": "$.cell_quality_control.column_statistics.log1p_total_counts.maximum",
+          "value": "12.103586196899414"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.Site.value_counts.Liver",
+          "value": "1027"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.Site.value_counts.nan",
+          "value": "176"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.cell_type.value_counts.malignant cell",
+          "value": "1203"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.liver",
+          "value": "1027"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.tissue.value_counts.sigmoid colon",
+          "value": "176"
+        },
+        {
+          "path": "$.metadata_inspection.selected_metadata_summaries.disease.value_counts.colorectal cancer",
+          "value": "1203"
+        },
+        {
+          "path": "$.normalization_readiness.normalization_performed",
+          "value": "False"
+        },
+        {
+          "path": "$.normalization_readiness.filtering_performed",
+          "value": "False"
+        },
+        {
+          "path": "$.normalization_readiness.decision",
+          "value": "Further investigation required"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].matrix",
+          "value": "X"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].integer_like_fraction",
+          "value": "0.8497683847652998"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].negative_values_in_sample",
+          "value": "0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[0].interpretation",
+          "value": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].matrix",
+          "value": "raw.X"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].integer_like_fraction",
+          "value": "1.0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].negative_values_in_sample",
+          "value": "0"
+        },
+        {
+          "path": "$.normalization_readiness.checks[1].interpretation",
+          "value": "Preliminary numerical evidence only; review source documentation before choosing normalization."
+        },
+        {
+          "path": "$.normalization_readiness.reason",
+          "value": "Numerical samples alone cannot prove whether a matrix contains raw counts, normalized expression, or transformed expression."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[0]",
+          "value": "Review the original study's data-processing methods."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[1]",
+          "value": "Establish the provenance of X and raw.X."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[2]",
+          "value": "Determine whether original raw counts are available."
+        },
+        {
+          "path": "$.normalization_readiness.recommended_next_steps[3]",
+          "value": "Choose normalization only after provenance is known."
+        }
+      ],
+      "provenance_conclusion": "Not established from inspection statistics alone. Source-study documentation and processing methods must be checked before choosing the matrix for normalization."
+    }
+  ],
+  "recommended_next_step": "Use the dataset source/accession and original study methods to establish whether X and raw.X are counts, normalized values, or transformed values. If the reports do not record source accession or matrix provenance, inspect the AnnData uns/var/obs metadata read-only in a separate small script, then verify against the original study."
+}

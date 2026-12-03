@@ -1,0 +1,152 @@
+dataset,column,dtype,unique_count,missing_count,top_values
+Liver,n_genes,int32,3135,0,[]
+Liver,percent_mito,float32,36962,0,[]
+Liver,n_counts,float32,8560,0,[]
+Liver,louvain,category,29,0,"[{""value"": ""0"", ""count"": 10042}, {""value"": ""1"", ""count"": 7557}, {""value"": ""2"", ""count"": 5559}, {""value"": ""3"", ""count"": 4920}, {""value"": ""4"", ""count"": 4396}, {""value"": ""6"", ""count"": 4011}, {""value"": ""5"", ""count"": 3747}, {""value"": ""7"", ""count"": 3661}, {""value"": ""11"", ""count"": 3046}, {""value"": ""9"", ""count"": 2969}, {""value"": ""8"", ""count"": 2967}, {""value"": ""12"", ""count"": 2866}, {""value"": ""10"", ""count"": 2649}, {""value"": ""14"", ""count"": 1935}, {""value"": ""13"", ""count"": 1891}, {""value"": ""15"", ""count"": 1871}, {""value"": ""16"", ""count"": 1842}, {""value"": ""18"", ""count"": 1376}, {""value"": ""17"", ""count"": 1269}, {""value"": ""19"", ""count"": 1110}]"
+Liver,patient_id,int64,58,0,[]
+Liver,patient_tumorsection,category,58,0,[]
+Liver,NormalvsTumor,category,2,0,"[{""value"": ""T"", ""count"": 57254}, {""value"": ""N"", ""count"": 16335}]"
+Liver,patientno,category,15,0,"[{""value"": ""P3"", ""count"": 11369}, {""value"": ""P6"", ""count"": 9215}, {""value"": ""P15"", ""count"": 7160}, {""value"": ""P5"", ""count"": 6951}, {""value"": ""P8"", ""count"": 6185}, {""value"": ""P9"", ""count"": 5853}, {""value"": ""P13"", ""count"": 5649}, {""value"": ""P7"", ""count"": 4919}, {""value"": ""P10"", ""count"": 4818}, {""value"": ""P2"", ""count"": 4088}, {""value"": ""P1"", ""count"": 2497}, {""value"": ""P14"", ""count"": 2052}, {""value"": ""P4"", ""count"": 1747}, {""value"": ""P11"", ""count"": 698}, {""value"": ""HN1"", ""count"": 388}]"
+Liver,PNC,category,3,0,"[{""value"": ""P"", ""count"": 35149}, {""value"": ""C"", ""count"": 22105}, {""value"": ""N"", ""count"": 16335}]"
+Liver,PIC,category,4,0,"[{""value"": ""P"", ""count"": 35149}, {""value"": ""N"", ""count"": 16335}, {""value"": ""I"", ""count"": 14089}, {""value"": ""C"", ""count"": 8016}]"
+Liver,ViralvsNonViral,category,2,0,"[{""value"": ""Negative"", ""count"": 57588}, {""value"": ""Positive"", ""count"": 16001}]"
+Breast,condition,category,1,0,"[{""value"": ""fresh"", ""count"": 157531}]"
+Breast,replicate,category,2,0,"[{""value"": ""channel1"", ""count"": 95978}, {""value"": ""channel2"", ""count"": 61553}]"
+Breast,nCount_RNA,int64,18758,0,[]
+Breast,nFeature_RNA,int64,6134,0,[]
+Breast,percent.mito,float64,136947,0,[]
+Breast,RNA_snn_res.0.8,int64,25,0,"[{""value"": ""2"", ""count"": 20020}, {""value"": ""1"", ""count"": 17311}, {""value"": ""3"", ""count"": 14752}, {""value"": ""6"", ""count"": 13085}, {""value"": ""5"", ""count"": 12574}, {""value"": ""4"", ""count"": 11638}, {""value"": ""8"", ""count"": 9212}, {""value"": ""7"", ""count"": 8566}, {""value"": ""9"", ""count"": 7434}, {""value"": ""11"", ""count"": 6288}, {""value"": ""12"", ""count"": 5676}, {""value"": ""10"", ""count"": 5215}, {""value"": ""14"", ""count"": 4468}, {""value"": ""15"", ""count"": 3544}, {""value"": ""17"", ""count"": 3371}, {""value"": ""13"", ""count"": 3269}, {""value"": ""16"", ""count"": 2741}, {""value"": ""18"", ""count"": 2217}, {""value"": ""19"", ""count"": 2112}, {""value"": ""20"", ""count"": 1546}]"
+Breast,seurat_clusters,category,25,0,"[{""value"": ""2"", ""count"": 20020}, {""value"": ""1"", ""count"": 17311}, {""value"": ""3"", ""count"": 14752}, {""value"": ""6"", ""count"": 13085}, {""value"": ""5"", ""count"": 12574}, {""value"": ""4"", ""count"": 11638}, {""value"": ""8"", ""count"": 9212}, {""value"": ""7"", ""count"": 8566}, {""value"": ""9"", ""count"": 7434}, {""value"": ""11"", ""count"": 6288}, {""value"": ""12"", ""count"": 5676}, {""value"": ""10"", ""count"": 5215}, {""value"": ""14"", ""count"": 4468}, {""value"": ""15"", ""count"": 3544}, {""value"": ""17"", ""count"": 3371}, {""value"": ""13"", ""count"": 3269}, {""value"": ""16"", ""count"": 2741}, {""value"": ""18"", ""count"": 2217}, {""value"": ""19"", ""count"": 2112}, {""value"": ""20"", ""count"": 1546}]"
+Breast,labels_score,float64,157531,0,[]
+Breast,Order,int64,47,0,[]
+Breast,Lane,category,8,0,"[{""value"": ""2"", ""count"": 50571}, {""value"": ""6"", ""count"": 39417}, {""value"": ""4"", ""count"": 25544}, {""value"": ""5"", ""count"": 20972}, {""value"": ""1"", ""count"": 10051}, {""value"": ""8"", ""count"": 6274}, {""value"": ""3"", ""count"": 4279}, {""value"": ""4-Jan"", ""count"": 423}]"
+Breast,Index,category,37,0,[]
+Breast,cancer,category,1,0,"[{""value"": ""breast"", ""count"": 157531}]"
+Breast,reference,category,1,0,"[{""value"": ""GRCh38_v3.0.0"", ""count"": 157531}]"
+Breast,flowcell,category,20,0,"[{""value"": ""HLNCMCCXY"", ""count"": 22296}, {""value"": ""HVWHHCCXY"", ""count"": 14273}, {""value"": ""HY3CLCCXY"", ""count"": 12647}, {""value"": ""HY25LCCXY"", ""count"": 12494}, {""value"": ""HY27MCCXY"", ""count"": 11087}, {""value"": ""H2TN7CCX2"", ""count"": 10423}, {""value"": ""HY3H7CCXY"", ""count"": 10277}, {""value"": ""HM2N7CCXY"", ""count"": 10051}, {""value"": ""HY3G5CCXY"", ""count"": 9366}, {""value"": ""H2VV5CCX2"", ""count"": 8325}, {""value"": ""HV3GTCCXY"", ""count"": 8260}, {""value"": ""HY2K3CCXY"", ""count"": 7369}, {""value"": ""H5JYCCCX2"", ""count"": 5463}, {""value"": ""HWTLJCCXY"", ""count"": 4742}, {""value"": ""H2WC7CCX2"", ""count"": 2962}, {""value"": ""HTYWHCCXY"", ""count"": 2719}, {""value"": ""HLYYNCCXY"", ""count"": 1824}, {""value"": ""H2VLKCCX2"", ""count"": 1719}, {""value"": ""HM2GMCCXY"", ""count"": 811}, {""value"": ""HCMKLBGX7"", ""count"": 423}]"
+Breast,min_umis,int64,1,0,"[{""value"": ""0"", ""count"": 157531}]"
+Breast,min_genes,int64,1,0,"[{""value"": ""0"", ""count"": 157531}]"
+Breast,percent_mito,int64,1,0,"[{""value"": ""60"", ""count"": 157531}]"
+Breast,expected_cells,int64,4,0,"[{""value"": ""2000"", ""count"": 137478}, {""value"": ""1000"", ""count"": 13681}, {""value"": ""500"", ""count"": 5949}, {""value"": ""100"", ""count"": 423}]"
+Breast,total_droplets,int64,3,0,"[{""value"": ""30000"", ""count"": 142979}, {""value"": ""10000"", ""count"": 9235}, {""value"": ""20000"", ""count"": 5317}]"
+Breast,z_dim,int64,2,0,"[{""value"": ""200"", ""count"": 148935}, {""value"": ""20"", ""count"": 8596}]"
+Breast,z_layers,int64,2,0,"[{""value"": ""1000"", ""count"": 148935}, {""value"": ""500"", ""count"": 8596}]"
+Breast,channel_id,category,47,0,[]
+Breast,labels_cl_unif_per_channel,int64,262,0,[]
+Breast,filt_median_genes,float64,27,0,"[{""value"": ""1353.0"", ""count"": 56192}, {""value"": ""1036.0"", ""count"": 25155}, {""value"": ""603.0"", ""count"": 15476}, {""value"": ""574.0"", ""count"": 11076}, {""value"": ""236.0"", ""count"": 9995}, {""value"": ""170.0"", ""count"": 7286}, {""value"": ""270.0"", ""count"": 4513}, {""value"": ""2319.0"", ""count"": 3398}, {""value"": ""186.0"", ""count"": 3264}, {""value"": ""343.0"", ""count"": 2838}, {""value"": ""1155.5"", ""count"": 2779}, {""value"": ""847.0"", ""count"": 2636}, {""value"": ""231.0"", ""count"": 2297}, {""value"": ""1487.0"", ""count"": 2110}, {""value"": ""907.0"", ""count"": 1707}, {""value"": ""1055.0"", ""count"": 1417}, {""value"": ""750.5"", ""count"": 967}, {""value"": ""130.0"", ""count"": 881}, {""value"": ""217.0"", ""count"": 847}, {""value"": ""1194.5"", ""count"": 839}]"
+Breast,filt_median_umi,float64,29,0,"[{""value"": ""2928.0"", ""count"": 56192}, {""value"": ""2173.0"", ""count"": 25155}, {""value"": ""1638.0"", ""count"": 15476}, {""value"": ""1141.0"", ""count"": 11076}, {""value"": ""621.0"", ""count"": 9995}, {""value"": ""1121.0"", ""count"": 7286}, {""value"": ""957.0"", ""count"": 4513}, {""value"": ""5125.0"", ""count"": 3398}, {""value"": ""803.0"", ""count"": 3264}, {""value"": ""1088.0"", ""count"": 2838}, {""value"": ""1965.5"", ""count"": 2779}, {""value"": ""2324.5"", ""count"": 2636}, {""value"": ""798.0"", ""count"": 2297}, {""value"": ""2989.0"", ""count"": 2110}, {""value"": ""1501.0"", ""count"": 1707}, {""value"": ""2166.0"", ""count"": 1417}, {""value"": ""1419.5"", ""count"": 967}, {""value"": ""638.0"", ""count"": 841}, {""value"": ""4274.5"", ""count"": 839}, {""value"": ""377.5"", ""count"": 742}]"
+Breast,pass,bool,1,0,"[{""value"": ""True"", ""count"": 157531}]"
+Breast,ccpm_id,float64,30,0,"[{""value"": ""787.0"", ""count"": 13167}, {""value"": ""837.0"", ""count"": 12494}, {""value"": ""851.0"", ""count"": 11087}, {""value"": ""823.0"", ""count"": 11074}, {""value"": ""872.0"", ""count"": 10423}, {""value"": ""844.0"", ""count"": 10277}, {""value"": ""846.0"", ""count"": 9366}, {""value"": ""567.0"", ""count"": 7505}, {""value"": ""794.0"", ""count"": 7189}, {""value"": ""848.0"", ""count"": 6913}, {""value"": ""840.0"", ""count"": 6804}, {""value"": ""782.0"", ""count"": 6674}, {""value"": ""845.0"", ""count"": 5734}, {""value"": ""876.0"", ""count"": 5463}, {""value"": ""803.0"", ""count"": 5119}, {""value"": ""820.0"", ""count"": 4742}, {""value"": ""654.0"", ""count"": 3199}, {""value"": ""810.0"", ""count"": 3141}, {""value"": ""858.0"", ""count"": 2962}, {""value"": ""799.0"", ""count"": 2862}]"
+Breast,htapp,category,1,0,"[{""value"": ""HTAPP"", ""count"": 157531}]"
+Breast,sequenced,category,2,0,"[{""value"": ""True"", ""count"": 156543}, {""value"": ""Failed"", ""count"": 988}]"
+Breast,stage_at_diagnosis,category,7,0,"[{""value"": ""IIIA"", ""count"": 50368}, {""value"": ""IA"", ""count"": 45622}, {""value"": ""IIIC"", ""count"": 16931}, {""value"": ""IV"", ""count"": 16479}, {""value"": ""0"", ""count"": 10423}, {""value"": ""IIA"", ""count"": 10203}, {""value"": ""IB"", ""count"": 7505}]"
+Breast,metastatic_presentation,category,2,0,"[{""value"": ""Recurrent"", ""count"": 141052}, {""value"": ""De novo"", ""count"": 16479}]"
+Breast,biopsy_days_after_metastasis,category,27,0,"[{""value"": ""0"", ""count"": 30140}, {""value"": ""103"", ""count"": 13167}, {""value"": ""652"", ""count"": 11087}, {""value"": ""13"", ""count"": 11074}, {""value"": ""1"", ""count"": 10423}, {""value"": ""1199"", ""count"": 9366}, {""value"": ""827"", ""count"": 7505}, {""value"": ""1636"", ""count"": 7189}, {""value"": ""347"", ""count"": 6913}, {""value"": ""1264"", ""count"": 6674}, {""value"": ""230"", ""count"": 5734}, {""value"": ""225"", ""count"": 5463}, {""value"": ""1270"", ""count"": 5119}, {""value"": ""2354"", ""count"": 4742}, {""value"": ""501"", ""count"": 3199}, {""value"": ""8"", ""count"": 3141}, {""value"": ""2"", ""count"": 2962}, {""value"": ""165"", ""count"": 2862}, {""value"": ""21"", ""count"": 2455}, {""value"": ""35"", ""count"": 2276}]"
+Breast,ER_primary,category,4,0,"[{""value"": ""Positive"", ""count"": 100868}, {""value"": ""Negative"", ""count"": 44799}, {""value"": ""nan"", ""count"": 10917}, {""value"": ""Unknown"", ""count"": 947}]"
+Breast,ER_biopsy,category,3,0,"[{""value"": ""Positive"", ""count"": 109870}, {""value"": ""Negative"", ""count"": 44699}, {""value"": ""nan"", ""count"": 2962}]"
+Breast,PR_primary,category,4,0,"[{""value"": ""Positive"", ""count"": 98413}, {""value"": ""Negative"", ""count"": 47254}, {""value"": ""nan"", ""count"": 10917}, {""value"": ""Unknown"", ""count"": 947}]"
+Breast,PR_biopsy,category,4,0,"[{""value"": ""Negative"", ""count"": 101869}, {""value"": ""Positive"", ""count"": 44630}, {""value"": ""Low"", ""count"": 8070}, {""value"": ""nan"", ""count"": 2962}]"
+Breast,HER2_primary,category,4,0,"[{""value"": ""Negative"", ""count"": 99305}, {""value"": ""Positive"", ""count"": 32891}, {""value"": ""Unknown"", ""count"": 14418}, {""value"": ""Not applicable"", ""count"": 10917}]"
+Breast,HER2_biopsy,category,3,0,"[{""value"": ""Negative"", ""count"": 128088}, {""value"": ""Positive"", ""count"": 26481}, {""value"": ""nan"", ""count"": 2962}]"
+Breast,receptors_primary,category,8,0,"[{""value"": ""ER+/PR+/HER2-"", ""count"": 65266}, {""value"": ""ER-/PR-/HER2-"", ""count"": 26842}, {""value"": ""ER-/PR-/HER2+"", ""count"": 17957}, {""value"": ""nan"", ""count"": 16479}, {""value"": ""ER+/PR+/"", ""count"": 14418}, {""value"": ""ER+/PR+/HER2+"", ""count"": 13167}, {""value"": ""ER+/PR-/HER2-"", ""count"": 2455}, {""value"": ""HER2+"", ""count"": 947}]"
+Breast,receptors_biopsy,category,8,0,"[{""value"": ""ER+/PR-/HER2-"", ""count"": 44003}, {""value"": ""ER+/PR+/HER2-"", ""count"": 43810}, {""value"": ""ER-/PR-/HER2-"", ""count"": 32205}, {""value"": ""ER+/PR-/HER2+"", ""count"": 13167}, {""value"": ""ER-/PR-/HER2+"", ""count"": 12494}, {""value"": ""ER+/PR-low/HER2-"", ""count"": 8070}, {""value"": ""nan"", ""count"": 2962}, {""value"": ""ER+/PR+/HER2+"", ""count"": 820}]"
+Breast,site_biopsy,category,6,0,"[{""value"": ""Liver"", ""count"": 110476}, {""value"": ""Axilla"", ""count"": 19691}, {""value"": ""Neck"", ""count"": 13751}, {""value"": ""Breast"", ""count"": 5561}, {""value"": ""Bone"", ""count"": 5090}, {""value"": ""Lung"", ""count"": 2962}]"
+Breast,histology_breast,category,10,0,"[{""value"": ""Invasive ductal carcinoma"", ""count"": 101923}, {""value"": ""Invasive ductal carcinoma with apocrine features"", ""count"": 12494}, {""value"": ""Ductal carcinoma in situ"", ""count"": 10423}, {""value"": ""Invasive lobular carcinoma"", ""count"": 8055}, {""value"": ""Invasive carcinoma with ductal and lobular features"", ""count"": 7505}, {""value"": ""Invasive mucinous carcinoma"", ""count"": 6913}, {""value"": ""Carcinoma with ductal, lobular, and mucinous features"", ""count"": 5119}, {""value"": ""Carcinoma with ductal and lobular features"", ""count"": 3332}, {""value"": ""Unknown"", ""count"": 947}, {""value"": ""Invasive ductal carcinoma with mucinous features"", ""count"": 820}]"
+Breast,histology_biopsy,category,7,0,"[{""value"": ""Metastatic carcinoma"", ""count"": 141891}, {""value"": ""Caarcinoma with ductal, lobular, and mucinous features"", ""count"": 5119}, {""value"": ""Innvasive ductal carcinoma"", ""count"": 3141}, {""value"": ""Lung"", ""count"": 2962}, {""value"": ""Invasive mucinous carcinoma"", ""count"": 2276}, {""value"": ""Malignant neoplasm"", ""count"": 1719}, {""value"": ""Invasive lobular carcinoma"", ""count"": 423}]"
+Breast,sampleid,category,30,0,"[{""value"": ""HTAPP-364-SMP-1321"", ""count"": 13167}, {""value"": ""HTAPP-313-SMP-932"", ""count"": 12494}, {""value"": ""HTAPP-908-SMP-4412"", ""count"": 11087}, {""value"": ""HTAPP-917-SMP-4531"", ""count"": 11074}, {""value"": ""HTAPP-759-SMP-8359"", ""count"": 10423}, {""value"": ""HTAPP-611-SMP-3062"", ""count"": 10277}, {""value"": ""HTAPP-662-SMP-3602"", ""count"": 9366}, {""value"": ""HTAPP-982-SMP-7629"", ""count"": 7505}, {""value"": ""HTAPP-423-SMP-1741"", ""count"": 7189}, {""value"": ""HTAPP-649-SMP-3422"", ""count"": 6913}, {""value"": ""HTAPP-262-SMP-602"", ""count"": 6804}, {""value"": ""HTAPP-285-SMP-751"", ""count"": 6674}, {""value"": ""HTAPP-627-SMP-3242"", ""count"": 5734}, {""value"": ""HTAPP-812-SMP-8239"", ""count"": 5463}, {""value"": ""HTAPP-735-SMP-3841"", ""count"": 5119}, {""value"": ""HTAPP-853-SMP-4381"", ""count"": 4742}, {""value"": ""HTAPP-321-SMP-1021"", ""count"": 3199}, {""value"": ""HTAPP-745-SMP-3961"", ""count"": 3141}, {""value"": ""HTAPP-988-SMP-7749"", ""count"": 2962}, {""value"": ""HTAPP-425-SMP-1771"", ""count"": 2862}]"
+Breast,cnv_cors,float64,156085,1440,[]
+Breast,cnv_cors_max,float64,156083,1440,[]
+Breast,cnv_score,float64,282,0,[]
+Breast,cnv_ref_score,float64,30,0,"[{""value"": ""0.00145624695747372"", ""count"": 13167}, {""value"": ""0.00119149597580878"", ""count"": 12494}, {""value"": ""0.00113169412844895"", ""count"": 11087}, {""value"": ""0.0018123338936636899"", ""count"": 11074}, {""value"": ""0.00172473767429994"", ""count"": 10423}, {""value"": ""0.0025953702571144"", ""count"": 10277}, {""value"": ""0.0014222197255342"", ""count"": 9366}, {""value"": ""0.0014815544468629802"", ""count"": 7505}, {""value"": ""0.000959037579213461"", ""count"": 7189}, {""value"": ""0.00164914567671831"", ""count"": 6913}, {""value"": ""0.00168340409525514"", ""count"": 6804}, {""value"": ""0.0012128361191708"", ""count"": 6674}, {""value"": ""0.0007259334678137111"", ""count"": 5734}, {""value"": ""0.000980071680604506"", ""count"": 5463}, {""value"": ""0.00101285174108231"", ""count"": 5119}, {""value"": ""0.00145422871497652"", ""count"": 4742}, {""value"": ""0.00111226820870419"", ""count"": 3199}, {""value"": ""0.00100909556663791"", ""count"": 3141}, {""value"": ""0.000667007869066914"", ""count"": 2962}, {""value"": ""0.000944794580403827"", ""count"": 2862}]"
+Breast,cnv_score_norm,float64,281,0,[]
+Breast,cnv_score_norm_norm,float64,239,0,[]
+Breast,cnv_condition,category,1,0,"[{""value"": ""fresh"", ""count"": 157531}]"
+Breast,cnv_score_norm_norm2,float64,255,0,[]
+Breast,pam50_Basal_single,float64,21502,34851,[]
+Breast,pam50_Her2_single,float64,18444,34851,[]
+Breast,pam50_LumA_single,float64,66167,34851,[]
+Breast,pam50_LumB_single,float64,46455,34851,[]
+Breast,pam50_Normal_single,float64,58443,34851,[]
+Breast,pam50_mode_single,category,1,0,"[{""value"": ""single"", ""count"": 157531}]"
+Breast,pam50_subtype_prob_single,float64,76277,34851,[]
+Breast,pam50_Basal_cluster,float64,120,0,[]
+Breast,pam50_Her2_cluster,float64,165,0,[]
+Breast,pam50_LumA_cluster,float64,336,0,[]
+Breast,pam50_LumB_cluster,float64,313,0,[]
+Breast,pam50_Normal_cluster,float64,278,0,[]
+Breast,pam50_mode_cluster,category,1,0,"[{""value"": ""cluster"", ""count"": 157531}]"
+Breast,pam50_subtype_prob_cluster,float64,459,0,[]
+Breast,S.Score,float64,156247,0,[]
+Breast,G2M.Score,float64,157247,0,[]
+Breast,Phase,category,4,0,"[{""value"": ""G1"", ""count"": 91410}, {""value"": ""S"", ""count"": 41208}, {""value"": ""G2M"", ""count"": 24909}, {""value"": ""Undecided"", ""count"": 4}]"
+Breast,n_genes_by_counts,int32,6145,0,[]
+Breast,total_counts,float32,18790,0,[]
+Breast,total_counts_mt,float32,4081,0,[]
+Breast,pct_counts_mt,float32,136919,0,[]
+Breast,n_counts,float32,18790,0,[]
+Breast,leiden,category,53,0,[]
+Breast,compartments,category,4,0,"[{""value"": ""Malignant"", ""count"": 85033}, {""value"": ""Lymphoid"", ""count"": 34188}, {""value"": ""Myeloid"", ""count"": 23068}, {""value"": ""Stromal"", ""count"": 15242}]"
+Breast,select_cell,bool,1,0,"[{""value"": ""True"", ""count"": 157531}]"
+Breast,author_cell_type,category,17,0,"[{""value"": ""MBC"", ""count"": 82965}, {""value"": ""T"", ""count"": 25759}, {""value"": ""Macrophage"", ""count"": 18744}, {""value"": ""Fibroblast"", ""count"": 7777}, {""value"": ""Endothelial"", ""count"": 5617}, {""value"": ""NK"", ""count"": 3496}, {""value"": ""Monocyte"", ""count"": 3314}, {""value"": ""B_plasma"", ""count"": 2945}, {""value"": ""B"", ""count"": 1988}, {""value"": ""MBC_stem-like"", ""count"": 1680}, {""value"": ""Hepatocyte"", ""count"": 1298}, {""value"": ""Erythrocyte"", ""count"": 742}, {""value"": ""MBC_chondroid"", ""count"": 388}, {""value"": ""Keratinocyte"", ""count"": 297}, {""value"": ""Chondrocyte"", ""count"": 253}, {""value"": ""Mast"", ""count"": 238}, {""value"": ""Neutrophil"", ""count"": 30}]"
+Breast,cell_type_ontology_term_id,category,15,0,"[{""value"": ""CL:0001064"", ""count"": 85033}, {""value"": ""CL:0000084"", ""count"": 25759}, {""value"": ""CL:0000235"", ""count"": 18744}, {""value"": ""CL:0000057"", ""count"": 7777}, {""value"": ""CL:0000115"", ""count"": 5617}, {""value"": ""CL:0000814"", ""count"": 3496}, {""value"": ""CL:0000576"", ""count"": 3314}, {""value"": ""CL:0000786"", ""count"": 2945}, {""value"": ""CL:0000236"", ""count"": 1988}, {""value"": ""CL:0000182"", ""count"": 1298}, {""value"": ""CL:0000232"", ""count"": 742}, {""value"": ""CL:0000312"", ""count"": 297}, {""value"": ""CL:0000138"", ""count"": 253}, {""value"": ""CL:0000097"", ""count"": 238}, {""value"": ""CL:0000775"", ""count"": 30}]"
+Breast,development_stage_ontology_term_id,category,21,0,"[{""value"": ""HsapDv:0000148"", ""count"": 24791}, {""value"": ""HsapDv:0000149"", ""count"": 18286}, {""value"": ""HsapDv:0000134"", ""count"": 12494}, {""value"": ""HsapDv:0000152"", ""count"": 11087}, {""value"": ""HsapDv:0000122"", ""count"": 10846}, {""value"": ""HsapDv:0000144"", ""count"": 10277}, {""value"": ""HsapDv:0000132"", ""count"": 9415}, {""value"": ""HsapDv:0000137"", ""count"": 9366}, {""value"": ""HsapDv:0000135"", ""count"": 7505}, {""value"": ""HsapDv:0000151"", ""count"": 7197}, {""value"": ""HsapDv:0000158"", ""count"": 7189}, {""value"": ""HsapDv:0000130"", ""count"": 6681}, {""value"": ""HsapDv:0000131"", ""count"": 6674}, {""value"": ""HsapDv:0000129"", ""count"": 3782}, {""value"": ""HsapDv:0000126"", ""count"": 3199}, {""value"": ""HsapDv:0000124"", ""count"": 2862}, {""value"": ""HsapDv:0000146"", ""count"": 2276}, {""value"": ""HsapDv:0000138"", ""count"": 1719}, {""value"": ""HsapDv:0000154"", ""count"": 877}, {""value"": ""HsapDv:0000123"", ""count"": 565}]"
+Breast,sex_ontology_term_id,category,1,0,"[{""value"": ""PATO:0000383"", ""count"": 157531}]"
+Breast,self_reported_ethnicity_ontology_term_id,category,2,0,"[{""value"": ""unknown"", ""count"": 138947}, {""value"": ""HANCESTRO:0847"", ""count"": 18584}]"
+Breast,disease_ontology_term_id,category,1,0,"[{""value"": ""MONDO:0007254"", ""count"": 157531}]"
+Breast,tissue_ontology_term_id,category,6,0,"[{""value"": ""UBERON:0002107"", ""count"": 110476}, {""value"": ""UBERON:0009472"", ""count"": 19691}, {""value"": ""UBERON:0000974"", ""count"": 13751}, {""value"": ""UBERON:0000310"", ""count"": 5561}, {""value"": ""UBERON:0013706"", ""count"": 5090}, {""value"": ""UBERON:0002048"", ""count"": 2962}]"
+Breast,is_primary_data,bool,1,0,"[{""value"": ""True"", ""count"": 157531}]"
+Breast,assay_ontology_term_id,category,2,0,"[{""value"": ""EFO:0009922"", ""count"": 92132}, {""value"": ""EFO:0009899"", ""count"": 65399}]"
+Breast,suspension_type,category,1,0,"[{""value"": ""cell"", ""count"": 157531}]"
+Breast,donor_id,category,30,0,"[{""value"": ""HTAPP-364"", ""count"": 13167}, {""value"": ""HTAPP-313"", ""count"": 12494}, {""value"": ""HTAPP-908"", ""count"": 11087}, {""value"": ""HTAPP-917"", ""count"": 11074}, {""value"": ""HTAPP-759"", ""count"": 10423}, {""value"": ""HTAPP-611"", ""count"": 10277}, {""value"": ""HTAPP-662"", ""count"": 9366}, {""value"": ""HTAPP-982"", ""count"": 7505}, {""value"": ""HTAPP-423"", ""count"": 7189}, {""value"": ""HTAPP-649"", ""count"": 6913}, {""value"": ""HTAPP-262"", ""count"": 6804}, {""value"": ""HTAPP-285"", ""count"": 6674}, {""value"": ""HTAPP-627"", ""count"": 5734}, {""value"": ""HTAPP-812"", ""count"": 5463}, {""value"": ""HTAPP-735"", ""count"": 5119}, {""value"": ""HTAPP-853"", ""count"": 4742}, {""value"": ""HTAPP-321"", ""count"": 3199}, {""value"": ""HTAPP-745"", ""count"": 3141}, {""value"": ""HTAPP-988"", ""count"": 2962}, {""value"": ""HTAPP-425"", ""count"": 2862}]"
+Breast,tissue_type,category,1,0,"[{""value"": ""tissue"", ""count"": 157531}]"
+Breast,cell_type,category,15,0,"[{""value"": ""malignant cell"", ""count"": 85033}, {""value"": ""T cell"", ""count"": 25759}, {""value"": ""macrophage"", ""count"": 18744}, {""value"": ""fibroblast"", ""count"": 7777}, {""value"": ""endothelial cell"", ""count"": 5617}, {""value"": ""mature NK T cell"", ""count"": 3496}, {""value"": ""monocyte"", ""count"": 3314}, {""value"": ""plasma cell"", ""count"": 2945}, {""value"": ""B cell"", ""count"": 1988}, {""value"": ""hepatocyte"", ""count"": 1298}, {""value"": ""erythrocyte"", ""count"": 742}, {""value"": ""keratinocyte"", ""count"": 297}, {""value"": ""chondrocyte"", ""count"": 253}, {""value"": ""mast cell"", ""count"": 238}, {""value"": ""neutrophil"", ""count"": 30}]"
+Breast,assay,category,2,0,"[{""value"": ""10x 3' v3"", ""count"": 92132}, {""value"": ""10x 3' v2"", ""count"": 65399}]"
+Breast,disease,category,1,0,"[{""value"": ""breast cancer"", ""count"": 157531}]"
+Breast,sex,category,1,0,"[{""value"": ""female"", ""count"": 157531}]"
+Breast,tissue,category,6,0,"[{""value"": ""liver"", ""count"": 110476}, {""value"": ""axilla"", ""count"": 19691}, {""value"": ""neck"", ""count"": 13751}, {""value"": ""breast"", ""count"": 5561}, {""value"": ""bone spine"", ""count"": 5090}, {""value"": ""lung"", ""count"": 2962}]"
+Breast,self_reported_ethnicity,category,2,0,"[{""value"": ""unknown"", ""count"": 138947}, {""value"": ""Asian"", ""count"": 18584}]"
+Breast,development_stage,category,21,0,"[{""value"": ""54-year-old stage"", ""count"": 24791}, {""value"": ""55-year-old stage"", ""count"": 18286}, {""value"": ""40-year-old stage"", ""count"": 12494}, {""value"": ""58-year-old stage"", ""count"": 11087}, {""value"": ""28-year-old stage"", ""count"": 10846}, {""value"": ""50-year-old stage"", ""count"": 10277}, {""value"": ""38-year-old stage"", ""count"": 9415}, {""value"": ""43-year-old stage"", ""count"": 9366}, {""value"": ""41-year-old stage"", ""count"": 7505}, {""value"": ""57-year-old stage"", ""count"": 7197}, {""value"": ""64-year-old stage"", ""count"": 7189}, {""value"": ""36-year-old stage"", ""count"": 6681}, {""value"": ""37-year-old stage"", ""count"": 6674}, {""value"": ""35-year-old stage"", ""count"": 3782}, {""value"": ""32-year-old stage"", ""count"": 3199}, {""value"": ""30-year-old stage"", ""count"": 2862}, {""value"": ""52-year-old stage"", ""count"": 2276}, {""value"": ""44-year-old stage"", ""count"": 1719}, {""value"": ""60-year-old stage"", ""count"": 877}, {""value"": ""29-year-old stage"", ""count"": 565}]"
+Breast,observation_joinid,str,157531,0,[]
+Colorectal,total_counts,float32,1175,0,[]
+Colorectal,log1p_total_counts,float32,1175,0,[]
+Colorectal,Sample ID,category,3,0,"[{""value"": ""KG183M2"", ""count"": 667}, {""value"": ""KG183M"", ""count"": 360}, {""value"": ""KG183P"", ""count"": 176}]"
+Colorectal,PhenoGraph_clusters,category,8,0,"[{""value"": ""0"", ""count"": 332}, {""value"": ""1"", ""count"": 191}, {""value"": ""2"", ""count"": 182}, {""value"": ""3"", ""count"": 152}, {""value"": ""4"", ""count"": 129}, {""value"": ""5"", ""count"": 108}, {""value"": ""6"", ""count"": 66}, {""value"": ""7"", ""count"": 43}]"
+Colorectal,Patient,category,1,0,"[{""value"": ""183"", ""count"": 1203}]"
+Colorectal,Primary Site,category,1,0,"[{""value"": ""Sigmoid"", ""count"": 1203}]"
+Colorectal,Sample Type,category,2,0,"[{""value"": ""Metastasis"", ""count"": 1027}, {""value"": ""Primary"", ""count"": 176}]"
+Colorectal,Site,category,1,176,"[{""value"": ""Liver"", ""count"": 1027}, {""value"": ""<NA>"", ""count"": 176}]"
+Colorectal,DC 1,float32,1203,0,[]
+Colorectal,DC 2,float32,1203,0,[]
+Colorectal,DC 3,float32,1203,0,[]
+Colorectal,DC 4,float32,1203,0,[]
+Colorectal,Module Absorptive Intestine Score,float64,1203,0,[]
+Colorectal,Module EMT Score,float64,1203,0,[]
+Colorectal,Module Injury Repair Score,float64,1203,0,[]
+Colorectal,Module Squamous Score,float64,1203,0,[]
+Colorectal,Module Neuroendocrine Score,float64,1203,0,[]
+Colorectal,Module Endoderm Development Score,float64,1203,0,[]
+Colorectal,Module Tumor ISC-like Score,float64,1203,0,[]
+Colorectal,Module Secretory Intestine Score,float64,1203,0,[]
+Colorectal,Module Intestine Score,float64,1203,0,[]
+Colorectal,"Fetal, Conserved",float64,1203,0,[]
+Colorectal,Treatment,category,1,0,"[{""value"": ""True"", ""count"": 1203}]"
+Colorectal,donor_id,category,1,0,"[{""value"": ""HTA8_6023"", ""count"": 1203}]"
+Colorectal,development_stage_ontology_term_id,category,1,0,"[{""value"": ""HsapDv:0000149"", ""count"": 1203}]"
+Colorectal,sex_ontology_term_id,category,1,0,"[{""value"": ""PATO:0000383"", ""count"": 1203}]"
+Colorectal,self_reported_ethnicity_ontology_term_id,category,1,0,"[{""value"": ""HANCESTRO:0612"", ""count"": 1203}]"
+Colorectal,disease_ontology_term_id,category,1,0,"[{""value"": ""MONDO:0005575"", ""count"": 1203}]"
+Colorectal,tissue_type,category,1,0,"[{""value"": ""tissue"", ""count"": 1203}]"
+Colorectal,tissue_ontology_term_id,category,2,0,"[{""value"": ""UBERON:0002107"", ""count"": 1027}, {""value"": ""UBERON:0001159"", ""count"": 176}]"
+Colorectal,cell_type_ontology_term_id,category,1,0,"[{""value"": ""CL:0001064"", ""count"": 1203}]"
+Colorectal,assay_ontology_term_id,category,1,0,"[{""value"": ""EFO:0009922"", ""count"": 1203}]"
+Colorectal,suspension_type,category,1,0,"[{""value"": ""cell"", ""count"": 1203}]"
+Colorectal,Tumor Status,category,1,0,"[{""value"": ""Tumor"", ""count"": 1203}]"
+Colorectal,is_primary_data,bool,1,0,"[{""value"": ""False"", ""count"": 1203}]"
+Colorectal,cell_type,category,1,0,"[{""value"": ""malignant cell"", ""count"": 1203}]"
+Colorectal,assay,category,1,0,"[{""value"": ""10x 3' v3"", ""count"": 1203}]"
+Colorectal,disease,category,1,0,"[{""value"": ""colorectal cancer"", ""count"": 1203}]"
+Colorectal,sex,category,1,0,"[{""value"": ""female"", ""count"": 1203}]"
+Colorectal,tissue,category,2,0,"[{""value"": ""liver"", ""count"": 1027}, {""value"": ""sigmoid colon"", ""count"": 176}]"
+Colorectal,self_reported_ethnicity,category,1,0,"[{""value"": ""Hispanic or Latin"", ""count"": 1203}]"
+Colorectal,development_stage,category,1,0,"[{""value"": ""55-year-old stage"", ""count"": 1203}]"
+Colorectal,observation_joinid,str,1203,0,[]

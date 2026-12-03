@@ -1,0 +1,373 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "dataset": "Liver cancer / HCC",
+    "input_file": "D:\\bspai\\data\\raw\\GSE156625_HCCscanpyobj.h5ad",
+    "input_modified": false,
+    "stages_completed": [
+        "Dataset validation",
+        "Expression matrix verification",
+        "Gene identifier inspection",
+        "Cell quality-control inspection",
+        "Gene quality-control inspection",
+        "Metadata inspection",
+        "Normalization readiness assessment",
+        "Output validation"
+    ],
+    "warnings": [
+        "This program performs inspection and validation only. It does not normalize, filter, or rewrite expression data."
+    ],
+    "dataset_validation": {
+        "cells": 73589,
+        "features_in_X": 2608,
+        "raw_available": true,
+        "observation_metadata_columns": 11,
+        "gene_metadata_columns": 2,
+        "observation_names_unique": true,
+        "gene_names_unique": true,
+        "observation_names_missing": 0,
+        "gene_names_missing": 0,
+        "features_in_raw_X": 19852
+    },
+    "matrix_verification": {
+        "X": {
+            "shape": [
+                73589,
+                2608
+            ],
+            "sample_shape": [
+                200,
+                500
+            ],
+            "sample_size": 100000,
+            "finite_values": 100000,
+            "non_finite_values": 0,
+            "minimum": -2.112653970718384,
+            "maximum": 10.0,
+            "mean": -0.036980562609961874,
+            "negative_values": 97403,
+            "zero_fraction": 0.0,
+            "nonzero_fraction": 1.0,
+            "integer_like_fraction": 0.00163
+        },
+        "raw.X": {
+            "shape": [
+                73589,
+                19852
+            ],
+            "sample_shape": [
+                200,
+                500
+            ],
+            "sample_size": 100000,
+            "finite_values": 100000,
+            "non_finite_values": 0,
+            "minimum": 0.0,
+            "maximum": 6.228510856628418,
+            "mean": 0.032634282994270326,
+            "negative_values": 0,
+            "zero_fraction": 0.9687,
+            "nonzero_fraction": 0.0313,
+            "integer_like_fraction": 0.9687
+        }
+    },
+    "gene_identifier_inspection": {
+        "gene_identifier_source": "var_names",
+        "number_of_features": 2608,
+        "unique_identifiers": 2608,
+        "duplicate_identifiers": 0,
+        "empty_identifiers": 0,
+        "example_identifiers": [
+            "FO538757.2",
+            "KLHL17",
+            "HES4",
+            "AGRN",
+            "TNFRSF4",
+            "SCNN1D",
+            "ACAP3",
+            "DVL1",
+            "CCNL2",
+            "VWA1",
+            "ATAD3B",
+            "ATAD3A",
+            "NADK",
+            "RP5-892K4.1",
+            "PLCH2"
+        ],
+        "variable_metadata_columns": [
+            "gene_ids",
+            "n_cells"
+        ],
+        "candidate_identifier_columns": [
+            {
+                "column": "gene_ids",
+                "dtype": "category",
+                "missing_values": 0,
+                "examples": [
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan",
+                    "nan"
+                ]
+            }
+        ]
+    },
+    "cell_quality_control": {
+        "available_qc_columns": [
+            "n_genes",
+            "percent_mito",
+            "n_counts"
+        ],
+        "column_statistics": {
+            "n_genes": {
+                "non_missing": 73589,
+                "missing": 0,
+                "minimum": 200.0,
+                "median": 539.0,
+                "maximum": 5924.0
+            },
+            "percent_mito": {
+                "non_missing": 73589,
+                "missing": 0,
+                "minimum": 0.0,
+                "median": 0.022271715104579926,
+                "maximum": 0.049987565726041794
+            },
+            "n_counts": {
+                "non_missing": 73589,
+                "missing": 0,
+                "minimum": 233.0,
+                "median": 1185.0,
+                "maximum": 58378.0
+            }
+        },
+        "possible_qc_columns": [
+            "n_genes",
+            "percent_mito",
+            "n_counts"
+        ]
+    },
+    "gene_quality_control": {
+        "method": "Representative sample of X",
+        "sampled_cells": 200,
+        "sampled_genes": 500,
+        "genes_detected_in_at_least_one_sampled_cell": 412,
+        "genes_not_detected_in_sample": 88,
+        "mean_detection_fraction": 0.03075,
+        "median_detection_fraction": 0.015,
+        "note": "These are sample-based estimates, not full-dataset gene QC statistics. No genes were removed."
+    },
+    "metadata_inspection": {
+        "observation_columns": [
+            "n_genes",
+            "percent_mito",
+            "n_counts",
+            "louvain",
+            "patient_id",
+            "patient_tumorsection",
+            "NormalvsTumor",
+            "patientno",
+            "PNC",
+            "PIC",
+            "ViralvsNonViral"
+        ],
+        "variable_columns": [
+            "gene_ids",
+            "n_cells"
+        ],
+        "unstructured_keys": [
+            "NormalvsTumor_colors",
+            "PNC_colors",
+            "ViralvsNonViral_colors",
+            "louvain",
+            "louvain_colors",
+            "neighbors",
+            "patientno_colors",
+            "pca",
+            "rank_genes_groups"
+        ],
+        "selected_metadata_summaries": {
+            "NormalvsTumor": {
+                "unique_values": 2,
+                "missing_values": 0,
+                "value_counts": {
+                    "T": 57254,
+                    "N": 16335
+                }
+            },
+            "patient_id": {
+                "unique_values": 58,
+                "missing_values": 0,
+                "value_counts": {
+                    "25": 4971,
+                    "22": 4323,
+                    "41": 4250,
+                    "13": 3552,
+                    "16": 3412,
+                    "26": 2626,
+                    "54": 2264,
+                    "50": 2210,
+                    "29": 2132,
+                    "34": 2119,
+                    "33": 2070,
+                    "12": 2000,
+                    "52": 1957,
+                    "23": 1908,
+                    "58": 1865,
+                    "37": 1742,
+                    "47": 1725,
+                    "49": 1620,
+                    "24": 1618,
+                    "39": 1568,
+                    "15": 1562,
+                    "28": 1484,
+                    "55": 1463,
+                    "38": 1335,
+                    "27": 1303,
+                    "4": 1290,
+                    "8": 1240,
+                    "17": 1227,
+                    "10": 1066,
+                    "9": 920
+                }
+            },
+            "patientno": {
+                "unique_values": 15,
+                "missing_values": 0,
+                "value_counts": {
+                    "P3": 11369,
+                    "P6": 9215,
+                    "P15": 7160,
+                    "P5": 6951,
+                    "P8": 6185,
+                    "P9": 5853,
+                    "P13": 5649,
+                    "P7": 4919,
+                    "P10": 4818,
+                    "P2": 4088,
+                    "P1": 2497,
+                    "P14": 2052,
+                    "P4": 1747,
+                    "P11": 698,
+                    "HN1": 388
+                }
+            },
+            "patient_tumorsection": {
+                "unique_values": 58,
+                "missing_values": 0,
+                "value_counts": {
+                    "P6_T1": 4971,
+                    "P5_T1": 4323,
+                    "P10_N": 4250,
+                    "P3_T2": 3552,
+                    "P3_T5": 3412,
+                    "P6_T2": 2626,
+                    "P15_N": 2264,
+                    "P13_T4": 2210,
+                    "P7_T2": 2132,
+                    "P8_T4": 2119,
+                    "P8_T3": 2070,
+                    "P3_T1": 2000,
+                    "P14_T1": 1957,
+                    "P5_T2": 1908,
+                    "P15_T4T5": 1865,
+                    "P9_T1": 1742,
+                    "P13_N": 1725,
+                    "P13_T3": 1620,
+                    "P6_N": 1618,
+                    "P9_T3": 1568,
+                    "P3_T4": 1562,
+                    "P7_T1": 1484,
+                    "P15_T1": 1463,
+                    "P9_T2": 1335,
+                    "P7_N": 1303,
+                    "P1_T3": 1290,
+                    "P2_T1": 1240,
+                    "P4_N": 1227,
+                    "P2_T3": 1066,
+                    "P2_T2": 920
+                }
+            },
+            "ViralvsNonViral": {
+                "unique_values": 2,
+                "missing_values": 0,
+                "value_counts": {
+                    "Negative": 57588,
+                    "Positive": 16001
+                }
+            },
+            "louvain": {
+                "unique_values": 29,
+                "missing_values": 0,
+                "value_counts": {
+                    "0": 10042,
+                    "1": 7557,
+                    "2": 5559,
+                    "3": 4920,
+                    "4": 4396,
+                    "6": 4011,
+                    "5": 3747,
+                    "7": 3661,
+                    "11": 3046,
+                    "9": 2969,
+                    "8": 2967,
+                    "12": 2866,
+                    "10": 2649,
+                    "14": 1935,
+                    "13": 1891,
+                    "15": 1871,
+                    "16": 1842,
+                    "18": 1376,
+                    "17": 1269,
+                    "19": 1110,
+                    "20": 947,
+                    "21": 920,
+                    "22": 573,
+                    "23": 347,
+                    "24": 336,
+                    "25": 295,
+                    "26": 194,
+                    "27": 174,
+                    "28": 119
+                }
+            }
+        }
+    },
+    "normalization_readiness": {
+        "normalization_performed": false,
+        "filtering_performed": false,
+        "decision": "Further investigation required",
+        "checks": [
+            {
+                "matrix": "X",
+                "integer_like_fraction": 0.00163,
+                "negative_values_in_sample": 97403,
+                "interpretation": "Numerical characteristics are preliminary. Consult source documentation before choosing a normalization method."
+            },
+            {
+                "matrix": "raw.X",
+                "integer_like_fraction": 0.9687,
+                "negative_values_in_sample": 0,
+                "interpretation": "Numerical characteristics are preliminary. Consult source documentation before choosing a normalization method."
+            }
+        ],
+        "reason": "Numerical samples alone cannot prove whether a matrix contains raw counts, normalized expression, or transformed expression.",
+        "recommended_next_steps": [
+            "Review the original study's data-processing methods.",
+            "Determine the provenance of X and raw.X.",
+            "Check whether raw counts are available.",
+            "Choose a normalization strategy only after provenance has been established."
+        ]
+    },
+    "output_validation": {
+        "required_sections_present": true,
+        "missing_sections": [],
+        "original_dataset_modified": false,
+        "output_report": "D:\\bspai\\results\\preprocessing\\liver_cancer_complete_preprocessing_report.json"
+    }
+}

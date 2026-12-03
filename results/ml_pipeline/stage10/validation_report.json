@@ -1,0 +1,66 @@
+{
+    "project": "BiSpec Pairwise AI",
+    "stage": 10,
+    "stage_name": "Ranking Validation and Sensitivity Analysis",
+    "execution_time": "2026-12-03T11:27:31.128185",
+    "stage7_records": 408,
+    "stage9_records": 408,
+    "cancer_contexts": [
+        "breast",
+        "colorectal",
+        "liver"
+    ],
+    "coverage": [
+        {
+            "cancer": "breast",
+            "records": 136,
+            "unique_pairs": 136,
+            "unique_targets": 16,
+            "expected_pairs": 136,
+            "coverage_valid": true
+        },
+        {
+            "cancer": "colorectal",
+            "records": 136,
+            "unique_pairs": 136,
+            "unique_targets": 16,
+            "expected_pairs": 136,
+            "coverage_valid": true
+        },
+        {
+            "cancer": "liver",
+            "records": 136,
+            "unique_pairs": 136,
+            "unique_targets": 16,
+            "expected_pairs": 136,
+            "coverage_valid": true
+        }
+    ],
+    "duplicate_pair_records": 0,
+    "feature_mapping": {
+        "coexpression": [
+            "pair_coexpression_mean"
+        ],
+        "expression": [
+            "pair_mean_expression"
+        ],
+        "protein_association": [
+            "string_score_normalized"
+        ]
+    },
+    "missing_evidence_categories": [
+        "pathway",
+        "normal_tissue"
+    ],
+    "scenario_count": 4,
+    "stage9_comparison_records": 408,
+    "stage9_matching_records": 408,
+    "limitations": [
+        "This is an evidence-based ranking, not an XGBoost prediction.",
+        "Pathway and normal-tissue features are used only if the exact configured columns are present.",
+        "STRING association does not establish physical binding.",
+        "RNA co-expression does not establish protein co-localization.",
+        "Sensitivity analysis tests weight choices, not biological truth.",
+        "Percentile scores are relative within each cancer context."
+    ]
+}

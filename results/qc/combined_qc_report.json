@@ -1,0 +1,98 @@
+{
+    "Liver": {
+        "cells": 73589,
+        "genes": 2608,
+        "total_counts": {
+            "minimum": -2090.44189453125,
+            "median": -150.83566284179688,
+            "mean": -34.54596580255629,
+            "maximum": 2979.9833984375
+        },
+        "detected_genes_per_cell": {
+            "minimum": 2.0,
+            "median": 47.0,
+            "mean": 71.56705485874248,
+            "maximum": 880.0
+        },
+        "mitochondrial_percentage": {
+            "minimum": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "maximum": 0.0
+        },
+        "genes_detected_in_cells": {
+            "minimum": 54.0,
+            "median": 840.5,
+            "mean": 2019.3819018404909,
+            "maximum": 36516.0
+        },
+        "cells_with_zero_counts": 0,
+        "genes_detected_in_fewer_than_3_cells": 0,
+        "mitochondrial_genes_found": 0,
+        "status": "SUCCESS"
+    },
+    "Breast": {
+        "cells": 157531,
+        "genes": 26843,
+        "total_counts": {
+            "minimum": 114.82037353515625,
+            "median": 2561.4404296875,
+            "mean": 2446.992305082835,
+            "maximum": 4869.6533203125
+        },
+        "detected_genes_per_cell": {
+            "minimum": 100.0,
+            "median": 1737.0,
+            "mean": 2057.047438281989,
+            "maximum": 7259.0
+        },
+        "mitochondrial_percentage": {
+            "minimum": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "maximum": 0.0
+        },
+        "genes_detected_in_cells": {
+            "minimum": 0.0,
+            "median": 1996.0,
+            "mean": 12072.001639161048,
+            "maximum": 155715.0
+        },
+        "cells_with_zero_counts": 0,
+        "genes_detected_in_fewer_than_3_cells": 75,
+        "mitochondrial_genes_found": 0,
+        "status": "SUCCESS"
+    },
+    "Colorectal": {
+        "cells": 1203,
+        "genes": 25344,
+        "total_counts": {
+            "minimum": 1089.2774658203125,
+            "median": 3904.848876953125,
+            "mean": 3491.9095183996387,
+            "maximum": 5855.99853515625
+        },
+        "detected_genes_per_cell": {
+            "minimum": 314.0,
+            "median": 3635.0,
+            "mean": 3913.7547797173734,
+            "maximum": 10274.0
+        },
+        "mitochondrial_percentage": {
+            "minimum": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "maximum": 0.0
+        },
+        "genes_detected_in_cells": {
+            "minimum": 0.0,
+            "median": 32.0,
+            "mean": 185.77363478535352,
+            "maximum": 1201.0
+        },
+        "cells_with_zero_counts": 0,
+        "genes_detected_in_fewer_than_3_cells": 8392,
+        "mitochondrial_genes_found": 0,
+        "status": "SUCCESS"
+    }
+}

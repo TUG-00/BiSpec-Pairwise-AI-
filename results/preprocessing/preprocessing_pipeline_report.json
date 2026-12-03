@@ -1,0 +1,212 @@
+{
+  "project": "BiSpec Pairwise AI",
+  "purpose": "Conservative dataset cleaning and output validation",
+  "datasets": [
+    {
+      "dataset": "breast_cancer",
+      "source_file": "D:\\bspai\\data\\raw\\breast_cancer.h5ad",
+      "output_file": "D:\\bspai\\data\\processed\\breast_cancer_processed.h5ad",
+      "selected_matrix": "X",
+      "normalization_applied": false,
+      "log_transform_applied": false,
+      "biological_qc_thresholds_applied": false,
+      "gene_harmonization_applied": false,
+      "warnings": [
+        "Matrix provenance is not fully established; expression values were preserved.",
+        "The selected matrix name raw.X does not itself prove raw-count status.",
+        "No arbitrary biological QC thresholds were applied."
+      ],
+      "input_shape": [
+        157531,
+        26843
+      ],
+      "input_matrix_statistics": {
+        "shape": [
+          157531,
+          26843
+        ],
+        "dtype": "float32",
+        "sparse": true,
+        "minimum_stored_or_implicit": 0.0,
+        "maximum": 9.185705184936523,
+        "negative_stored_values": 0,
+        "non_finite_stored_values": 0,
+        "zero_fraction_approx": 0.9233674537763294,
+        "integer_like_fraction_approx": 0.9233680355285181,
+        "note": "Sparse matrix statistics account for implicit zeros; minimum is 0 when implicit zeros exist."
+      },
+      "cells_removed_nonfinite": 0,
+      "cells_retained": 157531,
+      "gene_identifier_source": "var['feature_name']",
+      "genes_removed_missing_identifier": 0,
+      "genes_removed_duplicate_identifier": 9,
+      "output_shape": [
+        157531,
+        26834
+      ],
+      "output_matrix_statistics": {
+        "shape": [
+          157531,
+          26834
+        ],
+        "dtype": "float32",
+        "sparse": true,
+        "minimum_stored_or_implicit": 0.0,
+        "maximum": 9.185705184936523,
+        "negative_stored_values": 0,
+        "non_finite_stored_values": 0,
+        "zero_fraction_approx": 0.923360466620149,
+        "integer_like_fraction_approx": 0.9233610483308907,
+        "note": "Sparse matrix statistics account for implicit zeros; minimum is 0 when implicit zeros exist."
+      },
+      "output_validation": {
+        "obs_names_unique": true,
+        "var_names_unique": true,
+        "all_values_finite": true,
+        "output_file_created": true
+      },
+      "output_size_bytes": 689641084,
+      "status": "success"
+    },
+    {
+      "dataset": "liver_cancer",
+      "source_file": "D:\\bspai\\data\\raw\\GSE156625_HCCscanpyobj.h5ad",
+      "output_file": "D:\\bspai\\data\\processed\\liver_cancer_processed.h5ad",
+      "selected_matrix": "raw.X",
+      "normalization_applied": false,
+      "log_transform_applied": false,
+      "biological_qc_thresholds_applied": false,
+      "gene_harmonization_applied": false,
+      "warnings": [
+        "Matrix provenance is not fully established; expression values were preserved.",
+        "The selected matrix name raw.X does not itself prove raw-count status.",
+        "No arbitrary biological QC thresholds were applied."
+      ],
+      "input_shape": [
+        73589,
+        19852
+      ],
+      "input_matrix_statistics": {
+        "shape": [
+          73589,
+          19852
+        ],
+        "dtype": "float32",
+        "sparse": true,
+        "minimum_stored_or_implicit": 0.0,
+        "maximum": 9.875654220581055,
+        "negative_stored_values": 0,
+        "non_finite_stored_values": 0,
+        "zero_fraction_approx": 0.9659409894535794,
+        "integer_like_fraction_approx": 0.9659409901380942,
+        "note": "Sparse matrix statistics account for implicit zeros; minimum is 0 when implicit zeros exist."
+      },
+      "cells_removed_nonfinite": 0,
+      "cells_retained": 73589,
+      "gene_identifier_source": "var['gene_ids']",
+      "genes_removed_missing_identifier": 0,
+      "genes_removed_duplicate_identifier": 19851,
+      "output_shape": [
+        73589,
+        1
+      ],
+      "output_matrix_statistics": {
+        "shape": [
+          73589,
+          1
+        ],
+        "dtype": "float32",
+        "sparse": true,
+        "minimum_stored_or_implicit": 0.0,
+        "maximum": 0.6931471824645996,
+        "negative_stored_values": 0,
+        "non_finite_stored_values": 0,
+        "zero_fraction_approx": 0.9996466863254019,
+        "integer_like_fraction_approx": 0.9996466863254019,
+        "note": "Sparse matrix statistics account for implicit zeros; minimum is 0 when implicit zeros exist."
+      },
+      "output_validation": {
+        "obs_names_unique": true,
+        "var_names_unique": true,
+        "all_values_finite": true,
+        "output_file_created": true
+      },
+      "output_size_bytes": 3838629,
+      "status": "success"
+    },
+    {
+      "dataset": "colorectal_cancer",
+      "source_file": "D:\\bspai\\data\\raw\\colorectal_cancer.h5ad",
+      "output_file": "D:\\bspai\\data\\processed\\colorectal_cancer_processed.h5ad",
+      "selected_matrix": "X",
+      "normalization_applied": false,
+      "log_transform_applied": false,
+      "biological_qc_thresholds_applied": false,
+      "gene_harmonization_applied": false,
+      "warnings": [
+        "Matrix provenance is not fully established; expression values were preserved.",
+        "The selected matrix name raw.X does not itself prove raw-count status.",
+        "No arbitrary biological QC thresholds were applied."
+      ],
+      "input_shape": [
+        1203,
+        25344
+      ],
+      "input_matrix_statistics": {
+        "shape": [
+          1203,
+          25344
+        ],
+        "dtype": "float32",
+        "sparse": true,
+        "minimum_stored_or_implicit": 0.0,
+        "maximum": 8.980631828308105,
+        "negative_stored_values": 0,
+        "non_finite_stored_values": 0,
+        "zero_fraction_approx": 0.8455747009265556,
+        "integer_like_fraction_approx": 0.8455750289155058,
+        "note": "Sparse matrix statistics account for implicit zeros; minimum is 0 when implicit zeros exist."
+      },
+      "cells_removed_nonfinite": 0,
+      "cells_retained": 1203,
+      "gene_identifier_source": "var['feature_name']",
+      "genes_removed_missing_identifier": 0,
+      "genes_removed_duplicate_identifier": 5,
+      "output_shape": [
+        1203,
+        25339
+      ],
+      "output_matrix_statistics": {
+        "shape": [
+          1203,
+          25339
+        ],
+        "dtype": "float32",
+        "sparse": true,
+        "minimum_stored_or_implicit": 0.0,
+        "maximum": 8.980631828308105,
+        "negative_stored_values": 0,
+        "non_finite_stored_values": 0,
+        "zero_fraction_approx": 0.8455442618705482,
+        "integer_like_fraction_approx": 0.8455445899242187,
+        "note": "Sparse matrix statistics account for implicit zeros; minimum is 0 when implicit zeros exist."
+      },
+      "output_validation": {
+        "obs_names_unique": true,
+        "var_names_unique": true,
+        "all_values_finite": true,
+        "output_file_created": true
+      },
+      "output_size_bytes": 14194916,
+      "status": "success"
+    }
+  ],
+  "failures": [],
+  "important_limitations": [
+    "This script does not establish biological matrix provenance.",
+    "No normalization/log transformation was performed.",
+    "No biological cell-quality thresholds were applied.",
+    "Output matrices may have different expression scales and gene sets.",
+    "Do not combine datasets or train the ranking model until expression scales, gene identifiers, labels, and validation design are addressed."
+  ]
+}

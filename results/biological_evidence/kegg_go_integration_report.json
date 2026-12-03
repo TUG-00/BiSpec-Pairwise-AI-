@@ -1,0 +1,57 @@
+{
+  "status": "COMPLETED",
+  "analysis_type": "Exploratory over-representation analysis of the literature-informed candidate panel",
+  "organism": "hsapiens",
+  "candidate_genes_submitted": [
+    "CD276",
+    "CEACAM5",
+    "CEACAM6",
+    "CLDN6",
+    "EGFR",
+    "EPCAM",
+    "ERBB2",
+    "ERBB3",
+    "FAP",
+    "GPC3",
+    "GPNMB",
+    "MET",
+    "MSLN",
+    "MUC1",
+    "NECTIN4",
+    "PTK7",
+    "ROR1",
+    "SLC39A6",
+    "TACSTD2",
+    "TFRC"
+  ],
+  "candidate_gene_count": 20,
+  "annotation_sources_requested": [
+    "GO:BP",
+    "GO:MF",
+    "GO:CC",
+    "KEGG"
+  ],
+  "significance_method": "g:SCS",
+  "user_threshold": 0.05,
+  "result_count": 120,
+  "significant_result_count": 120,
+  "files": {
+    "combined": "D:\\bspai\\results\\biological_evidence\\kegg_go_candidate_panel_enrichment.csv",
+    "kegg": "D:\\bspai\\results\\biological_evidence\\kegg_pathway_evidence.csv",
+    "go": "D:\\bspai\\results\\biological_evidence\\go_functional_evidence.csv"
+  },
+  "data_source": {
+    "name": "g:Profiler",
+    "api": "https://biit.cs.ut.ee/gprofiler/api/gost/profile/",
+    "website": "https://biit.cs.ut.ee/gprofiler/",
+    "retrieved_utc": "2026-12-02T10:31:24Z"
+  },
+  "critical_interpretation_limits": [
+    "This is exploratory enrichment of a preselected 17-gene candidate panel, not an unbiased genome-wide discovery analysis.",
+    "A small, preselected panel can produce low-powered or selection-biased enrichment results.",
+    "No significant terms does not mean the genes lack biological function.",
+    "Enrichment does not prove direct interaction, same-cell surface localization, therapeutic efficacy, or safety.",
+    "The same candidate panel is shared across the three harmonized datasets; this analysis is not cancer-specific differential pathway activity.",
+    "Do not use these enrichment results as pairwise training labels."
+  ]
+}

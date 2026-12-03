@@ -1,0 +1,12 @@
+{
+  "dataset": "GSE156625",
+  "sample_shape": [
+    20,
+    20
+  ],
+  "minimum": -0.3041008412837982,
+  "maximum": 2.0846426486968994,
+  "mean": -0.08672996610403061,
+  "all_finite": true,
+  "integer_like_values": false
+}

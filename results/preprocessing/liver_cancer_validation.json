@@ -1,0 +1,66 @@
+{
+  "dataset": "Liver cancer / HCC",
+  "input_file": "D:\\bspai\\data\\raw\\GSE156625_HCCscanpyobj.h5ad",
+  "file_size_bytes": 1232503523,
+  "opened_successfully": true,
+  "cells": 73589,
+  "features_in_X": 2608,
+  "X_dtype": "float32",
+  "raw_available": true,
+  "cell_metadata_columns": [
+    "n_genes",
+    "percent_mito",
+    "n_counts",
+    "louvain",
+    "patient_id",
+    "patient_tumorsection",
+    "NormalvsTumor",
+    "patientno",
+    "PNC",
+    "PIC",
+    "ViralvsNonViral"
+  ],
+  "gene_metadata_columns": [
+    "gene_ids",
+    "n_cells"
+  ],
+  "X": {
+    "matrix_name": "X",
+    "shape": [
+      73589,
+      2608
+    ],
+    "sample_shape": [
+      256,
+      512
+    ],
+    "sample_all_finite": true,
+    "sample_negative_count": 129179,
+    "sample_nonzero_fraction": 1.0,
+    "sample_min": -1.8654963970184326,
+    "sample_max": 10.0,
+    "sample_integer_like_fraction": 0.00067901611328125,
+    "note": "Only a sample was checked. Matrix provenance must be confirmed before normalization."
+  },
+  "raw_features": 19852,
+  "raw_X": {
+    "matrix_name": "raw.X",
+    "shape": [
+      73589,
+      19852
+    ],
+    "sample_shape": [
+      256,
+      512
+    ],
+    "sample_all_finite": true,
+    "sample_negative_count": 0,
+    "sample_nonzero_fraction": 0.0390777587890625,
+    "sample_min": 0.0,
+    "sample_max": 3.891820192337036,
+    "sample_integer_like_fraction": 0.9609222412109375,
+    "note": "Only a sample was checked. Matrix provenance must be confirmed before normalization."
+  },
+  "preprocessing_status": "Validation only. Confirm expression matrix provenance before choosing normalization or filtering.",
+  "input_modified": false
+}

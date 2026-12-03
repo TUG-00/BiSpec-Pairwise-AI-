@@ -1,0 +1,33 @@
+{
+  "dataset": "GSE156625",
+  "raw_shape": [
+    73589,
+    19852
+  ],
+  "raw_gene_count": 19852,
+  "raw_gene_examples": [
+    "RP11-34P13.7",
+    "FO538757.2",
+    "AP006222.2",
+    "RP4-669L17.10",
+    "RP11-206L10.9",
+    "FAM87B",
+    "LINC00115",
+    "FAM41C",
+    "SAMD11",
+    "NOC2L",
+    "KLHL17",
+    "PLEKHN1",
+    "PERM1",
+    "RP11-54O7.17",
+    "HES4"
+  ],
+  "sample_shape": [
+    20,
+    20
+  ],
+  "minimum": 0.0,
+  "maximum": 1.0986123085021973,
+  "mean": 0.015890268608927727,
+  "integer_like_values": false
+}

@@ -1,0 +1,43 @@
+{
+    "stage": 11,
+    "stage_name": "Final XGBoost Cancer-Specific Target-Pair Rankings",
+    "status": "completed",
+    "algorithm": "XGBoost XGBRanker",
+    "objective": "rank:pairwise",
+    "ranking_source": "Stage 9 saved XGBoost predictions",
+    "ranking_score_column": "xgboost_score",
+    "ranking_group_column": "cancer",
+    "total_ranked_records": 408,
+    "cancer_groups": [
+        {
+            "cancer": "breast",
+            "candidate_pairs": 136,
+            "top_ranked_pair": "CD276__EPCAM",
+            "top_xgboost_score": 3.4875834,
+            "ranking_method": "XGBoost XGBRanker rank:pairwise"
+        },
+        {
+            "cancer": "colorectal",
+            "candidate_pairs": 136,
+            "top_ranked_pair": "CD276__CEACAM6",
+            "top_xgboost_score": 3.4875834,
+            "ranking_method": "XGBoost XGBRanker rank:pairwise"
+        },
+        {
+            "cancer": "liver",
+            "candidate_pairs": 136,
+            "top_ranked_pair": "ERBB3__GPC3",
+            "top_xgboost_score": 3.4552486,
+            "ranking_method": "XGBoost XGBRanker rank:pairwise"
+        }
+    ],
+    "biological_evidence_file_available": true,
+    "biological_evidence_merge_status": "matched_by_cancer_and_pair",
+    "predictions_with_matched_evidence": 0,
+    "evaluation_status": "in-sample descriptive evaluation",
+    "independent_validation_performed": false,
+    "clinical_ground_truth_available": false,
+    "clinical_efficacy_established": false,
+    "ranking_interpretation": "These rankings order candidate target pairs using the trained XGBoost model scores. They are research prioritization outputs, not validated predictions of clinical efficacy, safety, or antibody compatibility.",
+    "output_directory": "D:\\bspai\\results\\ml_pipeline\\stage11"
+}
