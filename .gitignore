@@ -1,13 +1,43 @@
+# Python
 venv/
 .venv/
 __pycache__/
 *.py[cod]
-.env
-.vscode/
 .pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# VS Code
+.vscode/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Raw datasets
 data/raw/
 data/processed/
 backup_supplementary/
 *.h5ad
 *.h5
 *.loom
+
+# Python cache
+.coverage
+htmlcov/
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample

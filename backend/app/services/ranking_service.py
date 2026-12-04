@@ -79,37 +79,60 @@ class RankingService:
                 "Duplicate cancer-specific target pairs found."
             )
 
-        # Calculate ranks separately for each cancer.
-        # Higher raw XGBoost score = better rank.
+        # Sort each cancer group by:
+        # 1. Higher XGBoost score first.
+        # 2. Pair ID alphabetically for tied scores.
+        #
+        # This creates deterministic, unique ordinal ranks.
+        data = data.sort_values(
+            by=[
+                "_inference_group",
+                "xgboost_score",
+                "pair_id",
+            ],
+            ascending=[
+                True,
+                False,
+                True,
+            ],
+            kind="mergesort",
+        ).copy()
+
+        # Unique rank within each cancer group.
         data["rank"] = (
-            data.groupby("_inference_group")["xgboost_score"]
-            .rank(method="min", ascending=False)
+            data.groupby("_inference_group")
+            .cumcount()
+            .add(1)
             .astype(int)
         )
 
-        # Percentile: relative position within each cancer group.
-        # Highest score receives 100; lowest receives 0.
-        def calculate_percentile(scores):
+        # Percentile based on ordinal rank.
+        # Rank 1 receives 100; last rank receives 0.
+        def calculate_percentile(group):
 
-            count = len(scores)
+            count = len(group)
 
             if count <= 1:
                 return pd.Series(
                     [100.0] * count,
-                    index=scores.index
+                    index=group.index,
                 )
 
             return (
-                scores.rank(method="average", ascending=True)
-                .sub(1)
+                (count - group["rank"])
                 .div(count - 1)
                 .mul(100)
                 .round(2)
             )
 
         data["percentile"] = (
-            data.groupby("_inference_group")["xgboost_score"]
-            .transform(calculate_percentile)
+            data.groupby("_inference_group", group_keys=False)
+            .apply(
+                calculate_percentile,
+                include_groups=False,
+            )
+            .reset_index(level=0, drop=True)
+            .reindex(data.index)
         )
 
         self.data = data
@@ -123,7 +146,7 @@ class RankingService:
         ):
 
             top = group.sort_values(
-                ["rank", "pair_id"]
+                ["rank"]
             ).iloc[0]
 
             cancers.append({
@@ -139,9 +162,7 @@ class RankingService:
 
         group = self._get_group(cancer)
 
-        top = group.sort_values(
-            ["rank", "pair_id"]
-        ).iloc[0]
+        top = group.sort_values("rank").iloc[0]
 
         return {
             "cancer": cancer.strip().lower(),
@@ -154,16 +175,17 @@ class RankingService:
                 "Raw XGBoost ranking score. "
                 "Not a probability or clinical efficacy estimate."
             ),
+            "ranking_note": (
+                "Ranks are unique within each cancer. "
+                "Tied raw scores are ordered alphabetically by pair ID."
+            ),
         }
 
     def get_all_pairs(self, cancer):
 
         group = self._get_group(cancer)
 
-        group = group.sort_values(
-            ["rank", "pair_id"],
-            ascending=[True, True]
-        )
+        group = group.sort_values("rank")
 
         return self._format_records(group)
 
@@ -172,10 +194,7 @@ class RankingService:
         group = self._get_group(cancer)
 
         top = (
-            group.sort_values(
-                ["rank", "pair_id"],
-                ascending=[True, True]
-            )
+            group.sort_values("rank")
             .head(20)
         )
 
@@ -213,9 +232,7 @@ class RankingService:
 
     def _format_records(self, group):
 
-        records = group.to_dict(
-            orient="records"
-        )
+        records = group.to_dict(orient="records")
 
         cleaned = []
 
@@ -238,27 +255,24 @@ class RankingService:
                 "_inference_group"
             )
 
-            # Explain the raw score.
             item["score_note"] = (
                 "Raw XGBoost XGBRanker output. "
-                "Higher values indicate higher model ranking. "
+                "Higher values indicate a higher model ranking. "
                 "Not a probability."
             )
 
             item["rank_note"] = (
-                "Competition ranking: tied raw scores receive "
-                "the same rank."
+                "Unique ordinal rank within this cancer group. "
+                "If raw scores are tied, pair ID alphabetical order "
+                "is used as a deterministic tie-break."
             )
 
             item["percentile_note"] = (
-                "Relative percentile within this cancer group; "
-                "not a probability."
+                "Relative position based on ordinal rank within "
+                "this cancer group; not a probability."
             )
 
-            # Remove the old model-generated rank if present.
             item.pop("xgboost_rank", None)
-
-            # Remove the old misleading normalized score.
             item.pop("normalized_score", None)
 
             cleaned.append(item)

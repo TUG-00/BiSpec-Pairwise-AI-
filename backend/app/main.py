@@ -3,6 +3,7 @@ from backend.app.api.targets import router as targets_router
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from backend.app.api.evidence import router as evidence_router
+from backend.app.api.interpretation import router as interpretation_router
 # Prediction API
 from backend.app.api.predictions import (
     router as prediction_router
@@ -58,6 +59,7 @@ app.include_router(cancer_router)
 app.include_router(comparison_router)
 app.include_router(targets_router)
 app.include_router(evidence_router)
+app.include_router(interpretation_router)
 
 # --------------------------------------------------
 # HOME ENDPOINT
