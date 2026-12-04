@@ -6,3 +6,4 @@ xgboost==3.4.1
 pydantic==2.14.1
 openai
 python-dotenv
+scikit-learn
